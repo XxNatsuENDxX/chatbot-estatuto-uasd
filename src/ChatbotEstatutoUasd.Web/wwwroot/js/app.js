@@ -39,6 +39,7 @@ const els = {
     featuredQuestionsGrid: document.getElementById("featuredQuestionsGrid"),
     messagesList: document.getElementById("messagesList"),
     chatForm: document.getElementById("chatForm"),
+    composerInputWrap: document.getElementById("composerInputWrap"),
     questionInput: document.getElementById("questionInput"),
     sendBtn: document.getElementById("sendBtn"),
     suggestedFilterInput: document.getElementById("suggestedFilterInput"),
@@ -314,6 +315,12 @@ async function sendQuestion(rawQuestion) {
 }
 
 function autoResizeTextarea() {
+    const hasValue = els.questionInput.value.length > 0;
+    els.composerInputWrap.classList.toggle("has-value", hasValue);
+    if (!hasValue) {
+        els.questionInput.style.height = "";
+        return;
+    }
     els.questionInput.style.height = "auto";
     els.questionInput.style.height = `${Math.min(els.questionInput.scrollHeight, 140)}px`;
 }
@@ -362,7 +369,7 @@ function initTheme() {
         root.setAttribute("data-theme-mode", mode);
 
         if (themeColorMeta) {
-            themeColorMeta.setAttribute("content", effective === "dark" ? "#0c1320" : "#f3f6fb");
+            themeColorMeta.setAttribute("content", effective === "dark" ? "#070d1a" : "#e7f0ff");
         }
 
         const isDark = effective === "dark";
@@ -489,6 +496,7 @@ function bindEvents() {
 async function bootstrap() {
     initTheme();
     bindEvents();
+    autoResizeTextarea();
 
     try {
         const [health, suggested] = await Promise.all([

@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
-    <meta id="themeColorMeta" name="theme-color" content="#f3f6fb" />
+    <meta id="themeColorMeta" name="theme-color" content="#e7f0ff" />
     <link rel="icon" type="image/svg+xml" href="/img/uasd-escudo.svg" />
     <title>Asistente Virtual — Estatuto Orgánico de la UASD</title>
     <script>
@@ -20,7 +20,7 @@
                 root.setAttribute("data-theme-mode", mode);
                 var meta = document.getElementById("themeColorMeta");
                 if (meta) {
-                    meta.setAttribute("content", effective === "dark" ? "#0c1320" : "#f3f6fb");
+                    meta.setAttribute("content", effective === "dark" ? "#070d1a" : "#e7f0ff");
                 }
             } catch (_) {}
         })();
@@ -158,11 +158,14 @@
             <footer class="composer-wrapper">
                 <form id="chatForm" class="composer-form" novalidate>
                     <label for="questionInput" class="sr-only">Escribe tu pregunta sobre el Estatuto Orgánico de la UASD</label>
-                    <textarea id="questionInput"
-                              rows="1"
-                              maxlength="1000"
-                              placeholder="Escribe tu pregunta sobre el Estatuto Orgánico de la UASD... (Ej. ¿Cuáles son las atribuciones del Consejo Universitario?)"
-                              autocomplete="off"></textarea>
+                    <div id="composerInputWrap" class="composer-input-wrap">
+                        <span id="questionPlaceholder" class="composer-placeholder" aria-hidden="true">Escribe tu pregunta sobre el Estatuto Orgánico de la UASD... (Ej. ¿Cuáles son las atribuciones del Consejo Universitario?)</span>
+                        <textarea id="questionInput"
+                                  rows="1"
+                                  maxlength="1000"
+                                  title="Escribe tu pregunta sobre el Estatuto Orgánico de la UASD... (Ej. ¿Cuáles son las atribuciones del Consejo Universitario?)"
+                                  autocomplete="off"></textarea>
+                    </div>
                     <button id="sendBtn" class="send-btn" type="submit" aria-label="Enviar pregunta">
                         <span>Enviar</span>
                         <span aria-hidden="true">➤</span>
