@@ -381,12 +381,32 @@ function initTheme() {
         els.themeToggleBtn.setAttribute("title", `${actionLabel} · ${modeHint}`);
     };
 
+    const animateThemeButton = () => {
+        els.themeToggleBtn.classList.remove("is-switching");
+        void els.themeToggleBtn.offsetWidth;
+        els.themeToggleBtn.classList.add("is-switching");
+        els.themeToggleBtn.addEventListener("animationend", () => {
+            els.themeToggleBtn.classList.remove("is-switching");
+        }, { once: true });
+    };
+
     applyTheme(currentMode);
+
+    if (typeof window.requestAnimationFrame === "function") {
+        window.requestAnimationFrame(() => {
+            window.requestAnimationFrame(() => {
+                document.documentElement.classList.add("theme-transitions");
+            });
+        });
+    } else {
+        document.documentElement.classList.add("theme-transitions");
+    }
 
     const handleSystemThemeChange = () => {
         currentMode = "system";
         saveThemeMode("system");
         applyTheme("system");
+        animateThemeButton();
     };
 
     if (colorSchemeQuery) {
@@ -419,6 +439,7 @@ function initTheme() {
         currentMode = nextMode;
         saveThemeMode(nextMode);
         applyTheme(nextMode);
+        animateThemeButton();
     });
 }
 

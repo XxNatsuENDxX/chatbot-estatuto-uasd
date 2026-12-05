@@ -16,10 +16,11 @@ export function createChatView({
 
     function renderFeaturedQuestions(destacadas) {
         featuredGrid.innerHTML = "";
-        for (const pregunta of destacadas) {
+        destacadas.forEach((pregunta, index) => {
             const btn = document.createElement("button");
             btn.type = "button";
             btn.className = "featured-card";
+            btn.style.setProperty("--stagger-index", String(index));
 
             const label = document.createElement("span");
             label.textContent = pregunta;
@@ -31,7 +32,7 @@ export function createChatView({
             btn.append(label, arrow);
             btn.addEventListener("click", () => onAskQuestion(pregunta));
             featuredGrid.appendChild(btn);
-        }
+        });
     }
 
     function showWelcome() {
@@ -88,15 +89,16 @@ export function createChatView({
                 const sourcesStrip = document.createElement("div");
                 sourcesStrip.className = "sources-strip";
 
-                for (const src of fuentes.slice(0, 4)) {
+                fuentes.slice(0, 4).forEach((src, idx) => {
                     const chip = document.createElement("button");
                     chip.type = "button";
                     chip.className = "source-chip";
+                    chip.style.setProperty("--stagger-index", String(idx));
                     chip.textContent = `${src.etiqueta} · Pág. ${src.paginaInicio}`;
                     chip.title = `${src.capitulo} — Clic para leer el texto oficial completo`;
                     chip.addEventListener("click", () => onOpenArticle(src.id));
                     sourcesStrip.appendChild(chip);
-                }
+                });
                 bubble.appendChild(sourcesStrip);
             }
 
@@ -104,14 +106,15 @@ export function createChatView({
                 const followStrip = document.createElement("div");
                 followStrip.className = "followup-strip";
 
-                for (const rel of preguntasRelacionadas) {
+                preguntasRelacionadas.forEach((rel, idx) => {
                     const chip = document.createElement("button");
                     chip.type = "button";
                     chip.className = "followup-chip";
+                    chip.style.setProperty("--stagger-index", String(idx));
                     chip.textContent = rel;
                     chip.addEventListener("click", () => onAskQuestion(rel));
                     followStrip.appendChild(chip);
-                }
+                });
                 bubble.appendChild(followStrip);
             }
 
@@ -152,7 +155,7 @@ export function createChatView({
         messagesList.hidden = false;
 
         loadingRow = document.createElement("div");
-        loadingRow.className = "message-row assistant";
+        loadingRow.className = "message-row assistant is-typing";
 
         const avatar = document.createElement("div");
         avatar.className = "msg-avatar";

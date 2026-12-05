@@ -22,12 +22,20 @@ export function renderSafeMarkdown(rawText) {
     const lines = escaped.split(/\r?\n/);
 
     const html = [];
-    let inList = false;
+    let listType = null;
 
     const closeList = () => {
-        if (inList) {
-            html.push("</ul>");
-            inList = false;
+        if (listType) {
+            html.push(`</${listType}>`);
+            listType = null;
+        }
+    };
+
+    const openList = (type) => {
+        if (listType !== type) {
+            closeList();
+            html.push(`<${type}>`);
+            listType = type;
         }
     };
 
@@ -38,12 +46,16 @@ export function renderSafeMarkdown(rawText) {
             continue;
         }
 
-        if (line.startsWith("- ") || line.startsWith("• ")) {
-            if (!inList) {
-                html.push("<ul>");
-                inList = true;
-            }
+        if (line.startsWith("- ") || line.startsWith("* ") || line.startsWith("• ")) {
+            openList("ul");
             html.push(`<li>${formatInline(line.slice(2))}</li>`);
+            continue;
+        }
+
+        const orderedMatch = line.match(/^\d+\.\s+(.+)$/);
+        if (orderedMatch) {
+            openList("ol");
+            html.push(`<li>${formatInline(orderedMatch[1])}</li>`);
             continue;
         }
 
