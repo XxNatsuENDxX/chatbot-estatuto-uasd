@@ -1,15 +1,36 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta id="themeColorMeta" name="theme-color" content="#f3f6fb" />
     <title>Asistente Virtual — Estatuto Orgánico de la UASD</title>
+    <script>
+        (function () {
+            try {
+                localStorage.removeItem("uasd_chat_theme");
+                var stored = localStorage.getItem("uasd_chat_theme_mode");
+                var mode = stored === "light" || stored === "dark" ? stored : "system";
+                var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+                var effective = mode === "system" ? (prefersDark ? "dark" : "light") : mode;
+                var root = document.documentElement;
+                root.setAttribute("data-theme", effective);
+                root.setAttribute("data-theme-mode", mode);
+                var meta = document.getElementById("themeColorMeta");
+                if (meta) {
+                    meta.setAttribute("content", effective === "dark" ? "#0c1320" : "#f3f6fb");
+                }
+            } catch (_) {}
+        })();
+    </script>
     <link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body>
+    <!-- Overlay móvil/tablet para drawers laterales -->
+    <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+
     <div class="app-shell">
-        <!-- Overlay móvil/tablet para drawers laterales -->
-        <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
 
         <!-- Barra lateral izquierda: Historial y recursos oficiales -->
         <aside id="historySidebar" class="sidebar sidebar-left" aria-label="Historial de conversaciones">
@@ -58,7 +79,7 @@
                     <button id="toggleLeftDrawerBtn" class="icon-btn tablet-mobile-only" type="button" aria-label="Abrir historial">
                         ☰
                     </button>
-                    <div>
+                    <div class="topbar-heading">
                         <h1 class="topbar-title">Chatbot del Estatuto Orgánico de la UASD</h1>
                         <p class="topbar-subtitle">Respuestas fundamentadas en la normativa institucional oficial</p>
                     </div>
@@ -70,11 +91,9 @@
                         <span id="engineBadgeText">Inicializando...</span>
                     </span>
                     <button id="toggleRightDrawerBtn" class="btn-pill tablet-mobile-only" type="button" aria-label="Preguntas sugeridas">
-                        💡 Sugeridas
+                        <span aria-hidden="true">💡</span><span>Sugeridas</span>
                     </button>
-                    <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
-                        🌙
-                    </button>
+                    <button id="themeToggleBtn" class="icon-btn theme-toggle-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema"></button>
                 </div>
             </header>
 

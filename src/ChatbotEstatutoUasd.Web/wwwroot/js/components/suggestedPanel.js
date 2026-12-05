@@ -23,6 +23,7 @@ export function createSuggestedPanel({
         const normFilter = normalizeForSearch(filterText.trim());
         container.innerHTML = "";
         let visibleTotal = 0;
+        let renderedIndex = 0;
 
         for (const cat of catalog.categorias) {
             const filtradas = normFilter
@@ -34,17 +35,27 @@ export function createSuggestedPanel({
 
             const details = document.createElement("details");
             details.className = "category-group";
-            details.open = true;
+            details.open = Boolean(normFilter) || renderedIndex === 0;
+            renderedIndex++;
 
             const summary = document.createElement("summary");
             const titleSpan = document.createElement("span");
             titleSpan.textContent = cat.nombre;
 
+            const metaSpan = document.createElement("span");
+            metaSpan.className = "category-summary-meta";
+
             const countSpan = document.createElement("span");
             countSpan.className = "category-count";
             countSpan.textContent = String(filtradas.length);
 
-            summary.append(titleSpan, countSpan);
+            const chevronSpan = document.createElement("span");
+            chevronSpan.className = "category-chevron";
+            chevronSpan.setAttribute("aria-hidden", "true");
+            chevronSpan.textContent = "▾";
+
+            metaSpan.append(countSpan, chevronSpan);
+            summary.append(titleSpan, metaSpan);
 
             const qList = document.createElement("div");
             qList.className = "category-questions";

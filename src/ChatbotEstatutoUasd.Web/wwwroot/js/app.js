@@ -5,6 +5,10 @@ import { createHistorySidebar } from "./components/historySidebar.js";
 import { createArticleModal } from "./components/articleModal.js";
 
 const STORAGE_KEY = "uasd_chat_conversations_v1";
+const THEME_MODE_KEY = "uasd_chat_theme_mode";
+
+const SUN_ICON_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>`;
+const MOON_ICON_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
 
 const state = {
     conversacionId: null,
@@ -299,16 +303,99 @@ function autoResizeTextarea() {
 }
 
 function initTheme() {
-    const saved = localStorage.getItem("uasd_chat_theme") || "light";
-    document.documentElement.setAttribute("data-theme", saved);
-    els.themeToggleBtn.textContent = saved === "dark" ? "☀️" : "🌙";
+    try {
+        localStorage.removeItem("uasd_chat_theme");
+    } catch {
+        // Ignorar errores de acceso a localStorage
+    }
+
+    const colorSchemeQuery = window.matchMedia
+        ? window.matchMedia("(prefers-color-scheme: dark)")
+        : null;
+    const themeColorMeta = document.getElementById("themeColorMeta");
+
+    const getSystemTheme = () => (colorSchemeQuery && colorSchemeQuery.matches ? "dark" : "light");
+
+    const getStoredThemeMode = () => {
+        try {
+            const stored = localStorage.getItem(THEME_MODE_KEY);
+            return stored === "light" || stored === "dark" ? stored : "system";
+        } catch {
+            return "system";
+        }
+    };
+
+    const saveThemeMode = (mode) => {
+        try {
+            if (mode === "system") {
+                localStorage.removeItem(THEME_MODE_KEY);
+            } else {
+                localStorage.setItem(THEME_MODE_KEY, mode);
+            }
+        } catch {
+            // Ignorar errores de cuota de almacenamiento
+        }
+    };
+
+    let currentMode = getStoredThemeMode();
+
+    const applyTheme = (mode) => {
+        const effective = mode === "system" ? getSystemTheme() : mode;
+        const root = document.documentElement;
+        root.setAttribute("data-theme", effective);
+        root.setAttribute("data-theme-mode", mode);
+
+        if (themeColorMeta) {
+            themeColorMeta.setAttribute("content", effective === "dark" ? "#0c1320" : "#f3f6fb");
+        }
+
+        const isDark = effective === "dark";
+        const actionLabel = isDark ? "Cambiar a tema claro" : "Cambiar a tema oscuro";
+        const modeHint = mode === "system" ? "Tema automático según el dispositivo" : "Tema manual";
+        els.themeToggleBtn.innerHTML = isDark ? SUN_ICON_SVG : MOON_ICON_SVG;
+        els.themeToggleBtn.setAttribute("aria-pressed", String(isDark));
+        els.themeToggleBtn.setAttribute("aria-label", `${actionLabel} (${modeHint})`);
+        els.themeToggleBtn.setAttribute("title", `${actionLabel} · ${modeHint}`);
+    };
+
+    applyTheme(currentMode);
+
+    const handleSystemThemeChange = () => {
+        currentMode = "system";
+        saveThemeMode("system");
+        applyTheme("system");
+    };
+
+    if (colorSchemeQuery) {
+        if (typeof colorSchemeQuery.addEventListener === "function") {
+            colorSchemeQuery.addEventListener("change", handleSystemThemeChange);
+        } else if (typeof colorSchemeQuery.addListener === "function") {
+            colorSchemeQuery.addListener(handleSystemThemeChange);
+        }
+    }
+
+    window.addEventListener("storage", (e) => {
+        if (e.key === THEME_MODE_KEY) {
+            currentMode = getStoredThemeMode();
+            applyTheme(currentMode);
+        }
+    });
 
     els.themeToggleBtn.addEventListener("click", () => {
-        const current = document.documentElement.getAttribute("data-theme");
-        const next = current === "dark" ? "light" : "dark";
-        document.documentElement.setAttribute("data-theme", next);
-        localStorage.setItem("uasd_chat_theme", next);
-        els.themeToggleBtn.textContent = next === "dark" ? "☀️" : "🌙";
+        const systemTheme = getSystemTheme();
+        let nextMode;
+
+        if (currentMode === "system") {
+            nextMode = systemTheme === "dark" ? "light" : "dark";
+        } else if (currentMode !== systemTheme) {
+            nextMode = "system";
+        } else {
+            nextMode = systemTheme === "dark" ? "light" : "dark";
+        }
+
+        currentMode = nextMode;
+        saveThemeMode(nextMode);
+        applyTheme(nextMode);
     });
 }
 
@@ -343,6 +430,28 @@ function bindEvents() {
     els.toggleRightDrawerBtn.addEventListener("click", () => openDrawer(els.suggestedPanel));
     els.closeRightDrawerBtn.addEventListener("click", closeDrawers);
     els.drawerBackdrop.addEventListener("click", closeDrawers);
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && els.articleModal.hidden) {
+            if (els.historySidebar.classList.contains("open") || els.suggestedPanel.classList.contains("open")) {
+                closeDrawers();
+            }
+        }
+    });
+
+    if (window.matchMedia) {
+        const desktopQuery = window.matchMedia("(min-width: 1221px)");
+        const handleDesktopViewport = (e) => {
+            if (e.matches) {
+                closeDrawers();
+            }
+        };
+        if (typeof desktopQuery.addEventListener === "function") {
+            desktopQuery.addEventListener("change", handleDesktopViewport);
+        } else if (typeof desktopQuery.addListener === "function") {
+            desktopQuery.addListener(handleDesktopViewport);
+        }
+    }
 }
 
 async function bootstrap() {

@@ -41,7 +41,7 @@ export function createHistorySidebar({
 
             const mainBtn = document.createElement("button");
             mainBtn.type = "button";
-            mainBtn.style.cssText = "all:unset;cursor:pointer;min-width:0;flex:1;display:block;";
+            mainBtn.className = "history-item-main";
 
             const title = document.createElement("span");
             title.className = "history-item-title";
