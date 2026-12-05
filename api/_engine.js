@@ -1,6 +1,35 @@
 'use strict';
 
-const conocimiento = require('../src/ChatbotEstatutoUasd.Web/Data/estatuto-conocimiento.json');
+const rawConocimiento = require('../src/ChatbotEstatutoUasd.Web/Data/estatuto-conocimiento.json');
+
+const rawArticulos = rawConocimiento.articulos || rawConocimiento.Articulos || [];
+const rawTitulos = rawConocimiento.titulos || rawConocimiento.Titulos || [];
+
+const articulos = rawArticulos.map((a) => ({
+  id: a.id ?? a.Id ?? '',
+  numeroArticulo: a.numeroArticulo !== undefined ? a.numeroArticulo : (a.NumeroArticulo !== undefined ? a.NumeroArticulo : null),
+  etiqueta: a.etiqueta ?? a.Etiqueta ?? '',
+  titulo: a.titulo ?? a.Titulo ?? '',
+  capitulo: a.capitulo ?? a.Capitulo ?? '',
+  seccion: a.seccion ?? a.Seccion ?? '',
+  texto: a.texto ?? a.Texto ?? '',
+  paginaInicio: a.paginaInicio ?? a.PaginaInicio ?? 0,
+  paginaFin: a.paginaFin ?? a.PaginaFin ?? 0
+}));
+
+const conocimiento = {
+  fuenteOficialUrl: rawConocimiento.fuenteOficialUrl ?? rawConocimiento.FuenteOficialUrl ?? 'https://postgrado.uasd.edu.do/wp-content/uploads/2024/06/ESTATUTO-ORGANICO-UASD.pdf',
+  fechaExtraccionUtc: rawConocimiento.fechaExtraccionUtc ?? rawConocimiento.FechaExtraccionUtc ?? '',
+  totalPaginas: rawConocimiento.totalPaginas ?? rawConocimiento.TotalPaginas ?? 113,
+  totalArticulos: rawConocimiento.totalArticulos ?? rawConocimiento.TotalArticulos ?? articulos.length,
+  titulos: rawTitulos.map((t) => ({
+    nombre: t.nombre ?? t.Nombre ?? '',
+    cantidadArticulos: t.cantidadArticulos ?? t.CantidadArticulos ?? 0,
+    paginaInicio: t.paginaInicio ?? t.PaginaInicio ?? 0,
+    capitulos: t.capitulos ?? t.Capitulos ?? []
+  })),
+  articulos
+};
 
 const UMBRAL_RELEVANCIA_MINIMA = 3.2;
 
@@ -276,7 +305,6 @@ function esSaludoOAyuda(consulta) {
 }
 
 // Precalcular índice BM25 una sola vez al cargar el módulo
-const articulos = Array.isArray(conocimiento.articulos) ? conocimiento.articulos : [];
 const docFreq = new Map();
 let totalLen = 0;
 
