@@ -56,7 +56,15 @@ export function createChatView({
 
         const avatar = document.createElement("div");
         avatar.className = "msg-avatar";
-        avatar.textContent = rol === "user" ? "TÚ" : "IA";
+        if (rol === "user") {
+            avatar.textContent = "TÚ";
+        } else {
+            const img = document.createElement("img");
+            img.src = "/img/uasd-escudo.svg";
+            img.alt = "UASD";
+            img.className = "msg-avatar-img";
+            avatar.appendChild(img);
+        }
 
         const bubble = document.createElement("div");
         bubble.className = "msg-bubble";
@@ -148,7 +156,11 @@ export function createChatView({
 
         const avatar = document.createElement("div");
         avatar.className = "msg-avatar";
-        avatar.textContent = "IA";
+        const img = document.createElement("img");
+        img.src = "/img/uasd-escudo.svg";
+        img.alt = "UASD";
+        img.className = "msg-avatar-img";
+        avatar.appendChild(img);
 
         const bubble = document.createElement("div");
         bubble.className = "msg-bubble";

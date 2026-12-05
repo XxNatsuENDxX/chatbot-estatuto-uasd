@@ -52,7 +52,13 @@ const els = {
     explorerSearchBtn: document.getElementById("explorerSearchBtn"),
     modalBody: document.getElementById("modalBody"),
     modalAskAboutBtn: document.getElementById("modalAskAboutBtn"),
-    closeModalBtn: document.getElementById("closeModalBtn")
+    closeModalBtn: document.getElementById("closeModalBtn"),
+    openDevInfoBtn: document.getElementById("openDevInfoBtn"),
+    topbarDevInfoBtn: document.getElementById("topbarDevInfoBtn"),
+    welcomeDevInfoBtn: document.getElementById("welcomeDevInfoBtn"),
+    devInfoModal: document.getElementById("devInfoModal"),
+    closeDevModalBtn: document.getElementById("closeDevModalBtn"),
+    devModalOkBtn: document.getElementById("devModalOkBtn")
 };
 
 function showError(msg) {
@@ -74,6 +80,16 @@ function openDrawer(panel) {
     closeDrawers();
     panel.classList.add("open");
     els.drawerBackdrop.hidden = false;
+}
+
+function openDevModal() {
+    closeDrawers();
+    els.devInfoModal.hidden = false;
+    els.closeDevModalBtn.focus();
+}
+
+function closeDevModal() {
+    els.devInfoModal.hidden = true;
 }
 
 const articleModal = createArticleModal({
@@ -431,8 +447,24 @@ function bindEvents() {
     els.closeRightDrawerBtn.addEventListener("click", closeDrawers);
     els.drawerBackdrop.addEventListener("click", closeDrawers);
 
+    els.openDevInfoBtn.addEventListener("click", openDevModal);
+    els.topbarDevInfoBtn.addEventListener("click", openDevModal);
+    els.welcomeDevInfoBtn.addEventListener("click", openDevModal);
+    els.closeDevModalBtn.addEventListener("click", closeDevModal);
+    els.devModalOkBtn.addEventListener("click", closeDevModal);
+    els.devInfoModal.addEventListener("click", (e) => {
+        if (e.target === els.devInfoModal) {
+            closeDevModal();
+        }
+    });
+
     document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && els.articleModal.hidden) {
+        if (e.key !== "Escape") return;
+        if (!els.devInfoModal.hidden) {
+            closeDevModal();
+            return;
+        }
+        if (els.articleModal.hidden) {
             if (els.historySidebar.classList.contains("open") || els.suggestedPanel.classList.contains("open")) {
                 closeDrawers();
             }

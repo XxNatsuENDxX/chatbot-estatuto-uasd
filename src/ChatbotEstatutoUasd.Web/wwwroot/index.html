@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
     <meta id="themeColorMeta" name="theme-color" content="#f3f6fb" />
+    <link rel="icon" type="image/svg+xml" href="/img/uasd-escudo.svg" />
     <title>Asistente Virtual — Estatuto Orgánico de la UASD</title>
     <script>
         (function () {
@@ -36,7 +37,9 @@
         <aside id="historySidebar" class="sidebar sidebar-left" aria-label="Historial de conversaciones">
             <div class="sidebar-header">
                 <div class="brand-lockup">
-                    <div class="uasd-crest" aria-hidden="true">UASD</div>
+                    <div class="uasd-crest" aria-hidden="true">
+                        <img src="/img/uasd-escudo.svg" alt="" width="38" height="44" />
+                    </div>
                     <div>
                         <span class="brand-title">Estatuto Orgánico</span>
                         <span class="brand-sub">Consulta Inteligente IA</span>
@@ -69,6 +72,14 @@
                     <span>📄</span> Ver PDF Oficial UASD
                 </a>
                 <div id="kbStatsLabel" class="kb-stats">Cargando base normativa...</div>
+                <button id="openDevInfoBtn" class="dev-credit-btn" type="button" aria-label="Ver información del desarrollador">
+                    <span class="dev-mini-avatar" aria-hidden="true">CA</span>
+                    <span class="dev-credit-info">
+                        <span class="dev-credit-label">Desarrollado por</span>
+                        <span class="dev-credit-name">César Adrián Aybar</span>
+                    </span>
+                    <span class="dev-credit-arrow" aria-hidden="true">›</span>
+                </button>
             </div>
         </aside>
 
@@ -79,6 +90,7 @@
                     <button id="toggleLeftDrawerBtn" class="icon-btn tablet-mobile-only" type="button" aria-label="Abrir historial">
                         ☰
                     </button>
+                    <img class="topbar-crest mobile-only" src="/img/uasd-escudo.svg" alt="Escudo UASD" width="24" height="30" />
                     <div class="topbar-heading">
                         <h1 class="topbar-title">Chatbot del Estatuto Orgánico de la UASD</h1>
                         <p class="topbar-subtitle">Respuestas fundamentadas en la normativa institucional oficial</p>
@@ -92,6 +104,13 @@
                     </span>
                     <button id="toggleRightDrawerBtn" class="btn-pill tablet-mobile-only" type="button" aria-label="Preguntas sugeridas">
                         <span aria-hidden="true">💡</span><span>Sugeridas</span>
+                    </button>
+                    <button id="topbarDevInfoBtn" class="icon-btn" type="button" aria-label="Acerca del desarrollador" title="Acerca del desarrollador">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 16v-4"/>
+                            <path d="M12 8h.01"/>
+                        </svg>
                     </button>
                     <button id="themeToggleBtn" class="icon-btn theme-toggle-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema"></button>
                 </div>
@@ -107,6 +126,10 @@
             <section id="chatContainer" class="chat-container" aria-live="polite">
                 <!-- Pantalla de bienvenida -->
                 <div id="welcomeView" class="welcome-view">
+                    <div class="welcome-brand">
+                        <img class="welcome-logo logo-for-light" src="/img/uasd-logo-light.svg" alt="Universidad Autónoma de Santo Domingo (UASD)" width="236" height="84" />
+                        <img class="welcome-logo logo-for-dark" src="/img/uasd-logo-dark.svg" alt="Universidad Autónoma de Santo Domingo (UASD)" width="236" height="84" />
+                    </div>
                     <div class="welcome-badge">Universidad Autónoma de Santo Domingo · Primada de América</div>
                     <h2>¿Qué deseas consultar del Estatuto Orgánico?</h2>
                     <p>
@@ -117,6 +140,14 @@
 
                     <div class="featured-heading">Preguntas rápidas para comenzar</div>
                     <div id="featuredQuestionsGrid" class="featured-grid"></div>
+
+                    <div class="welcome-dev-credit">
+                        <span>Proyecto Final · Lab. Lenguaje de Programación III – Web</span>
+                        <span aria-hidden="true">·</span>
+                        <button id="welcomeDevInfoBtn" class="link-inline-btn" type="button">
+                            Desarrollado por César Adrián Aybar Montes De Oca
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Lista dinámica de mensajes -->
@@ -198,6 +229,84 @@
                 <button id="modalAskAboutBtn" class="btn-pill" type="button" hidden>
                     Preguntar al chatbot sobre este artículo
                 </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de información del desarrollador -->
+    <div id="devInfoModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="devModalTitle" hidden>
+        <div class="modal-card dev-modal-card">
+            <div class="modal-header">
+                <div>
+                    <div class="modal-subtitle">Información del Proyecto y Autoría</div>
+                    <h3 id="devModalTitle" class="modal-title">Acerca del Desarrollador</h3>
+                </div>
+                <button id="closeDevModalBtn" class="icon-btn" type="button" aria-label="Cerrar ventana">✕</button>
+            </div>
+
+            <div class="modal-body dev-modal-body">
+                <div class="dev-uasd-banner">
+                    <img class="logo-for-light" src="/img/uasd-logo-light.svg" alt="Universidad Autónoma de Santo Domingo (UASD)" width="220" height="78" />
+                    <img class="logo-for-dark" src="/img/uasd-logo-dark.svg" alt="Universidad Autónoma de Santo Domingo (UASD)" width="220" height="78" />
+                </div>
+
+                <div class="dev-profile-card">
+                    <div class="dev-avatar" aria-hidden="true">CA</div>
+                    <div>
+                        <h4 class="dev-profile-name">César Adrián Aybar Montes De Oca</h4>
+                        <p class="dev-profile-role">Estudiante — Universidad Autónoma de Santo Domingo (UASD)</p>
+                    </div>
+                </div>
+
+                <div class="dev-details-grid">
+                    <div class="dev-detail-item">
+                        <span class="dev-detail-label">Matrícula</span>
+                        <span class="dev-detail-value">100692670</span>
+                    </div>
+                    <div class="dev-detail-item">
+                        <span class="dev-detail-label">Asignatura</span>
+                        <span class="dev-detail-value">Lab. Lenguaje de Programación III – Web</span>
+                    </div>
+                    <div class="dev-detail-item">
+                        <span class="dev-detail-label">Correo institucional</span>
+                        <span class="dev-detail-value">
+                            <a href="mailto:100692670@est.uasd.edu.do">100692670@est.uasd.edu.do</a>
+                        </span>
+                    </div>
+                    <div class="dev-detail-item">
+                        <span class="dev-detail-label">GitHub</span>
+                        <span class="dev-detail-value">
+                            <a href="https://github.com/XxNatsuENDxX/chatbot-estatuto-uasd" target="_blank" rel="noopener noreferrer">@XxNatsuENDxX</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="dev-project-summary">
+                    <p>
+                        Chatbot conversacional con arquitectura <strong>RAG (Retrieval-Augmented Generation)</strong>
+                        fundamentado exclusivamente en el Estatuto Orgánico oficial de la UASD (113 páginas, 148 artículos
+                        y 64 definiciones del glosario) para ofrecer respuestas verificables con citas directas.
+                    </p>
+                    <div class="dev-tech-pills" aria-label="Tecnologías utilizadas">
+                        <span class="dev-tech-pill">C# / .NET 10</span>
+                        <span class="dev-tech-pill">ASP.NET Core</span>
+                        <span class="dev-tech-pill">RAG + BM25</span>
+                        <span class="dev-tech-pill">Google Gemini AI</span>
+                        <span class="dev-tech-pill">SQLite</span>
+                        <span class="dev-tech-pill">HTML5 / CSS3 / JS</span>
+                        <span class="dev-tech-pill">Vercel</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a class="official-link-inline"
+                   href="https://github.com/XxNatsuENDxX/chatbot-estatuto-uasd"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Ver repositorio en GitHub ↗
+                </a>
+                <button id="devModalOkBtn" class="btn-pill" type="button">Cerrar</button>
             </div>
         </div>
     </div>
