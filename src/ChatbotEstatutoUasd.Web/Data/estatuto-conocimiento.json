@@ -1,0 +1,2484 @@
+{
+  "FuenteOficialUrl": "https://postgrado.uasd.edu.do/wp-content/uploads/2024/06/ESTATUTO-ORGANICO-UASD.pdf",
+  "FechaExtraccionUtc": "2026-12-05T03:02:57.0120279Z",
+  "TotalPaginas": 113,
+  "TotalArticulos": 212,
+  "Titulos": [
+    {
+      "Nombre": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "CantidadArticulos": 11,
+      "PaginaInicio": 11,
+      "Capitulos": [
+        "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines"
+      ]
+    },
+    {
+      "Nombre": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "CantidadArticulos": 12,
+      "PaginaInicio": 17,
+      "Capitulos": [
+        "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros"
+      ]
+    },
+    {
+      "Nombre": "Planificaci\u00F3n y Organismos de Gobierno",
+      "CantidadArticulos": 2,
+      "PaginaInicio": 23,
+      "Capitulos": [
+        "Cap\u00EDtulo III: Planificaci\u00F3n y Organismos de Gobierno"
+      ]
+    },
+    {
+      "Nombre": "\u00D3rganos Supremos de Gobierno",
+      "CantidadArticulos": 8,
+      "PaginaInicio": 25,
+      "Capitulos": [
+        "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor"
+      ]
+    },
+    {
+      "Nombre": "Direcci\u00F3n Superior",
+      "CantidadArticulos": 3,
+      "PaginaInicio": 31,
+      "Capitulos": [
+        "Cap\u00EDtulo V: Del Consejo Universitario"
+      ]
+    },
+    {
+      "Nombre": "Autoridades Ejecutivas",
+      "CantidadArticulos": 14,
+      "PaginaInicio": 35,
+      "Capitulos": [
+        "Cap\u00EDtulo VI: De la Rector\u00EDa y del Rector/a",
+        "Cap\u00EDtulo VII: De los Vicerrectores y Vicerrector\u00EDas",
+        "Cap\u00EDtulo VIII: De la Secretar\u00EDa General"
+      ]
+    },
+    {
+      "Nombre": "Gobierno de las Facultades",
+      "CantidadArticulos": 8,
+      "PaginaInicio": 45,
+      "Capitulos": [
+        "Cap\u00EDtulo IX: De la Asamblea de Facultad",
+        "Cap\u00EDtulo X: Del Consejo Directivo de Facultad"
+      ]
+    },
+    {
+      "Nombre": "Direcci\u00F3n de Facultades y Escuelas",
+      "CantidadArticulos": 7,
+      "PaginaInicio": 51,
+      "Capitulos": [
+        "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela"
+      ]
+    },
+    {
+      "Nombre": "Comunidad Universitaria",
+      "CantidadArticulos": 47,
+      "PaginaInicio": 55,
+      "Capitulos": [
+        "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+        "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+        "Cap\u00EDtulo XIV: De la Representaci\u00F3n Estudiantil",
+        "Cap\u00EDtulo XV: Del Personal Administrativo"
+      ]
+    },
+    {
+      "Nombre": "Patrimonio y Recursos",
+      "CantidadArticulos": 5,
+      "PaginaInicio": 75,
+      "Capitulos": [
+        "Cap\u00EDtulo XVI: Del Patrimonio Universitario"
+      ]
+    },
+    {
+      "Nombre": "Autonom\u00EDa y Fuero Universitario",
+      "CantidadArticulos": 2,
+      "PaginaInicio": 77,
+      "Capitulos": [
+        "Cap\u00EDtulo XVII: De la Inviolabilidad de los Recintos"
+      ]
+    },
+    {
+      "Nombre": "Identidad Institucional",
+      "CantidadArticulos": 10,
+      "PaginaInicio": 79,
+      "Capitulos": [
+        "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios"
+      ]
+    },
+    {
+      "Nombre": "R\u00E9gimen Electoral",
+      "CantidadArticulos": 6,
+      "PaginaInicio": 85,
+      "Capitulos": [
+        "Cap\u00EDtulo XIX: De las Elecciones Universitarias"
+      ]
+    },
+    {
+      "Nombre": "\u00C9tica y Transparencia",
+      "CantidadArticulos": 3,
+      "PaginaInicio": 89,
+      "Capitulos": [
+        "Cap\u00EDtulo XX: De la Transparencia Universitaria"
+      ]
+    },
+    {
+      "Nombre": "Disposiciones Especiales",
+      "CantidadArticulos": 9,
+      "PaginaInicio": 91,
+      "Capitulos": [
+        "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias"
+      ]
+    },
+    {
+      "Nombre": "Reforma Estatutaria",
+      "CantidadArticulos": 1,
+      "PaginaInicio": 93,
+      "Capitulos": [
+        "Cap\u00EDtulo XXII: Disposiciones Finales y Reforma del Estatuto"
+      ]
+    },
+    {
+      "Nombre": "Glosario Oficial de T\u00E9rminos",
+      "CantidadArticulos": 64,
+      "PaginaInicio": 97,
+      "Capitulos": [
+        "Glosario (Resoluci\u00F3n No. 2012-083)"
+      ]
+    }
+  ],
+  "Articulos": [
+    {
+      "Id": "art-1",
+      "NumeroArticulo": 1,
+      "Etiqueta": "Art\u00EDculo 1",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "La Universidad Aut\u00F3noma de Santo Domingo es continuaci\u00F3n de la Universidad de Santo Tom\u00E1s de Aquino, designada Pontificia Universidad de Santo Domingo, fundada el 28 de octubre de 1538 mediante la Bula \u201CIn Apostolatus Culmine\u201D de su Santidad el Papa Paulo III. Declarada Real, por Real C\u00E9dula del Rey Felipe V del 27 de julio de 1734. Es una instituci\u00F3n p\u00FAblica y descentralizada del Estado, con autonom\u00EDa garantizada por la Constituci\u00F3n de la Rep\u00FAblica, dotada de plena personer\u00EDa jur\u00EDdica de acuerdo con la Ley 5778, promulgada por el Poder Ejecutivo el 31 de diciembre de 1961, y ratificada mediante la Ley 139-01 del 13 de agosto de 2001, que se sustenta en un modelo de Universidad Nacional.",
+      "PaginaInicio": 11,
+      "PaginaFin": 11
+    },
+    {
+      "Id": "art-2",
+      "NumeroArticulo": 2,
+      "Etiqueta": "Art\u00EDculo 2",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "La Universidad es una instituci\u00F3n que une a profesores, estudiantes y servidores de apoyo a la labor acad\u00E9mica, con el prop\u00F3sito de dar cumplimiento a la misi\u00F3n y la visi\u00F3n universitarias.",
+      "PaginaInicio": 11,
+      "PaginaFin": 11
+    },
+    {
+      "Id": "art-3",
+      "NumeroArticulo": 3,
+      "Etiqueta": "Art\u00EDculo 3",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "La Universidad Aut\u00F3noma de Santo Domingo es un patrimonio social p\u00FAblico de alto inter\u00E9s estrat\u00E9gico que forma parte del Sistema Nacional de Educaci\u00F3n Superior Estatal, integrada por la Sede Central, Recintos, Centros y Subcentros Universitarios, esparcidos en la geograf\u00EDa del pa\u00EDs y en el exterior, con centralizaci\u00F3n normativa y descentralizaci\u00F3n operativa e interdependientes, que se gestiona bajo el r\u00E9gimen de autonom\u00EDa con responsabilidad.\nP\u00E1rrafo.- Los Centros Universitarios existentes podr\u00E1n alcanzar la categor\u00EDa de Recintos de acuerdo con su nivel de desarrollo acad\u00E9mico, administrativo y financiero, conforme a un reglamento que aprobar\u00E1 el Consejo Universitario para tal fin.",
+      "PaginaInicio": 11,
+      "PaginaFin": 12
+    },
+    {
+      "Id": "art-4",
+      "NumeroArticulo": 4,
+      "Etiqueta": "Art\u00EDculo 4",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "El modelo educativo institucional de la Universidad Aut\u00F3noma de Santo Domingo est\u00E1 sustentado en la docencia, la investigaci\u00F3n y la extensi\u00F3n; busca fortalecer el desarrollo de una conciencia cr\u00EDtica, el pensamiento reflexivo y creativo, as\u00ED como las dem\u00E1s funciones y actividades que se requieren para el cumplimiento de su misi\u00F3n.",
+      "PaginaInicio": 12,
+      "PaginaFin": 12
+    },
+    {
+      "Id": "art-5",
+      "NumeroArticulo": 5,
+      "Etiqueta": "Art\u00EDculo 5",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "Ning\u00FAn organismo o persona podr\u00E1 usar el nombre ni los s\u00EDmbolos de la Universidad, ni emplear su condici\u00F3n de miembro de la misma, para satisfacer intereses particulares de orientaci\u00F3n partidaria, econ\u00F3mica, religiosa, o de otra \u00EDndole.",
+      "PaginaInicio": 12,
+      "PaginaFin": 12
+    },
+    {
+      "Id": "art-6",
+      "NumeroArticulo": 6,
+      "Etiqueta": "Art\u00EDculo 6",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "La vida universitaria se desenvolver\u00E1 conforme a un esp\u00EDritu de democracia, justicia y solidaridad humana. Estar\u00E1 abierta a todas las corrientes del pensamiento, las cuales ser\u00E1n expuestas y analizadas de manera rigurosamente cient\u00EDfica.",
+      "PaginaInicio": 12,
+      "PaginaFin": 12
+    },
+    {
+      "Id": "art-7",
+      "NumeroArticulo": 7,
+      "Etiqueta": "Art\u00EDculo 7",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "Es misi\u00F3n de la Universidad:\na) contribuir a elevar los niveles culturales de la sociedad;\nb) buscar la verdad, la proyecci\u00F3n de un mejor porvenir de la sociedad dominicana y el afianzamiento de sus aut\u00E9nticos valores;\nc) formar criticamente investigadores, profesionales y t\u00E9cnicos en las ciencias, las humanidades y las artes, necesarios y eficientes para coadyuvar a las transformaciones que demanda el desarrollo nacional sostenible;\nd) contribuir a la formaci\u00F3n de una conciencia cr\u00EDtica-reflexiva de la sociedad dominicana, no dependiente, enmarcada solidariamente en los principios sustentados por los pueblos que luchan por su independencia y bienestar;\ne) promover y desarrollar investigaciones cient\u00EDficas, human\u00EDsticas, tecnol\u00F3gicas y art\u00EDsticas, tendentes a mejorar las condiciones materiales y espirituales de la sociedad dominicana; a desentra\u00F1ar las causas esenciales del subdesarrollo, la dependencia y los problemas que como consecuencia de ello le afecten, as\u00ED como, sugerir, aportar soluciones y contribuir a aumentar el acervo de conocimientos de la humanidad;\nf) difundir los ideales de la cultura de paz, progreso, justicia social, equidad de g\u00E9nero y respeto a los derechos humanos, a fin de contribuir a la formaci\u00F3n de una conciencia colectiva basada en esos valores;\ng) desarrollar sus funciones de acuerdo a la \u00E9tica y el rigor cient\u00EDfico e intelectual;\nh) fomentar en el seno de la Instituci\u00F3n un esp\u00EDritu permanente de cr\u00EDtica y autocr\u00EDtica con miras al cabal cumplimiento de la misi\u00F3n universitaria;\ni) promover la racionalidad filos\u00F3fica, cient\u00EDfica, la sensibilidad art\u00EDstica, la innovaci\u00F3n y la creatividad; y\nj) impulsar la defensa de los recursos naturales y del medio ambiente.",
+      "PaginaInicio": 13,
+      "PaginaFin": 14
+    },
+    {
+      "Id": "art-8",
+      "NumeroArticulo": 8,
+      "Etiqueta": "Art\u00EDculo 8",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "La Universidad tiene como visi\u00F3n: Ser una instituci\u00F3n de excelencia y liderazgo acad\u00E9mico, gestionada con eficiencia, acreditada nacional e internacionalmente, con un personal docente, investigador, extensionista y egresados de alta calificaci\u00F3n; creadora de conocimientos cient\u00EDficos y nuevas tecnolog\u00EDas; sustentada en valores; reconocida por su contribuci\u00F3n al desarrollo humano con equidad y al desarrollo de una sociedad democr\u00E1tica y solidaria.",
+      "PaginaInicio": 14,
+      "PaginaFin": 14
+    },
+    {
+      "Id": "art-9",
+      "NumeroArticulo": 9,
+      "Etiqueta": "Art\u00EDculo 9",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "La Universidad est\u00E1 orientada hacia el respeto y la defensa de la dignidad humana y se sustenta en los siguientes valores:\na) solidaridad;\nb) transparencia;\nc) verdad;\nd) igualdad;\ne) libertad;\nf) equidad;\ng) tolerancia;\nh) paz;\ni) responsabilidad; y\nj) convivencia",
+      "PaginaInicio": 14,
+      "PaginaFin": 14
+    },
+    {
+      "Id": "art-10",
+      "NumeroArticulo": 10,
+      "Etiqueta": "Art\u00EDculo 10",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "Las actividades de la Universidad deben dirigirse fundamentalmente hacia:\na) el incremento de la educaci\u00F3n, con el fin de servir a los intereses de la naci\u00F3n;\nb) la preparaci\u00F3n de profesionales en el n\u00FAmero adecuado para satisfacer las necesidades de la sociedad;\nc) el adiestramiento t\u00E9cnico especializado, de acuerdo con las exigencias de desarrollo del pa\u00EDs;\nd) la investigaci\u00F3n como medio para la ense\u00F1anza, la comprensi\u00F3n de los m\u00E9todos cient\u00EDficos y el establecimiento de la verdad;\ne) el desarrollo de actividades de extensi\u00F3n cultural y cient\u00EDfica;\nf) la capacitaci\u00F3n del personal docente, de investigaci\u00F3n y de extensi\u00F3n necesarios para la Universidad y el pa\u00EDs;\ng) la promoci\u00F3n, organizaci\u00F3n y est\u00EDmulo de la investigaci\u00F3n cient\u00EDfica, human\u00EDstica y tecnol\u00F3gica de problemas nacionales y universales;\nh) la afirmaci\u00F3n, desde su plano rector, de los valores espirituales y de los derechos humanos; e\ni) el fortalecimiento del intercambio cultural con las instituciones universitarias de todas partes del mundo para participar en la tarea universal de la investigaci\u00F3n cient\u00EDfica y desarrollar la comprensi\u00F3n y la cooperaci\u00F3n internacionales.",
+      "PaginaInicio": 15,
+      "PaginaFin": 15
+    },
+    {
+      "Id": "art-11",
+      "NumeroArticulo": 11,
+      "Etiqueta": "Art\u00EDculo 11",
+      "Titulo": "Naturaleza, Misi\u00F3n, Principios y Fines",
+      "Capitulo": "Cap\u00EDtulo I: De la Universidad, Misi\u00F3n, Principios y Fines",
+      "Seccion": "",
+      "Texto": "Los criterios que deben regir la Universidad para alcanzar las metas descritas en el art\u00EDculo anterior, deben ser, entre otros:\na) un criterio nacional, regional y mundial que haga prevalecer los valores propios, las necesidades de nuestro desarrollo y la vinculaci\u00F3n con el resto del mundo;\nb) un criterio moral que obligue a la Universidad, como instituci\u00F3n, y a cada uno de sus miembros, como tales, a respetar y defender la verdad, la libertad, la dignidad humana y los principios \u00E9ticos;\nc) un criterio de autonom\u00EDa que involucre el mantenimiento del fuero universitario y una completa independencia en los \u00E1mbitos administrativo, educativo, pol\u00EDtico, religioso y econ\u00F3mico;\nd) un criterio cualitativo en todos los \u00F3rdenes, tanto en lo referente a la preparaci\u00F3n acad\u00E9mica, como a la formaci\u00F3n del ser humano, que estimule la capacidad de pensar, comprender y desarrollar una funci\u00F3n \u00FAtil para la sociedad;\ne) un criterio cuantitativo cuyo fin sea educar a un n\u00FAmero cada vez mayor de personas; y\nf) un criterio econ\u00F3mico que contribuya al mejor aprovechamiento de los recursos materiales y humanos, a fin de permitir a la sociedad un m\u00E1ximo rendimiento con la menor inversi\u00F3n de sus disponibilidades financieras y sin duplicidad de esfuerzos. C DllUrs",
+      "PaginaInicio": 16,
+      "PaginaFin": 17
+    },
+    {
+      "Id": "art-12",
+      "NumeroArticulo": 12,
+      "Etiqueta": "Art\u00EDculo 12",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "La Universidad est\u00E1 integrada por:\na) sus instituciones culturales, cient\u00EDficas, art\u00EDsticas y t\u00E9cnicas;\nb) el personal acad\u00E9mico (docente, investigador y extensionista) de grado y posgrado, activo y jubilado;\nc) los estudiantes debidamente matriculados, de grado y posgrado;\nd) el personal administrativo, activo y jubilado; y\ne) los egresados de la Universidad.",
+      "PaginaInicio": 17,
+      "PaginaFin": 17
+    },
+    {
+      "Id": "art-13",
+      "NumeroArticulo": 13,
+      "Etiqueta": "Art\u00EDculo 13",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "La Universidad tiene una estructura m\u00FAltiple, compuesta por un conjunto de organismos que act\u00FAan interrelacionados y que en cada caso constituyen expresiones sist\u00E9micas para los fines y funciones. La estructura est\u00E1 integrada de la siguiente manera:\na) Estructura de gobierno: La estructura de gobierno est\u00E1 compuesta por los organismos que tienen por misi\u00F3n trazar las pol\u00EDticas y adoptar las decisiones que convengan para los fines de la Instituci\u00F3n. Estos organismos son de dos categor\u00EDas: Colegiados y Unipersonales. Est\u00E1n contenidos en este Estatuto y en los Reglamentos aprobados por el Consejo Universitario. Son colegiados los siguientes: a ) el Claustro Mayor;\nb) el Claustro Menor;\nc) el Consejo Universitario;\nd) las Asambleas de Facultad;\ne) los Consejos Directivos de Facultad;\nf) las Asambleas de Recintos y Centros;\ng) los Consejos Directivos de Recintos y Centros;\nh) las Asambleas de las Escuelas;\ni) los Subconsejos Directivos de las Escuelas;\nj) los Consejos de los Institutos;\nk) la Asamblea de C\u00E1tedra;\nl) el Consejo General de Posgrado de la Universidad;\nm) el Consejo General de Investigaciones Cient\u00EDficas de la Universidad;\nn) el Consejo General de Extensi\u00F3n de la Universidad; \u00F1) las Comisiones de Investigaci\u00F3n por Facultad;\no) el Consejo de Posgrado de Facultad; y\np) el Comit\u00E9 Acad\u00E9mico de Posgrado por Escuela. Son unipersonales los siguientes:\na) la Rector\u00EDa y Vicerrector\u00EDas;\nb) la Secretar\u00EDa General;\nc) los Decanatos y Vicedecanatos;\nd) las Direcciones y Subdirecciones de los Recintos, Centros y Subcentros;\ne) las Direcciones de las Escuelas;\nf) las Direcciones de los Institutos;\ng) la Coordinaci\u00F3n de C\u00E1tedra;\nh) la Direcci\u00F3n General de Postgrado;\ni) la Direcci\u00F3n General de Investigaciones Cient\u00EDficas;\nj) las Direcciones de Posgrado por Facultad; y\nk) las Direcciones de Investigaciones por Facultad.\nb) Estructura acad\u00E9mica La estructura acad\u00E9mica de la Universidad est\u00E1 compuesta, en su contenido, por la oferta curricular aprobada, y en su forma, por el conjunto de unidades que llevan a cabo, en estrecha relaci\u00F3n, los trabajos de docencia en el grado y el posgrado, la investigaci\u00F3n y la extensi\u00F3n, para validar sus pr\u00E1cticas y acrecentar el acervo cultural. Las unidades que llevan a cabo la oferta curricular de la Universidad corresponden a los siguientes niveles:\na) nivel T\u00E9cnico Superior;\nb) nivel de Grado; y\nc) nivel de Posgrado.\nc) Estructura administrativa La estructura administrativa de la Universidad est\u00E1 compuesta por las unidades de administraci\u00F3n que realizan tareas que sirven de apoyo al desarrollo de las funciones de docencia, investigaci\u00F3n y extensi\u00F3n y al logro de los fines de la Instituci\u00F3n.",
+      "PaginaInicio": 17,
+      "PaginaFin": 19
+    },
+    {
+      "Id": "art-14",
+      "NumeroArticulo": 14,
+      "Etiqueta": "Art\u00EDculo 14",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "La funci\u00F3n acad\u00E9mica de la Universidad se llevar\u00E1 a cabo, fundamentalmente, a trav\u00E9s de las Facultades, Recintos, Centros y Subcentros:\nA) las Facultades son las siguientes:\na) Humanidades;\nb) Ciencias;\nc) Ciencias Econ\u00F3micas y Sociales;\nd) Ciencias Jur\u00EDdicas y Pol\u00EDticas;\ne) Ingenier\u00EDa y Arquitectura;\nf) Ciencias de la Salud;\ng) Ciencias Agron\u00F3micas y Veterinarias;\nh) Artes; e\ni) Ciencias de la Educaci\u00F3n.\nB) los Recintos, Centros y Subcentros ser\u00E1n aprobados por el Claustro Menor a propuesta del Consejo Universitario.\nP\u00E1rrafo:.- Los Recintos, Centros y Subcentros existentes, as\u00ED como los que sean creados, se denominar\u00E1n: Universidad Aut\u00F3noma de Santo Domingo, y a continuaci\u00F3n el nombre Recinto, Centro o Subcentro, seg\u00FAn corresponda, y el nombre de la ciudad donde est\u00E1n ubicados.",
+      "PaginaInicio": 19,
+      "PaginaFin": 20
+    },
+    {
+      "Id": "art-15",
+      "NumeroArticulo": 15,
+      "Etiqueta": "Art\u00EDculo 15",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "Las resoluciones de los organismos colegiados ser\u00E1n ejecutadas por sus m\u00E1ximos ejecutivos:\na) las del Claustro Mayor, las del Claustro Menor y las del Consejo Universitario por el Rector o Rectora;\nb) las de las Asambleas y de los Consejos Directivos de las Facultades por los Decanos/as;\nc) las de las Asambleas y de los Subconsejos Directivos de las Escuelas por los Directores/as; y\nd) las de las Asambleas y los Consejos Directivos de los Recintos por sus m\u00E1ximos ejecutivos y las de los Centros por los Directores/as.",
+      "PaginaInicio": 20,
+      "PaginaFin": 20
+    },
+    {
+      "Id": "art-16",
+      "NumeroArticulo": 16,
+      "Etiqueta": "Art\u00EDculo 16",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "Las Facultades son las unidades fundamentales de la Universidad, constituidas por un m\u00EDnimo de dos escuelas. Su funci\u00F3n docente, de investigaci\u00F3n y extensi\u00F3n est\u00E1 organizada por:\na) las C\u00E1tedras;\nb) las Escuelas; y\nc) los Institutos.\nP\u00E1rrafo:.- Cada Facultad funciona con una estructura org\u00E1nica conforme a sus peculiares necesidades de ense\u00F1anza te\u00F3rica, pr\u00E1ctica y de investigaci\u00F3n, as\u00ED como de servicio a la comunidad.",
+      "PaginaInicio": 20,
+      "PaginaFin": 21
+    },
+    {
+      "Id": "art-17",
+      "NumeroArticulo": 17,
+      "Etiqueta": "Art\u00EDculo 17",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "Las Escuelas son unidades acad\u00E9micas integradas por varias c\u00E1tedras correspondientes a una misma rama de las humanidades, las ciencias, las artes y las tecnolog\u00EDas, mediante las cuales y a trav\u00E9s de diferentes medios se desarrollan las funciones de docencia, investigaci\u00F3n y extensi\u00F3n. No habr\u00E1 m\u00E1s de una Escuela en la Universidad para una disciplina.",
+      "PaginaInicio": 21,
+      "PaginaFin": 21
+    },
+    {
+      "Id": "art-18",
+      "NumeroArticulo": 18,
+      "Etiqueta": "Art\u00EDculo 18",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "Cada Escuela funciona adscrita a una Facultad y su actividad acad\u00E9mica es desarrollada por las c\u00E1tedras. Las Escuelas administran las carreras de grado y las carreras del nivel t\u00E9cnico superior, coordinando las asignaturas que ense\u00F1an en las distintas Facultades. En dichas Escuelas se originan los programas de cuarto nivel.",
+      "PaginaInicio": 21,
+      "PaginaFin": 21
+    },
+    {
+      "Id": "art-19",
+      "NumeroArticulo": 19,
+      "Etiqueta": "Art\u00EDculo 19",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "La C\u00E1tedra es la unidad acad\u00E9mica b\u00E1sica, responsable, en primera instancia, de la planificaci\u00F3n, organizaci\u00F3n, supervisi\u00F3n, evaluaci\u00F3n y control de las funciones de docencia, investigaci\u00F3n y extensi\u00F3n. Est\u00E1 integrada por el profesor o profesores que tengan a su cargo una o varias asignaturas.",
+      "PaginaInicio": 21,
+      "PaginaFin": 21
+    },
+    {
+      "Id": "art-20",
+      "NumeroArticulo": 20,
+      "Etiqueta": "Art\u00EDculo 20",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "La Universidad establece un Ciclo B\u00E1sico Com\u00FAn obligatorio para todas las carreras; un ciclo de formaci\u00F3n general y un ciclo profesionalizante para cada carrera. Un reglamento especificar\u00E1 la aplicaci\u00F3n de este art\u00EDculo",
+      "PaginaInicio": 21,
+      "PaginaFin": 21
+    },
+    {
+      "Id": "art-21",
+      "NumeroArticulo": 21,
+      "Etiqueta": "Art\u00EDculo 21",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "Los Institutos son organismos adscritos a las Facultades, destinados al trabajo de investigaci\u00F3n y a contribuir al perfeccionamiento de la docencia, en coordinaci\u00F3n con las escuelas, las c\u00E1tedras y las unidades de posgrado. Su principal funci\u00F3n es la de fomentar la b\u00FAsqueda de nuevos conocimientos y tecnolog\u00EDas.",
+      "PaginaInicio": 22,
+      "PaginaFin": 22
+    },
+    {
+      "Id": "art-22",
+      "NumeroArticulo": 22,
+      "Etiqueta": "Art\u00EDculo 22",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "La Universidad tendr\u00E1 diversos organismos destinados a complementar las labores que se realizan dentro de las Facultades, Recintos, Centros y Subcentros y estar\u00E1n adscritos a la Rector\u00EDa y a las diferentes Vicerrector\u00EDas, seg\u00FAn sus funciones y afinidad, que determinar\u00E1 el Consejo Universitario C Dli\u00F3dedro ursio",
+      "PaginaInicio": 22,
+      "PaginaFin": 23
+    },
+    {
+      "Id": "art-23",
+      "NumeroArticulo": 23,
+      "Etiqueta": "Art\u00EDculo 23",
+      "Titulo": "Planificaci\u00F3n y Organismos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo III: Planificaci\u00F3n y Organismos de Gobierno",
+      "Seccion": "",
+      "Texto": "El cumplimiento de la misi\u00F3n universitaria y su desarrollo integral se gu\u00EDan por el proceso de planificaci\u00F3n, realizado en sus funciones sustantivas de docencia, investigaci\u00F3n y extensi\u00F3n, as\u00ED como, en su administraci\u00F3n, por todos sus organismos, con la participaci\u00F3n de los diferentes sectores internos, tomando en cuenta los planes nacionales de desarrollo y las tendencias locales e internacionales en la educaci\u00F3n superior, la ciencia y la tecnolog\u00EDa.",
+      "PaginaInicio": 23,
+      "PaginaFin": 23
+    },
+    {
+      "Id": "art-24",
+      "NumeroArticulo": 24,
+      "Etiqueta": "Art\u00EDculo 24",
+      "Titulo": "Planificaci\u00F3n y Organismos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo III: Planificaci\u00F3n y Organismos de Gobierno",
+      "Seccion": "",
+      "Texto": "La Oficina de Planificaci\u00F3n Universitaria coordinar\u00E1 el sistema de planificaci\u00F3n de la Universidad, velar\u00E1 por su actualizaci\u00F3n y evaluaci\u00F3n, dise\u00F1ar\u00E1 y mantendr\u00E1 actualizado el sistema de seguimiento y control institucional, y emitir\u00E1 su opini\u00F3n previo a los cambios que se propongan realizar en la estructura org\u00E1nica y curricular de la Instituci\u00F3n. Su estructura y dem\u00E1s funciones est\u00E1n definidas en un Reglamento. C DeaUrsio",
+      "PaginaInicio": 23,
+      "PaginaFin": 25
+    },
+    {
+      "Id": "art-25",
+      "NumeroArticulo": 25,
+      "Etiqueta": "Art\u00EDculo 25",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "De acuerdo con la naturaleza de los asuntos a tratar, habr\u00E1 un Claustro Mayor y un Claustro Menor.",
+      "PaginaInicio": 25,
+      "PaginaFin": 25
+    },
+    {
+      "Id": "art-26",
+      "NumeroArticulo": 26,
+      "Etiqueta": "Art\u00EDculo 26",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "El Claustro Mayor es la autoridad m\u00E1xima de la Universidad Aut\u00F3noma de Santo Domingo. Est\u00E1 integrado por el personal acad\u00E9mico en servicio activo a partir de la categor\u00EDa de Adscrito, los profesores merit\u00EDsimos (activos o jubilados), los delegados estudiantiles, en un treinta y tres punto treinta y tres por ciento (33.33%) del total de los miembros del Claustro. A ese conjunto se le agregan los representantes del personal administrativo, en un dos por ciento (2%) del total de miembros del organismo.\nP\u00E1rrafo I.- Los representantes estudiantiles en el Claustro Mayor y los dem\u00E1s organismos de cogobierno, deben reunir, adem\u00E1s de la condici\u00F3n de no ser alumnos repitientes, la de haber aprobado el 30% de los cr\u00E9ditos de la carrera y tener un \u00EDndice acad\u00E9mico acumulado de 80 puntos o m\u00E1s.\nP\u00E1rrafo II.- Cuando el Claustro Mayor sesione con la finalidad de elegir a las m\u00E1ximas autoridades de la Universidad, su composici\u00F3n estar\u00E1 integrada por el personal acad\u00E9mico en servicio activo a partir de la categor\u00EDa de Adscrito, los profesores merit\u00EDsimos (activos o jubilados), los profesores ayudantes con m\u00E1s de dos a\u00F1os en servicio activo en una proporci\u00F3n igual al 2% del total de los profesores, los delegados estudiantiles, en una proporci\u00F3n igual al 5% del total de los profesores, y los representantes del personal administrativo en una proporci\u00F3n igual al 1% del total de los profesores.\nP\u00E1rrafo III:.- Para los casos de elecci\u00F3n de autoridades correspondientes a los dem\u00E1s organismos de la Universidad, rige la misma composici\u00F3n indicada en el p\u00E1rrafo anterior, con excepci\u00F3n de la participaci\u00F3n del personal administrativo, que s\u00F3lo est\u00E1 establecida para el Claustro Mayor.",
+      "PaginaInicio": 25,
+      "PaginaFin": 26
+    },
+    {
+      "Id": "art-27",
+      "NumeroArticulo": 27,
+      "Etiqueta": "Art\u00EDculo 27",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "El qu\u00F3rum requerido para que el Claustro Mayor pueda sesionar v\u00E1lidamente en una primera convocatoria es de no menos de un sesenta por ciento (60%) de los miembros inscritos. En caso de que el qu\u00F3rum no se completare dentro de la hora siguiente a la se\u00F1alada para la sesi\u00F3n, se har\u00E1 una segunda convocatoria, y para sesionar v\u00E1lidamente se requerir\u00E1 la participaci\u00F3n de m\u00E1s de la mitad de sus miembros inscritos. Para la aprobaci\u00F3n v\u00E1lida de sus decisiones se requiere m\u00E1s de la mitad de los votos depositados, salvo los casos en que este Estatuto establezca una proporci\u00F3n distinta.\nP\u00E1rrafo I.- Para que las elecciones del Rector y de los Vicerrectores sean v\u00E1lidas, deben votar, por lo menos, el sesenta por ciento (60%) de los miembros inscritos en el Claustro Mayor, y el triunfo lo obtendr\u00E1n quienes alcancen m\u00E1s de la mitad de los votos depositados, es decir, la mayor\u00EDa absoluta. El mismo porcentaje de votaci\u00F3n se requiere en los demas organismos eleccionarios.\nP\u00E1rrafo II.- En caso de que ning\u00FAn candidato alcance la mayor\u00EDa absoluta, los dos candidatos m\u00E1s votados ir\u00E1n a una segunda vuelta, y el triunfo lo obtendr\u00E1 aquel de los dos que alcance m\u00E1s votos, es decir, la mayor\u00EDa simple.",
+      "PaginaInicio": 26,
+      "PaginaFin": 26
+    },
+    {
+      "Id": "art-28",
+      "NumeroArticulo": 28,
+      "Etiqueta": "Art\u00EDculo 28",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "Son atribuciones del Claustro Mayor:\na) elegir al Rector/a y a los Vicerrectores/as en elecciones celebradas mediante votaci\u00F3n en urnas colocadas en las diferentes Facultades, Recintos, Centros y Subcentros, en horario de 8:00 a.m. a 8:00 p.m. y regidas por un reglamento aprobado por el Consejo Universitario;\nb) revocar de sus funciones, previa formalizaci\u00F3n de expedientes por parte del Consejo Universitario, al Rector/a y a los Vicerrectores/as, para lo cual ser\u00E1 necesario el voto no inferior a las dos terceras partes (2/3) del total de sus miembros inscritos.\nP\u00E1rrafo.- En caso de acusaci\u00F3n contra el/la Rector/a, presidir\u00E1 el Claustro Mayor el/la Vicerrector/a de m\u00E1s antig\u00FCedad en el servicio acad\u00E9mico. En ausencia de los/las Vicerrectores/as, presidir\u00E1 el Claustro Mayor el/la decano/a de mayor antig\u00FCedad en el servicio acad\u00E9mico;\nc) conocer y pronunciarse sobre situaciones extraordinarias que puedan afectar el normal desenvolvimiento de la Universidad, motivadas por factores internos o externos;\nd) decidir sobre la modificaci\u00F3n del Estatuto en lo concerniente a la Filosof\u00EDa, Principios y Fines de la Universidad, con el voto favorable de las dos terceras partes (2/3) de sus miembros inscritos;\ne) crear y suprimir, previa recomendaci\u00F3n del Claustro Menor o del Consejo Universitario, las Vicerrector\u00EDas y Facultades para el mejor desarrollo de la Instituci\u00F3n;\nf) decidir sobre los dem\u00E1s asuntos que no han sido expresamente atribuidos a otra autoridad u organismo; y\ng) el Claustro Mayor puede ser convocado por el Claustro Menor, el Consejo Universitario, el/la Rector/a o por lo menos el veinte por ciento (20%) de sus miembros. En todo caso, la convocatoria deber\u00E1 detallar la agenda que la motiva.\nP\u00E1rrafo.- El/la Rector/a deber\u00E1 convocar al Consejo Universitario, para informarle, dentro de las 72 horas de recibida la convocatoria al Claustro y fijar la fecha para su celebraci\u00F3n en un plazo no mayor de 30 d\u00EDas, luego de haberse recibido la solicitud.",
+      "PaginaInicio": 27,
+      "PaginaFin": 28
+    },
+    {
+      "Id": "art-29",
+      "NumeroArticulo": 29,
+      "Etiqueta": "Art\u00EDculo 29",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "El Claustro Menor est\u00E1 integrado por el Consejo Universitario, los profesores elegidos para ese fin en un sesenta y seis punto sesenta y siete por ciento (66.67%) del organismo y la representaci\u00F3n de los estudiantes en el treinta y tres punto treinta y tres por ciento (33.33%) de dicho organismo. A ese conjunto se le agregan los representantes del personal administrativo en un dos por ciento (2%) del total de integrantes del organismo. El Claustro Menor tendr\u00E1 una composici\u00F3n equivalente al quince por ciento (15%) del Claustro Mayor, en una cantidad de miembros no menor de trescientos (300) y no mayor de quinientos (500).\nP\u00E1rrafo I.- Los profesores ser\u00E1n elegidos mediante sufragio universal convocado para tal fin y con base en un reglamento aprobado al efecto.\nP\u00E1rrafo II.- La representaci\u00F3n profesoral se elegir\u00E1 en proporci\u00F3n al universo profesoral de cada Facultad.",
+      "PaginaInicio": 28,
+      "PaginaFin": 28
+    },
+    {
+      "Id": "art-30",
+      "NumeroArticulo": 30,
+      "Etiqueta": "Art\u00EDculo 30",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "El qu\u00F3rum requerido para que el Claustro Menor pueda sesionar v\u00E1lidamente en una primera convocatoria es de no menos de un sesenta por ciento (60%) de sus miembros inscritos. En caso de que el qu\u00F3rum no se completare dentro de la hora siguiente de la se\u00F1alada para la sesi\u00F3n, se har\u00E1 una segunda convocatoria, y para sesionar v\u00E1lidamente se requerir\u00E1 la presencia de m\u00E1s de la mitad de sus miembros inscritos. Para la aprobaci\u00F3n v\u00E1lida de sus decisiones se requiere m\u00E1s de la mitad de los votos depositados, salvo los casos en que este Estatuto establezca una proporci\u00F3n distinta.\nP\u00E1rrafo I.- El Claustro Menor se reunir\u00E1 ordinariamente al inicio de cada semestre acad\u00E9mico y extraordinariamente en los casos en que las atribuciones que le confiere este Estatuto lo requieran, convocado por el/ la Rector/a, el Consejo Universitario o por lo menos el veinte por ciento (20%), de sus miembros inscritos.\nP\u00E1rrafo II.- Las decisiones del Claustro Menor podr\u00E1n ser apeladas ante el Claustro Mayor a solicitud del 20% de sus integrantes.",
+      "PaginaInicio": 28,
+      "PaginaFin": 29
+    },
+    {
+      "Id": "art-31",
+      "NumeroArticulo": 31,
+      "Etiqueta": "Art\u00EDculo 31",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "Son atribuciones del Claustro Menor:\na) decidir sobre reformas al Estatuto Org\u00E1nico por el voto favorable de las dos terceras partes (2/3) de sus miembros inscritos, a excepci\u00F3n de aquellos aspectos que son reservados al Claustro Mayor;\nb) proponerle al Claustro Mayor la supresi\u00F3n y creaci\u00F3n de las Vicerrector\u00EDas y Facultades, para el mejor desenvolvimiento de la Universidad;\nc) conocer la memoria anual que presentar\u00E1 el/la Rector/a;\nd) otorgar el t\u00EDtulo de Doctor Honoris Causa a las personas merecedoras de tal distinci\u00F3n por las obras que hayan realizado en favor del progreso y la cultura del pa\u00EDs y/o de la humanidad. La solicitud debe ser motivada e ir al Consejo Universitario, previa recomendaci\u00F3n del Consejo Directivo de la Facultad correspondiente;\ne) instruir al Consejo Universitario para que ejecute los acuerdos y resoluciones adoptadas por este organismo;\nf) acusar, con el voto favorable de las dos terceras partes (2/3), ante el Claustro Mayor al Rector o a los Vicerrectores si faltaren gravemente al cumplimiento de sus deberes y observaren mala conducta notoria;\ng) aprobar el Plan Estrat\u00E9gico de Desarrollo de la Instituci\u00F3n y las pol\u00EDticas del per\u00EDodo de gobierno de las autoridades electas;\nh) crear y suprimir Recintos, Centros y Subcentros a propuesta del Consejo Universitario. C DeejUrsio",
+      "PaginaInicio": 29,
+      "PaginaFin": 31
+    },
+    {
+      "Id": "art-32",
+      "NumeroArticulo": 32,
+      "Etiqueta": "Art\u00EDculo 32",
+      "Titulo": "Direcci\u00F3n Superior",
+      "Capitulo": "Cap\u00EDtulo V: Del Consejo Universitario",
+      "Seccion": "",
+      "Texto": "El Consejo Universitario lo componen, con derecho a voz y voto, el Rector/a, quien lo presidir\u00E1, los Vicerrectores/as, los Decanos/as, un representante de los Recintos Universitarios, un representante de los Centros Universitarios, los delegados/as estudiantiles, dos representantes del gremio profesoral, un representante del gremio de los trabajadores/as de apoyo a las labores acad\u00E9micas. La representaci\u00F3n estudiantil ser\u00E1 de un 33.33% de la totalidad de los miembros del Consejo. El/la Secretario/a General de la Universidad es el Secretario/a del Consejo, con voz, pero sin voto.\nP\u00E1rrafo.- La elecci\u00F3n de la representaci\u00F3n estudiantil, profesoral y de los servidores de apoyo a la labor acad\u00E9mica ser\u00E1 determinada a trav\u00E9s de los reglamentos correspondientes.",
+      "PaginaInicio": 31,
+      "PaginaFin": 31
+    },
+    {
+      "Id": "art-33",
+      "NumeroArticulo": 33,
+      "Etiqueta": "Art\u00EDculo 33",
+      "Titulo": "Direcci\u00F3n Superior",
+      "Capitulo": "Cap\u00EDtulo V: Del Consejo Universitario",
+      "Seccion": "",
+      "Texto": "El Consejo Universitario debe reunirse, ordinariamente, dos veces al mes, convocado por el/la Rector/a, y extraordinariamente, en todas las ocasiones en que las atribuciones que le confiere este Estatuto lo requieran, convocado por el/la Rector/a, por un/a Vicerrector/a o por dos de sus miembros. Deliberar\u00E1 v\u00E1lidamente con las dos terceras partes (2/3) de sus miembros y adoptar\u00E1 sus acuerdos por la mayor\u00EDa absoluta de los presentes. En caso de empate, decidir\u00E1 el voto de quien presida la sesi\u00F3n.",
+      "PaginaInicio": 31,
+      "PaginaFin": 31
+    },
+    {
+      "Id": "art-34",
+      "NumeroArticulo": 34,
+      "Etiqueta": "Art\u00EDculo 34",
+      "Titulo": "Direcci\u00F3n Superior",
+      "Capitulo": "Cap\u00EDtulo V: Del Consejo Universitario",
+      "Seccion": "",
+      "Texto": "Son atribuciones del Consejo Universitario:\na) aprobar y coordinar los planes de estudios y de funcionamiento de las distintas unidades acad\u00E9micas de la Universidad, elaborados por los Consejos Directivos de las Facultades y aprobados por la Asamblea de cada Facultad;\nb) reglamentar y supervisar el desenvolvimiento de las actividades administrativas y fiscalizar los ingresos y gastos de la Instituci\u00F3n;\nc) reglamentar todo lo referente a matr\u00EDculas, inscripciones, asistencia, ex\u00E1menes, investiduras, t\u00EDtulos y actos acad\u00E9micos de la Universidad;\nd) aprobar las colaciones de estudios de acuerdo con las normas internas de cada Facultad y declarar equivalencias de estudios hechos en el extranjero, previa consideraci\u00F3n de los antecedentes de cada caso, las recomendaciones del Consejo Directivo de la Facultad correspondiente y tomando en cuenta los convenios con instituciones extranjeras;\ne) reglamentar el r\u00E9gimen disciplinario de los profesores, empleados y estudiantes. Sin embargo, en caso de que la sanci\u00F3n contra uno o m\u00E1s estudiantes sea impugnada por el m\u00E1ximo organismo estudiantil, la decisi\u00F3n final corresponder\u00E1 al Claustro Menor;\nf) acusar ante el Claustro Mayor Universitario al/la Rector/a o a los/las Vicerrectores/as, si faltaren en el cumplimiento de sus deberes u observaren mala conducta notoria;\ng) fijar las tarifas de los derechos que deber\u00E1n pagar los estudiantes y graduandos de la Universidad por concepto de matr\u00EDcula, examen, expedici\u00F3n de t\u00EDtulos o por cualesquiera otros motivos;\nh) nombrar los profesores, previo cumplimiento de los requisitos establecidos por las Facultades y los reglamentos que han sido aprobados por el Consejo Universitario;\ni) nombrar, con calidad de merit\u00EDsimos, a los profesores titulares de relevante labor, con un m\u00EDnimo de diez a\u00F1os de docencia, previo informe de la Asamblea de Facultad correspondiente. Los profesores merit\u00EDsimos ser\u00E1n investidos en un acto acad\u00E9mico solemne y podr\u00E1n continuar sirviendo a la Universidad;\nj) aprobar la organizaci\u00F3n y reglamentaci\u00F3n de nuevas Escuelas e Institutos, propuestas por los Consejos Directivos y las Asambleas de Facultad, as\u00ED como la reorganizaci\u00F3n, reforma o supresi\u00F3n de esos organismos;\nk) reglamentar los requisitos para que los profesores universitarios puedan optar por el t\u00EDtulo de Maestro/a o Doctor/a en sus Facultades respectivas;\nl) autorizar al Rector o Rectora y a los/las Vicerrectores/as a dictar c\u00E1tedras;\nm) fijar y ajustar, dentro de los l\u00EDmites establecidos, en el presupuesto universitario, las escalas de los sueldos y beneficios que correspondan a los profesores, funcionarios y empleados de la Universidad, conforme a la naturaleza y cuant\u00EDa de la labor que rinda cada uno de ellos. La carrera administrativa tendr\u00E1 como l\u00EDmite superior el sueldo del Vicesecretario/a General; la carrera acad\u00E9mica tendr\u00E1 como l\u00EDmite superior el sueldo del Profesor Titular; y la gerencia acad\u00E9mica tendr\u00E1 como l\u00EDmite superior el sueldo del Rector o Rectora;\nn) contratar los servicios de extranjeros como profesores especiales, para dictar c\u00E1tedras por un per\u00EDodo no mayor de un a\u00F1o, con derecho a renovar, si fuere necesario, los contratos de acuerdo con el Estatuto y reglamentos vigentes. Para la selecci\u00F3n de esos profesores se solicitar\u00E1 la opini\u00F3n favorable del Consejo Directivo de la Facultad correspondiente; \u00F1) conocer del presupuesto general de la Universidad y aprobarlo, previo informe de los organismos t\u00E9cnicos correspondientes;\no) conocer de los reglamentos relativos a los gastos presupuestales y aprobarlos;\np) autorizar los gastos extraordinarios;\nq) autorizar al/la Rector/a para que act\u00FAe en justicia como demandante;\nr) resolver los conflictos de competencia entre los distintos organismos universitarios;\ns) conferir, por escrito, la representaci\u00F3n de la Universidad en los casos en que fuere necesario y en ocasi\u00F3n de misiones en el exterior;\nt) representar a la Universidad y fijar su posici\u00F3n frente a la sociedad y a la opini\u00F3n p\u00FAblica;\nu) sancionar la elecci\u00F3n de los/as Directores/as de Escuelas e institutos hecha por las Asambleas respectivas;\nv) nombrar a los/as Directores/as de los organismos contemplados en el",
+      "PaginaInicio": 32,
+      "PaginaFin": 34
+    },
+    {
+      "Id": "art-22-2",
+      "NumeroArticulo": 22,
+      "Etiqueta": "Art\u00EDculo 22",
+      "Titulo": "Organizaci\u00F3n Acad\u00E9mica y Territorial",
+      "Capitulo": "Cap\u00EDtulo II: Estructura, Facultades, Escuelas, Recintos, Centros y Subcentros",
+      "Seccion": "",
+      "Texto": "de este Estatuto, por per\u00EDodos de cuatro a\u00F1os, previo conocimiento de los resultados de los concursos de oposici\u00F3n realizados, excepto aquellos cargos que sean de libre nombramiento;\nw) crear y suprimir cargos administrativos y docentes, as\u00ED como autorizar el nombramiento de los funcionarios y empleados de la Universidad, previo conocimiento de los resultados de los concursos de oposici\u00F3n realizados.\nx) nombrar edificios, estructuras e instalaciones f\u00EDsicas en general;\ny) modificar, por causa justificada y por petici\u00F3n de la Asamblea de Facultad correspondiente, los jurados examinadores nombrados por los/as Decanos/as o Directores/as de unidades acad\u00E9micas. C lctoa",
+      "PaginaInicio": 34,
+      "PaginaFin": 35
+    },
+    {
+      "Id": "art-35",
+      "NumeroArticulo": 35,
+      "Etiqueta": "Art\u00EDculo 35",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VI: De la Rector\u00EDa y del Rector/a",
+      "Seccion": "",
+      "Texto": "La Rector\u00EDa est\u00E1 presidida por un Rector o Rectora, que para ser electo (a) requiere ser dominicano (a), mayor de edad, en pleno ejercicio de los derechos civiles y pol\u00EDticos, acad\u00E9mico (a) en servicio activo, con no menos de diez (10) a\u00F1os de carrera acad\u00E9mica, la cual se inicia con la categor\u00EDa de adscrito (a), tener grado de maestro (a) o doctor (a) (PhD), y haber desempe\u00F1ado alguna funci\u00F3n acad\u00E9mica de direcci\u00F3n en la UASD.\nP\u00E1rrafo.- El/la Rector/a prestar\u00E1 juramento ante el Rector/a saliente o ante quien sustituya v\u00E1lidamente a \u00E9ste.",
+      "PaginaInicio": 35,
+      "PaginaFin": 35
+    },
+    {
+      "Id": "art-36",
+      "NumeroArticulo": 36,
+      "Etiqueta": "Art\u00EDculo 36",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VI: De la Rector\u00EDa y del Rector/a",
+      "Seccion": "",
+      "Texto": "El/la Rector/a es el m\u00E1ximo ejecutivo de la Universidad y permanecer\u00E1 en sus funciones cuatro (4) a\u00F1os. Este per\u00EDodo de tiempo regir\u00E1 para todos los dem\u00E1s funcionarios electos, y entrar\u00E1 en vigencia en las elecciones del 2014.\nParrafo I.- Ning\u00FAn funcionario electo podr\u00E1 presentarse a la reelecci\u00F3n en el per\u00EDodo siguiente a su mandato para la misma investidura.\nParrafo II.- La disposici\u00F3n contenida en el p\u00E1rrafo anterior se aplicar\u00E1 a partir de los electos en febrero del 2014.",
+      "PaginaInicio": 35,
+      "PaginaFin": 35
+    },
+    {
+      "Id": "art-37",
+      "NumeroArticulo": 37,
+      "Etiqueta": "Art\u00EDculo 37",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VI: De la Rector\u00EDa y del Rector/a",
+      "Seccion": "",
+      "Texto": "En caso de renuncia, destituci\u00F3n, jubilaci\u00F3n, muerte o impedimento definitivo del Rector o de la Rectora, se proceder\u00E1 a una nueva elecci\u00F3n dentro de los treinta d\u00EDas de producida la vacante, por el resto del per\u00EDodo para el cual fue elegido. Durante ese lapso ejercer\u00E1 las funciones de Rector/a, interinamente, el Vicerrector/a que obtenga el voto favorable de las dos terceras partes del Consejo Universitario.\nP\u00E1rrafo.- En los casos en que sea necesario sustituir interinamente al Rector/a, el Consejo Universitario escoger\u00E1 a uno de los/as Vicerrectores/as.",
+      "PaginaInicio": 36,
+      "PaginaFin": 36
+    },
+    {
+      "Id": "art-38",
+      "NumeroArticulo": 38,
+      "Etiqueta": "Art\u00EDculo 38",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VI: De la Rector\u00EDa y del Rector/a",
+      "Seccion": "",
+      "Texto": "Son atribuciones del Rector o Rectora:\na) velar por el cumplimiento del Estatuto, de los reglamentos y resoluciones del Claustro Mayor, Claustro Menor y Consejo Universitario;\nb) presidir las sesiones del Claustro Mayor, del Claustro Menor y del Consejo Universitario;\nc) presidir de oficio, cuando lo considere oportuno, las sesiones de las Comisiones y Grupos de Trabajo que no sean organismos de gobierno y dependan directamente de la autoridad del Claustro Mayor, Claustro Menor y Consejo Universitario;\nd) representar a la Universidad y actuar por ella como demandante o demandada en las acciones judiciales. Para actuar en Justicia como demandante necesita la autorizaci\u00F3n del Consejo Universitario;\ne) proponer al Claustro Menor la concesi\u00F3n del t\u00EDtulo de Doctor Honoris Causa, a solicitud de alg\u00FAn Consejo Directivo de Facultad;\nf) delegar funciones cuando lo estime necesario y mantener continua supervisi\u00F3n de la labor universitaria en todos sus aspectos, cuidando de que los funcionarios, los profesores, los estudiantes y el personal administrativo cumplan sus respectivas obligaciones;\ng) autorizar, con su firma y la del/la Tesorero/a, las transacciones financieras de la Universidad, excepto las que, por acuerdo del Consejo Universitario, fueren delegadas a otros funcionarios u organismos. A falta de uno o de ambos funcionarios, firmar\u00E1n quienes los sustituyan legalmente;\nh) disponer los gastos ordinarios, contemplados en el presupuesto y de los extraordinarios aprobados por el Consejo Universitario;\ni) resolver, de acuerdo con el Estatuto y los reglamentos vigentes, los asuntos administrativos;\nj) nombrar los encargados y empleados de los cargos de libre nombramiento;\nk) autorizar con su firma los diplomas, certificados y otros documentos que otorgue el Consejo Universitario. Los t\u00EDtulos ser\u00E1n firmados, adem\u00E1s, por el/la Decano/a o el/la Director/a de la unidad acad\u00E9mica correspondiente, y registrados por el/la Secretario/a General de la Universidad;\nl) mantener informado al Consejo Universitario acerca de las principales actividades de la Universidad;\nm) impulsar iniciativas para el mejoramiento de la Instituci\u00F3n;\nn) rendir anualmente al Claustro Menor una Memoria sobre la labor de la Universidad. En esta Memoria, propondr\u00E1, adem\u00E1s, las mejoras o reformas proyectadas; \u00F1) asumir cualquier funci\u00F3n de car\u00E1cter administrativo no confiada a otro funcionario u organismo;\no) suspender a cualquier funcionario o empleado administrativo por faltas graves, con obligaci\u00F3n de someter el caso, en el t\u00E9rmino de quince (15) d\u00EDas, al organismo correspondiente para que sea conocido; y\np) llamar en auxilio la fuerza p\u00FAblica en caso de que la seguridad personal de los universitarios y universitarias y los bienes de la Instituci\u00F3n se encuentren en peligro. Cul Dlitos",
+      "PaginaInicio": 36,
+      "PaginaFin": 39
+    },
+    {
+      "Id": "art-39",
+      "NumeroArticulo": 39,
+      "Etiqueta": "Art\u00EDculo 39",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VII: De los Vicerrectores y Vicerrector\u00EDas",
+      "Seccion": "",
+      "Texto": "La Universidad cuenta con cuatro Vicerrectores/as, elegidos por el Claustro Mayor, quienes deber\u00E1n reunir las mismas condiciones requeridas para ser Rector o Rectora y agotar\u00E1n el mismo per\u00EDodo que \u00E9ste. Los/as Vicerrectores/as son: Docente, de Investigaci\u00F3n y Posgrado, de Extensi\u00F3n y Administrativo. Asumen funciones contenidas en este Estatuto y las que el /la Rector/a les asigne.",
+      "PaginaInicio": 39,
+      "PaginaFin": 39
+    },
+    {
+      "Id": "art-40",
+      "NumeroArticulo": 40,
+      "Etiqueta": "Art\u00EDculo 40",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VII: De los Vicerrectores y Vicerrector\u00EDas",
+      "Seccion": "",
+      "Texto": "Son funciones del Vicerrector/a Docente:\na) dise\u00F1ar, en coordinaci\u00F3n con las diferentes estructuras docentes, las pol\u00EDticas relacionadas con la docencia, presencial, semipresencial, virtual y a distancia, y presentarlas al Consejo Universitario para su aprobaci\u00F3n;\nb) mantener una supervisi\u00F3n y adecuaci\u00F3n permanentes de los programas de la educaci\u00F3n presencial, de la educaci\u00F3n semipresencial, de la educaci\u00F3n virtual y a distancia en general de los estudios de grado;\nc) velar por la actualizaci\u00F3n del personal docente de la Instituci\u00F3n;\nd) tener un inventario e informaci\u00F3n actualizada de todos los programas y resultados semestrales de la educaci\u00F3n presencial, de la educaci\u00F3n virtual y a distancia en general y otras modalidades de ense\u00F1anza de la Instituci\u00F3n;\ne) dirigir todos los asuntos relacionados con la docencia de grado;\nf) presidir la Comisi\u00F3n de Asuntos Docentes del Consejo Universitario;\ng) evaluar el desarrollo de la docencia y los aspectos relativos a su normal desenvolvimiento;\nh) velar por el cumplimiento de la Carrera Acad\u00E9mica;\ni) presentar un informe al final de cada semestre de la labor de su Vicerrector\u00EDa;\nj) articular la docencia con la investigaci\u00F3n y la extensi\u00F3n; y\nk) cumplir con las dem\u00E1s funciones asignadas por el Consejo Universitario o el/la Rector/a.",
+      "PaginaInicio": 39,
+      "PaginaFin": 40
+    },
+    {
+      "Id": "art-41",
+      "NumeroArticulo": 41,
+      "Etiqueta": "Art\u00EDculo 41",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VII: De los Vicerrectores y Vicerrector\u00EDas",
+      "Seccion": "",
+      "Texto": "Son funciones del Vicerrector/a de Investigaci\u00F3n y Posgrado:\na) dise\u00F1ar, en coordinaci\u00F3n con las diferentes estructuras de investigaci\u00F3n y posgrado, las pol\u00EDticas relacionadas con el \u00E1rea de Investigaci\u00F3n y posgrado y presentarlas al Consejo Universitario para su aprobaci\u00F3n;\nb) presidir el Consejo General de Investigaciones Cient\u00EDficas y el Consejo General de Posgrado;\nc) mantener actualizadas las l\u00EDneas de investigaci\u00F3n, los programas y proyectos de investigaci\u00F3n, y los programas de cuarto nivel;\nd) mantener intercambios con los organismos nacionales y extranjeros que realizan investigaci\u00F3n cient\u00EDfica y posgrado;\ne) asegurar la integraci\u00F3n de la investigaci\u00F3n con la docencia y la extensi\u00F3n, proponiendo los instrumentos administrativos correspondientes;\nf) difundir los resultados de las investigaciones cient\u00EDficas y de las actividades de posgrado, y presentar informes semestrales de su gesti\u00F3n;\ng) presidir la Comisi\u00F3n de Investigaci\u00F3n y Posgrado del Consejo Universitario;\nh) administrar el funcionamiento del Fondo General Concursable para la Investigaci\u00F3n de la Universidad, de acuerdo al reglamento correspondiente, y supervisar la ejecuci\u00F3n de otros fondos y programas de investigaci\u00F3n y de posgrado;\ni) coordinar y ejecutar junto a los dem\u00E1s Vicerrectores/as y Decanos/as los planes de especializaci\u00F3n y formaci\u00F3n del cuarto nivel;\nj) gestionar el registro de propiedad intelectual (patentes, creaciones, dise\u00F1os, modelos de utilidad, derechos de autor y conexos, obtenciones vegetales, circuitos integrados, entre otros);\nk) presentar informes semestrales de su gesti\u00F3n; y\nl) cumplir con todas las dem\u00E1s funciones asignadas por el Consejo Universitario o por el/la Rector/a.",
+      "PaginaInicio": 40,
+      "PaginaFin": 41
+    },
+    {
+      "Id": "art-42",
+      "NumeroArticulo": 42,
+      "Etiqueta": "Art\u00EDculo 42",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VII: De los Vicerrectores y Vicerrector\u00EDas",
+      "Seccion": "",
+      "Texto": "Son funciones del Vicerrector/a de Extensi\u00F3n:\na) dise\u00F1ar, en coordinaci\u00F3n con las Facultades, Recintos y Centros y las estructuras del \u00E1rea de extensi\u00F3n, los planes, programas y las pol\u00EDticas de extensi\u00F3n para el conocimiento y la aprobaci\u00F3n del Consejo Universitario;\nb) coordinar con los organismos institucionales, los planes, programas y actividades de extensi\u00F3n y servicio comunitario;\nc) presidir el Consejo de Extensi\u00F3n y la Comisi\u00F3n de Extensi\u00F3n del Consejo Universitario;\nd) mantener actualizados los recursos de la Universidad en materia de extensi\u00F3n;\ne) articular la extensi\u00F3n con la docencia y la investigaci\u00F3n;\nf) presentar informes semestrales de su gesti\u00F3n; y\ng) cumplir con todas las dem\u00E1s funciones asignadas por el Consejo Universitario o el/la Rector/a.",
+      "PaginaInicio": 41,
+      "PaginaFin": 42
+    },
+    {
+      "Id": "art-43",
+      "NumeroArticulo": 43,
+      "Etiqueta": "Art\u00EDculo 43",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VII: De los Vicerrectores y Vicerrector\u00EDas",
+      "Seccion": "",
+      "Texto": "Son funciones del Vicerrector/a Administrativo/a:\na) presentar al Consejo Universitario los planes y programas relacionados con la elevaci\u00F3n de la capacidad del personal administrativo;\nb) supervisar los planes de seguridad social del personal docente y administrativo;\nc) supervisar las actividades administrativas de la Universidad;\nd) presidir la Comisi\u00F3n de Asuntos Administrativos del Consejo Universitario;\ne) coordinar las labores de las dependencias del \u00E1rea administrativa;\nf) ser el supervisor inmediato de todos los funcionarios administrativos;\ng) velar por el cumplimiento de la Carrera Administrativa;\nh) coordinar la elaboraci\u00F3n del presupuesto anual de la Instituci\u00F3n, y presentar informes, por lo menos cada semestre de su ejecuci\u00F3n;\ni) firmar los documentos financieros que le autorice el Consejo Universitario o le delegue el/la Rector/a; y\nj) cumplir con todas las dem\u00E1s funciones asignadas por el Consejo Universitario o el/la Rector/a. C DeStiGel eVistiGel",
+      "PaginaInicio": 42,
+      "PaginaFin": 43
+    },
+    {
+      "Id": "art-44",
+      "NumeroArticulo": 44,
+      "Etiqueta": "Art\u00EDculo 44",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VIII: De la Secretar\u00EDa General",
+      "Seccion": "",
+      "Texto": "La Universidad tendr\u00E1 un/a Secretario/a General y un/a Vicesecretario/a General. La designaci\u00F3n del Secretario/a General y del Vicesecretario/a General corresponde al Consejo Universitario. El/la Secretario/a General permanecer\u00E1 en sus funciones por el tiempo que dure el per\u00EDodo electivo, salvo que haya cometido faltas en sus funciones que ameriten su destituci\u00F3n.",
+      "PaginaInicio": 43,
+      "PaginaFin": 43
+    },
+    {
+      "Id": "art-45",
+      "NumeroArticulo": 45,
+      "Etiqueta": "Art\u00EDculo 45",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VIII: De la Secretar\u00EDa General",
+      "Seccion": "",
+      "Texto": "Para ser Secretario/a General se requiere ser dominicano/a, estar en pleno ejercicio de sus derechos civiles y pol\u00EDticos, ser profesor de la Universidad y reunir como m\u00EDnimo, adem\u00E1s, los siguientes requisitos: una formaci\u00F3n acad\u00E9mica por lo menos de maestr\u00EDa, 8 a\u00F1os o m\u00E1s de carrera acad\u00E9mica y haber desempe\u00F1ado alg\u00FAn cargo de direcci\u00F3n en la Universidad.",
+      "PaginaInicio": 43,
+      "PaginaFin": 43
+    },
+    {
+      "Id": "art-46",
+      "NumeroArticulo": 46,
+      "Etiqueta": "Art\u00EDculo 46",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VIII: De la Secretar\u00EDa General",
+      "Seccion": "",
+      "Texto": "El cargo de Vicesecretario/a General ser\u00E1 ocupado por un/a servidor/a administrativo/a que sea profesional y que haya ascendido de acuerdo con el escalaf\u00F3n establecido en la Carrera Administrativa de la Universidad.",
+      "PaginaInicio": 43,
+      "PaginaFin": 43
+    },
+    {
+      "Id": "art-47",
+      "NumeroArticulo": 47,
+      "Etiqueta": "Art\u00EDculo 47",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VIII: De la Secretar\u00EDa General",
+      "Seccion": "",
+      "Texto": "Cuando coincidan en una misma persona las calidades de profesor/a en servicio activo y Secretario/a General o Vicesecretario/a General, \u00E9stos solamente podr\u00E1n tener docencia en las horas que no correspondan al horario de trabajo en la Secretar\u00EDa General de la Universidad.",
+      "PaginaInicio": 44,
+      "PaginaFin": 44
+    },
+    {
+      "Id": "art-48",
+      "NumeroArticulo": 48,
+      "Etiqueta": "Art\u00EDculo 48",
+      "Titulo": "Autoridades Ejecutivas",
+      "Capitulo": "Cap\u00EDtulo VIII: De la Secretar\u00EDa General",
+      "Seccion": "",
+      "Texto": "Son deberes y atribuciones del Secretario/a General:\na) preparar los asuntos y expedientes cuyo conocimiento corresponda al Claustro Mayor, Claustro Menor y al Consejo Universitario. Asistir a las sesiones de estos organismos y redactar las actas, as\u00ED como los acuerdos que se tomaren, excepto en los casos en que estos organismos deleguen en uno o varios de sus miembros, en calidad de Comisi\u00F3n Especial, la redacci\u00F3n de dichos acuerdos y actas;\nb) recibir, distribuir y tramitar, previo conocimiento y aprobaci\u00F3n del Rector o Rectora, la correspondencia de la Universidad;\nc) mantener, en forma organizada y bajo su vigilancia, los archivos de la Universidad;\nd) suscribir, conjuntamente con el Rector o Rectora, las actas y los acuerdos del Claustro Mayor, Claustro Menor y del Consejo Universitario, los t\u00EDtulos, certificados y otros documentos que expida la Universidad; y\ne) cumplir con las dem\u00E1s obligaciones que le asigne el Rector o el Consejo Universitario.\nP\u00E1rrafo: El/la Vicesecretario/a General asumir\u00E1 las funciones del Secretario/a General en caso de su ausencia temporal. En caso de ausencia definitiva, el Consejo Universitario designar\u00E1 un nuevo Secretario/a General para completar el per\u00EDodo. C DlaAadFult",
+      "PaginaInicio": 44,
+      "PaginaFin": 45
+    },
+    {
+      "Id": "art-49",
+      "NumeroArticulo": 49,
+      "Etiqueta": "Art\u00EDculo 49",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo IX: De la Asamblea de Facultad",
+      "Seccion": "",
+      "Texto": "La Asamblea de Facultad la constituyen: el/la Decano/a, quien la presidir\u00E1, los profesores en servicio activo pertenecientes a la Carrera Acad\u00E9mica, profesores merit\u00EDsimos, activos y jubilados, y los delegados estudiantiles. La representaci\u00F3n estudiantil ser\u00E1 del 33.33% del total de los miembros de la Asamblea. Ser\u00E1 convocada con agenda espec\u00EDfica por el/la Decano/a, el Consejo Directivo o el 20% de sus integrantes. El/la Vicedecano/a har\u00E1 las veces de Secretario/a. Sin embargo, la composici\u00F3n de la Asamblea Eleccionaria para elegir decanos y vicedecanos se regir\u00E1 conforme est\u00E1 establecido en el p\u00E1rrafo III del Art\u00EDculo 26.",
+      "PaginaInicio": 45,
+      "PaginaFin": 45
+    },
+    {
+      "Id": "art-50",
+      "NumeroArticulo": 50,
+      "Etiqueta": "Art\u00EDculo 50",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo IX: De la Asamblea de Facultad",
+      "Seccion": "",
+      "Texto": "El qu\u00F3rum requerido para celebrar sesi\u00F3n ser\u00E1 el sesenta por ciento (60%) del total de los miembros inscritos. Si el qu\u00F3rum no se completare dentro de la hora siguiente de la se\u00F1alada para la sesi\u00F3n, se har\u00E1 una segunda convocatoria, y para sesionar v\u00E1lidamente se requerir\u00E1 la presencia de m\u00E1s de la mitad de sus miembros inscritos. Las resoluciones ser\u00E1n v\u00E1lidas cuando tengan el voto favorable de la mayor\u00EDa de los miembros presentes. La votaci\u00F3n ser\u00E1 secreta, salvo cuando la Asamblea misma disponga que sea nominal y p\u00FAblica; esto \u00FAltimo no ser\u00E1 posible cuando se trate de la elecci\u00F3n del/la Decano/a y del Vicedecano/a.\nP\u00E1rrafo.- La fecha y la forma en que deber\u00E1 reunirse la Asamblea ser\u00E1n se\u00F1aladas en el Reglamento de cada Facultad.",
+      "PaginaInicio": 45,
+      "PaginaFin": 45
+    },
+    {
+      "Id": "art-51",
+      "NumeroArticulo": 51,
+      "Etiqueta": "Art\u00EDculo 51",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo IX: De la Asamblea de Facultad",
+      "Seccion": "",
+      "Texto": "Son atribuciones de la Asamblea de Facultad:\na) elegir el/la Decano/a y el/la Vicedecano/a;\nb) hacer observaciones, por v\u00EDa del/la Decano/a, a los acuerdos del Consejo Universitario que interesen a sus respectivas Facultades; sin embargo, deber\u00E1n someterse finalmente al juicio del Consejo Universitario;\nc) rendir informe al Consejo Universitario acerca de los asuntos sometidos por \u00E9ste;\nd) proponer al Consejo Universitario, por v\u00EDa del/la Decano/a, las medidas que estimare necesarias en relaci\u00F3n con la docencia y el funcionamiento de la Facultad;\ne) autorizar al/la Decano/a o su representante ante el Consejo Universitario para que se acuse ante el Claustro Mayor, al Rector/a o a los/las Vicerrectores/as en los casos de evidencias de incumplimiento de sus deberes o mala conducta notoria;\nf) conocer de las quejas o sugerencias que formulen los estudiantes de la Facultad a trav\u00E9s de sus delegados;\ng) aprobar su Reglamento;\nh) aprobar y someter al Consejo Universitario los planes de estudios y funcionamiento de las unidades acad\u00E9micas bajo su dependencia; e\ni) resolver los asuntos de la Facultad que no hayan sido expresamente atribuidos a otros organismos.",
+      "PaginaInicio": 46,
+      "PaginaFin": 46
+    },
+    {
+      "Id": "art-52",
+      "NumeroArticulo": 52,
+      "Etiqueta": "Art\u00EDculo 52",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo IX: De la Asamblea de Facultad",
+      "Seccion": "",
+      "Texto": "Cuando las atribuciones de la Asamblea de Facultad entren en conflicto con las del Consejo Directivo o las del Decano/a, la primera ejercer\u00E1 las atribuciones en cuesti\u00F3n. CX DloejdFult",
+      "PaginaInicio": 46,
+      "PaginaFin": 47
+    },
+    {
+      "Id": "art-53",
+      "NumeroArticulo": 53,
+      "Etiqueta": "Art\u00EDculo 53",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo X: Del Consejo Directivo de Facultad",
+      "Seccion": "",
+      "Texto": "El Consejo Directivo de Facultad estar\u00E1 constituido por el/la Decano/a, quien lo presidir\u00E1; el Vicedecano/a, quien funcionar\u00E1 como Secretario/a; los/las Directores/as de Escuelas, de Institutos y de Posgrado pertenecientes a la Facultad, el/la Director/a de Investigaci\u00F3n de la Facultad, tres profesores representantes de la Asociaci\u00F3n de Profesores de la Facultad, y una representaci\u00F3n estudiantil equivalente al 33.33% de la totalidad de los miembros. Tambi\u00E9n formar\u00E1n parte del Consejo Directivo de Facultad los profesores merit\u00EDsimos de la Facultad.",
+      "PaginaInicio": 47,
+      "PaginaFin": 47
+    },
+    {
+      "Id": "art-54",
+      "NumeroArticulo": 54,
+      "Etiqueta": "Art\u00EDculo 54",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo X: Del Consejo Directivo de Facultad",
+      "Seccion": "",
+      "Texto": "Las resoluciones y disposiciones del Consejo Directivo de Facultad deber\u00E1n ser comunicadas por escrito, regularmente, a todos los miembros de la Asamblea de la Facultad y del Consejo Universitario.",
+      "PaginaInicio": 47,
+      "PaginaFin": 47
+    },
+    {
+      "Id": "art-55",
+      "NumeroArticulo": 55,
+      "Etiqueta": "Art\u00EDculo 55",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo X: Del Consejo Directivo de Facultad",
+      "Seccion": "",
+      "Texto": "Cualquier miembro del Consejo Directivo podr\u00E1 apelar ante la Asamblea de la Facultad correspondiente las disposiciones que considere arbitrarias o contrarias al Estatuto Org\u00E1nico o a los reglamentos vigentes.",
+      "PaginaInicio": 47,
+      "PaginaFin": 47
+    },
+    {
+      "Id": "art-56",
+      "NumeroArticulo": 56,
+      "Etiqueta": "Art\u00EDculo 56",
+      "Titulo": "Gobierno de las Facultades",
+      "Capitulo": "Cap\u00EDtulo X: Del Consejo Directivo de Facultad",
+      "Seccion": "",
+      "Texto": "Son atribuciones del Consejo Directivo de Facultad:\na) elaborar el Reglamento Interno de la Facultad y sus organismos dependientes, que ser\u00E1 remitido a la Asamblea de la Facultad para su aprobaci\u00F3n o modificaci\u00F3n;\nb) reglamentar y supervisar la generaci\u00F3n y las asignaciones de fondos y la ejecuci\u00F3n de las actividades administrativas de la Facultad;\nc) aprobar el proyecto de presupuesto anual de la Facultad, y someterlo, v\u00EDa el/la Decano/a, al Consejo Universitario, a m\u00E1s tardar sesenta d\u00EDas antes de la fecha en que este organismo deba conocerlo;\nd) cumplir los deberes que le asignen la Asamblea de la Facultad y el Consejo Universitario;\ne) elaborar los reglamentos concernientes a las obligaciones del Cuerpo Docente, Investigador y Extensionista de la Facultad;\nf) someter al Consejo Universitario cualquier propuesta que considere de lugar en relaci\u00F3n con la docencia y hacerle las recomendaciones necesarias al personal docente, investigador y extensionista;\ng) proponer al Consejo Universitario los t\u00EDtulos y certificaciones que la Universidad puede conferir por los estudios realizados y definir el campo de ejercicio que estos t\u00EDtulos o certificaciones cubran, preferiblemente de acuerdo con las clasificaciones internacionales;\nh) elaborar los reglamentos que regir\u00E1n para la obtenci\u00F3n de t\u00EDtulos acad\u00E9micos;\ni) someter al Consejo Universitario, por la v\u00EDa del/la Decano/a, las colaciones y equivalencias de estudios hechos en otras instituciones universitarias de acuerdo con los reglamentos vigentes y teniendo en cuenta los convenios con instituciones extranjeras;\nj) elaborar los planes de estudio y someterlos a la Asamblea de la Facultad coordin\u00E1ndolos entre s\u00ED y con los de las dem\u00E1s Facultades;\nk) aprobar los programas de las distintas asignaturas y coordinarlos, previa recomendaci\u00F3n de la Direcci\u00F3n de las Escuelas y de los Institutos correspondientes;\nl) crear los organismos y comisiones de trabajo que considere convenientes para el buen funcionamiento y cumplimiento de sus fines;\nm) acusar ante la Asamblea de la Facultad al/la Decano/a y al/la Vicedecano/a, por incumplimiento o mala conducta notorios, previa formalizaci\u00F3n de expediente, para lo cual ser\u00E1 necesario el voto por lo menos de las dos terceras partes (2/3) de la matr\u00EDcula del organismo; y\nn) conocer de las violaciones a las normas universitarias cometidas por sus profesores y estudiantes, y aplicar, en primera instancia, las sanciones correspondientes seg\u00FAn la gravedad de la falta. Los involucrados tienen el derecho de apelaci\u00F3n por ante el Consejo Universitario. Un reglamento especificar\u00E1 el procedimiento correspondiente. C DlaDid Dtoadela",
+      "PaginaInicio": 47,
+      "PaginaFin": 51
+    },
+    {
+      "Id": "art-57",
+      "NumeroArticulo": 57,
+      "Etiqueta": "Art\u00EDculo 57",
+      "Titulo": "Direcci\u00F3n de Facultades y Escuelas",
+      "Capitulo": "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela",
+      "Seccion": "",
+      "Texto": "Habr\u00E1 un/una Decano/a y un/una Vicedecano/a por cada Facultad. Para ser Decano/a es indispensable ser dominicano, mayor de edad, estar en pleno ejercicio de los derechos civiles y pol\u00EDticos, ser profesor/a en servicio activo y cumplir, adem\u00E1s, con los requisitos m\u00EDnimos siguientes: tener al menos el grado de maestr\u00EDa o su equivalente, haber sido Coordinador /a de C\u00E1tedra o haber desempe\u00F1ado una funci\u00F3n acad\u00E9mica de direcci\u00F3n y tener 10 a\u00F1os o m\u00E1s de carrera acad\u00E9mica.",
+      "PaginaInicio": 51,
+      "PaginaFin": 51
+    },
+    {
+      "Id": "art-58",
+      "NumeroArticulo": 58,
+      "Etiqueta": "Art\u00EDculo 58",
+      "Titulo": "Direcci\u00F3n de Facultades y Escuelas",
+      "Capitulo": "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela",
+      "Seccion": "",
+      "Texto": "El Decano/a ser\u00E1 elegido por la Asamblea de la Facultad, convocada \u00FAnicamente para ese fin. Permanecer\u00E1 cuatro (4) a\u00F1os en sus funciones. La elecci\u00F3n ser\u00E1 secreta y se tendr\u00E1 por elegido al que re\u00FAna la mayor\u00EDa absoluta de los votos depositados. En caso de que ning\u00FAn candidato alcance la mayor\u00EDa absoluta, es decir, m\u00E1s de la mitad de los votos depositados en la primera vuelta, se decidir\u00E1 conforme a lo establecido en el p\u00E1rrafo II del Art\u00EDculo 27.",
+      "PaginaInicio": 51,
+      "PaginaFin": 51
+    },
+    {
+      "Id": "art-59",
+      "NumeroArticulo": 59,
+      "Etiqueta": "Art\u00EDculo 59",
+      "Titulo": "Direcci\u00F3n de Facultades y Escuelas",
+      "Capitulo": "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela",
+      "Seccion": "",
+      "Texto": "En cada Facultad habr\u00E1 un Vicedecano/a, encargado de la Secretar\u00EDa del Decanato y, adem\u00E1s, con las atribuciones y funciones que le se\u00F1ale el Decano. El Vicedecano/a cumplir\u00E1 la misma jornada del Decano/a y le sustituir\u00E1, con todas sus atribuciones, en caso de ausencia temporal de \u00E9ste.",
+      "PaginaInicio": 51,
+      "PaginaFin": 51
+    },
+    {
+      "Id": "art-60",
+      "NumeroArticulo": 60,
+      "Etiqueta": "Art\u00EDculo 60",
+      "Titulo": "Direcci\u00F3n de Facultades y Escuelas",
+      "Capitulo": "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela",
+      "Seccion": "",
+      "Texto": "Para ser Vicedecano/a se requieren las mismas condiciones exigidas para ser Decano/a. El Vicedecano/a ser\u00E1 elegido por el mismo per\u00EDodo y en la misma forma que el Decano/a y simult\u00E1neamente en la misma Asamblea de la Facultad.",
+      "PaginaInicio": 52,
+      "PaginaFin": 52
+    },
+    {
+      "Id": "art-61",
+      "NumeroArticulo": 61,
+      "Etiqueta": "Art\u00EDculo 61",
+      "Titulo": "Direcci\u00F3n de Facultades y Escuelas",
+      "Capitulo": "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela",
+      "Seccion": "",
+      "Texto": "Son atribuciones del Decano/a:\na) representar a la Facultad;\nb) asistir a las sesiones del Consejo Universitario;\nc) informar semestralmente al Consejo Universitario acerca de las labores de la Facultad e indicar las disposiciones que juzgue necesarias para el buen funcionamiento de la misma;\nd) cumplir y hacer cumplir en su Facultad las disposiciones del Claustro Mayor, Claustro Menor, del Consejo Universitario, de la Asamblea de Facultad y del Consejo Directivo;\ne) nombrar los Jurados Examinadores en su Facultad, siguiendo para ello las recomendaciones de los Directores de Escuelas e Institutos correspondientes;\nf) supervisar las actividades docentes y administrativas de su Facultad;\ng) informar mensualmente al Consejo Universitario acerca de la inasistencia de los profesores a clases, asambleas, Consejos Directivos de Facultad y ex\u00E1menes, as\u00ED como de los motivos de las mismas;\nh) presidir las sesiones de la Asamblea y del Consejo Directivo de la Facultad;\ni) presidir de oficio las deliberaciones de cualquier organismo dependiente de la Facultad;\nj) comunicar al Consejo Universitario las decisiones de la Asamblea y del Consejo Directivo de la Facultad;\nk) informar al Consejo Universitario acerca de las solicitudes de colaciones, equivalencias, convalidaciones y rev\u00E1lidas de estudios y t\u00EDtulos acad\u00E9micos elevadas a la Facultad; y\nl) cumplir con los dem\u00E1s deberes que le asignen el Consejo o el/la Rector/a.",
+      "PaginaInicio": 52,
+      "PaginaFin": 53
+    },
+    {
+      "Id": "art-62",
+      "NumeroArticulo": 62,
+      "Etiqueta": "Art\u00EDculo 62",
+      "Titulo": "Direcci\u00F3n de Facultades y Escuelas",
+      "Capitulo": "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela",
+      "Seccion": "",
+      "Texto": "Para el desempe\u00F1o de sus labores, el Decano/a estar\u00E1 dedicado de manera exclusiva al servicio de la Facultad, incluyendo las horas de docencia que establezca el reglamento correspondiente.",
+      "PaginaInicio": 53,
+      "PaginaFin": 53
+    },
+    {
+      "Id": "art-63",
+      "NumeroArticulo": 63,
+      "Etiqueta": "Art\u00EDculo 63",
+      "Titulo": "Direcci\u00F3n de Facultades y Escuelas",
+      "Capitulo": "Cap\u00EDtulo XI: De los Decanos, Vicedecanos y Directores de Escuela",
+      "Seccion": "",
+      "Texto": "Habr\u00E1 un Director/a por cada Escuela. Para ser Director/a de una Escuela es indispensable ser dominicano, mayor de edad, estar en pleno ejercicio de los derechos civiles y pol\u00EDticos, ser profesor en servicio activo, haber desempe\u00F1ado en la Facultad, por el per\u00EDodo que indiquen los reglamentos, alguna de las siguientes funciones: Coordinador/a de C\u00E1tedra o Director/a de la Oficina de Planificaci\u00F3n Sectorial (OPLASE) o Encargado/a de Posgrado o Director de Investigaci\u00F3n o Director/a de alg\u00FAn Instituto, habiendo llegado a ella por elecci\u00F3n o por concurso, y cumplir, adem\u00E1s, con los requisitos m\u00EDnimos siguientes: tener al menos el grado de maestr\u00EDa o su equivalente y tener un minimo de 7 a\u00F1os en la Carrera Acad\u00E9mica.\nP\u00E1rrafo I.- Los Directores de Escuela ser\u00E1n elegidos exclusivamente por la asamblea de la Escuela.\nParrafo II.- La composici\u00F3n de la asamblea eleccionaria para elegir directores de escuelas se regir\u00E1 por lo establecido en el p\u00E1rrafo III del",
+      "PaginaInicio": 53,
+      "PaginaFin": 53
+    },
+    {
+      "Id": "art-26-2",
+      "NumeroArticulo": 26,
+      "Etiqueta": "Art\u00EDculo 26",
+      "Titulo": "\u00D3rganos Supremos de Gobierno",
+      "Capitulo": "Cap\u00EDtulo IV: Del Claustro Mayor y Claustro Menor",
+      "Seccion": "",
+      "Texto": "del el Estatuto Org\u00E1nico.\nP\u00E1rrafo III.- El/la Director/a de Escuela desempe\u00F1ar\u00E1 sus labores bajo un r\u00E9gimen de contrataci\u00F3n de dedicaci\u00F3n exclusiva, incluyendo las horas de docencia que establezca el reglamento correspondiente.\nTransitorio.- Los nuevos requisitos aprobados por el Claustro Mayor en las sesiones del 2012, relativos a la elecci\u00F3n del Director/a de Escuela entrar\u00E1n en vigencia en las elecciones que siguen a las de 2014. C Deri",
+      "PaginaInicio": 53,
+      "PaginaFin": 55
+    },
+    {
+      "Id": "art-64",
+      "NumeroArticulo": 64,
+      "Etiqueta": "Art\u00EDculo 64",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "La ense\u00F1anza, la investigaci\u00F3n y la orientaci\u00F3n de los estudiantes estar\u00E1n encomendadas a los miembros del personal docente e investigador.",
+      "PaginaInicio": 55,
+      "PaginaFin": 55
+    },
+    {
+      "Id": "art-65",
+      "NumeroArticulo": 65,
+      "Etiqueta": "Art\u00EDculo 65",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El ingreso, permanencia, desarrollo, retiro o salida del personal acad\u00E9mico de la Universidad estar\u00E1 regido por un Sistema de Carrera Acad\u00E9mica, en el grado y el posgrado, concebido como un conjunto de derechos, deberes, prohibiciones, normas y procedimientos reguladores de las relaciones de trabajo y conducta entre la UASD y su personal acad\u00E9mico.\nP\u00E1rrafo: Al Reglamento de Carrera Acad\u00E9mica se adicionar\u00E1 un manual que establezca las categor\u00EDas, funciones y procedimientos, as\u00ED como la tabla salarial y de incentivos econ\u00F3micos adicionales.",
+      "PaginaInicio": 55,
+      "PaginaFin": 55
+    },
+    {
+      "Id": "art-66",
+      "NumeroArticulo": 66,
+      "Etiqueta": "Art\u00EDculo 66",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "La actividad acad\u00E9mica de la Universidad se realiza a trav\u00E9s del personal acad\u00E9mico, clasificado de la siguiente manera:\na) docente y auxiliares de Carrera en el Grado y el Posgrado;\nb) investigadores y auxiliares de Investigaci\u00F3n;\nc) extensionistas y auxiliares de Extensi\u00F3n; y\nd) docente e interinos en el Grado.",
+      "PaginaInicio": 55,
+      "PaginaFin": 55
+    },
+    {
+      "Id": "art-67",
+      "NumeroArticulo": 67,
+      "Etiqueta": "Art\u00EDculo 67",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El personal acad\u00E9mico descrito en los literales a, b y c del art\u00EDculo anterior tiene a su cargo los servicios ordinarios de docencia, investigaci\u00F3n y extensi\u00F3n a trav\u00E9s de las unidades acad\u00E9micas.",
+      "PaginaInicio": 56,
+      "PaginaFin": 56
+    },
+    {
+      "Id": "art-68",
+      "NumeroArticulo": 68,
+      "Etiqueta": "Art\u00EDculo 68",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El personal auxiliar de carrera se clasifica de la siguiente manera:\na) Monitor/a;\nb) Profesor/a Ayudante;\nc) Auxiliar de Investigaci\u00F3n; y\nd) Auxiliar de Extensi\u00F3n.\nP\u00E1rrafo I .- Es Auxiliar de Carrera aquel que, habiendo ingresado de acuerdo con los reglamentos vigentes, haya sido evaluado con resultados positivos durante tres semestres consecutivos, de conformidad con dichos reglamentos.\nP\u00E1rrafo II .- La permanencia del Auxiliar en la carrera depender\u00E1 de los resultados de las evaluaciones peri\u00F3dicas que establecen los reglamentos vigentes.\nP\u00E1rrafo III .- La Carrera Docente se inicia con el/la monitor/a de carrera. Para Profesor/a Ayudante se ingresar\u00E1 mediante concurso de oposici\u00F3n y cuando concurran aspirantes que hayan sido Monitores de Carrera se le otorgar\u00E1 un valor a la labor realizada como tales.\nP\u00E1rrafo IV .- Los Profesores Ayudantes concursar\u00E1n para pasar a Profesores Interinos, y se le otorgar\u00E1 un valor a la labor realizada como Ayudantes.",
+      "PaginaInicio": 56,
+      "PaginaFin": 56
+    },
+    {
+      "Id": "art-69",
+      "NumeroArticulo": 69,
+      "Etiqueta": "Art\u00EDculo 69",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El personal de la Carrera Acad\u00E9mica se clasifica en las siguientes categor\u00EDas:\na) Profesor Adscrito;\nb) Profesor Adjunto; y\nc) Profesor Titular.",
+      "PaginaInicio": 57,
+      "PaginaFin": 57
+    },
+    {
+      "Id": "art-70",
+      "NumeroArticulo": 70,
+      "Etiqueta": "Art\u00EDculo 70",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "La Carrera Acad\u00E9mica (docente, investigadora y extensionista), se inicia con la categor\u00EDa de Adscrito, quien ingresar\u00E1 a la Universidad mediante concurso de oposici\u00F3n, interno o externo.\nP\u00E1rrafo I.\n- Los Profesores Adscritos impartir\u00E1n ense\u00F1anza te\u00F3rica y pr\u00E1ctica; participar\u00E1n en la coordinaci\u00F3n y supervisi\u00F3n de la docencia; ofrecer\u00E1n tutor\u00EDa en las asignaturas de la c\u00E1tedra a que pertenezcan y podr\u00E1n participar en proyectos de investigaci\u00F3n y de extensi\u00F3n.\nP\u00E1rrafo II .- Los Profesores Adscritos ser\u00E1n evaluados una vez al a\u00F1o y la permanencia en sus funciones acad\u00E9micas depender\u00E1 de los resultados de esa evaluaci\u00F3n. Dichas evaluaciones ser\u00E1n realizadas por los Subconsejos Directivos de Escuela y los Consejos Directivos de Facultad, y la Direcci\u00F3n de Personal Acad\u00E9mico, en coordinaci\u00F3n con la C\u00E1tedra. Los resultados se remitir\u00E1n al Consejo Universitario para que los profesores sean separados o mantenidos en sus cargos.",
+      "PaginaInicio": 57,
+      "PaginaFin": 57
+    },
+    {
+      "Id": "art-71",
+      "NumeroArticulo": 71,
+      "Etiqueta": "Art\u00EDculo 71",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Adscrito, con por lo menos cinco a\u00F1os en esa categor\u00EDa, podr\u00E1 alcanzar la categor\u00EDa de Adjunto a trav\u00E9s de un concurso de oposici\u00F3n o por evaluaci\u00F3n que reconozca el m\u00E9rito a su labor, realizado por el Consejo Directivo de la Facultad, en coordinaci\u00F3n con la Direcci\u00F3n de Personal Acad\u00E9mico, conforme a la reglamentaci\u00F3n preparada al efecto. El Consejo Universitario tomar\u00E1 la decisi\u00F3n final sobre cada caso.",
+      "PaginaInicio": 57,
+      "PaginaFin": 57
+    },
+    {
+      "Id": "art-72",
+      "NumeroArticulo": 72,
+      "Etiqueta": "Art\u00EDculo 72",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "La labor del Profesor Adjunto deber\u00E1 ser evaluada cada dos (2) a\u00F1os por el Consejo Directivo de la Facultad, en coordinaci\u00F3n con la Direcci\u00F3n de Personal Acad\u00E9mico. Para tal fin, el coordinador/a de la catedra correspondiente asistir\u00E1 anualmente a un m\u00EDnimo de tres clases de las que deba impartir el profesor, y levantar\u00E1 acta de asistencia. Asimismo, el Consejo Directivo correspondiente, recabar\u00E1 la m\u00E1s amplia informaci\u00F3n sobre el nivel acad\u00E9mico del profesor, sin tener que indicar las fuentes de las informaciones, si est\u00E1n debidamente justificadas, y recomendar al Consejo Universitario su remoci\u00F3n, con expediente formalizado para el caso, cuando se compruebe que no posee las aptitudes necesarias para la docencia.",
+      "PaginaInicio": 58,
+      "PaginaFin": 58
+    },
+    {
+      "Id": "art-73",
+      "NumeroArticulo": 73,
+      "Etiqueta": "Art\u00EDculo 73",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Titular es el que ostenta la m\u00E1s alta categor\u00EDa en la ense\u00F1anza de su disciplina en la Universidad.",
+      "PaginaInicio": 58,
+      "PaginaFin": 58
+    },
+    {
+      "Id": "art-74",
+      "NumeroArticulo": 74,
+      "Etiqueta": "Art\u00EDculo 74",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "La categor\u00EDa de Profesor Titular se alcanza de la siguiente manera: Cuando, siendo Profesor Adjunto, con no menos de diez a\u00F1os en esa categor\u00EDa, el Consejo Directivo correspondiente, mediante expediente elaborado para el caso o por concurso, determine que sus m\u00E9ritos son tan relevantes, tomando en cuenta: antig\u00FCedad, aportes a la docencia, formaci\u00F3n acad\u00E9mica, investigaciones, compromiso institucional y conducta \u00E9tica que merece ser promovido a la categor\u00EDa de Titular. El Consejo Universitario deber\u00E1 sancionar, por voto mayoritario, la recomendaci\u00F3n que en ese sentido reciba del Consejo Directivo de la Facultad.\nP\u00E1rrafo: Un reglamento del Consejo Universitario establecer\u00E1 la normativa para la aplicaci\u00F3n de este art\u00EDculo.",
+      "PaginaInicio": 58,
+      "PaginaFin": 59
+    },
+    {
+      "Id": "art-75",
+      "NumeroArticulo": 75,
+      "Etiqueta": "Art\u00EDculo 75",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Titular debe realizar reuniones peri\u00F3dicas con los Adjuntos y Adscritos de la misma asignatura, a fin de conocer la marcha de los programas que ense\u00F1an. Deber\u00E1, asimismo, exponer ante el Consejo Directivo de la Facultad correspondiente todos los asuntos concernientes a su asignatura.",
+      "PaginaInicio": 59,
+      "PaginaFin": 59
+    },
+    {
+      "Id": "art-76",
+      "NumeroArticulo": 76,
+      "Etiqueta": "Art\u00EDculo 76",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Titular deber\u00E1 probar ante el Consejo Directivo, cada dos a\u00F1os, que sus programas y pr\u00E1cticas de ense\u00F1anza, al igual que su labor de investigaci\u00F3n cient\u00EDfica, avanzan conforme al progreso de la ciencia, mediante un recuento de su trabajo acad\u00E9mico sobre los asuntos de la asignatura que ense\u00F1a.\nP\u00E1rrafo.- Cuando, a juicio del Consejo Directivo, dicho Profesor Titular no haya demostrado que sus programas y pr\u00E1cticas de ense\u00F1anza est\u00E1n a la altura alcanzada por la ciencia, este organismo recomendar\u00E1 al Consejo Universitario, mediante expediente formalizado, que declare vacante el puesto de Profesor Titular en la asignatura.",
+      "PaginaInicio": 59,
+      "PaginaFin": 59
+    },
+    {
+      "Id": "art-77",
+      "NumeroArticulo": 77,
+      "Etiqueta": "Art\u00EDculo 77",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "En caso de ausencia o de incapacidad temporal del Profesor Titular, un Profesor Adjunto lo suplir\u00E1 en la asignatura.",
+      "PaginaInicio": 59,
+      "PaginaFin": 59
+    },
+    {
+      "Id": "art-78",
+      "NumeroArticulo": 78,
+      "Etiqueta": "Art\u00EDculo 78",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Cuando el n\u00FAmero de alumnos en una asignatura sea tan grande que obligue a la creaci\u00F3n de diversos grupos en diferentes tandas de clases, el Consejo Directivo de la Facultad correspondiente podr\u00E1 atribuir algunas horas de docencia a los Profesores Adjuntos de esa asignatura.",
+      "PaginaInicio": 59,
+      "PaginaFin": 59
+    },
+    {
+      "Id": "art-79",
+      "NumeroArticulo": 79,
+      "Etiqueta": "Art\u00EDculo 79",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Las diferentes categor\u00EDas del profesorado tendr\u00E1n validez individual para cada asignatura. Un/a mismo/a profesor/a podr\u00E1 pertenecer a diversas categor\u00EDas.",
+      "PaginaInicio": 60,
+      "PaginaFin": 60
+    },
+    {
+      "Id": "art-80",
+      "NumeroArticulo": 80,
+      "Etiqueta": "Art\u00EDculo 80",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Merit\u00EDsimo es aquel Profesor Titular que, adem\u00E1s de sobresalir en la docencia, la investigaci\u00F3n y la creaci\u00F3n profesional, realiza una obra ejemplar, dentro y fuera de la Universidad, en beneficio del progreso universitario y de la cultura nacional. La designaci\u00F3n de Profesor Merit\u00EDsimo est\u00E1 sujeta a la disposici\u00F3n contenida en el literal i) del Art\u00EDculo 34 del presente Estatuto.",
+      "PaginaInicio": 60,
+      "PaginaFin": 60
+    },
+    {
+      "Id": "art-81",
+      "NumeroArticulo": 81,
+      "Etiqueta": "Art\u00EDculo 81",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "La Universidad establecer\u00E1 un Sistema de Contrataci\u00F3n del Personal de Carrera Acad\u00E9mica (docente, investigador, extensionista), de grado, basado en las siguientes modalidades: contrataci\u00F3n exclusiva, contrataci\u00F3n a tiempo completo, contrataci\u00F3n a medio tiempo y contrataci\u00F3n parcial o por horas. El sistema se sustenta en la estabilidad del ingreso y en la dedicaci\u00F3n cada vez m\u00E1s exclusiva al servicio de la Universidad, cuyos compromisos espec\u00EDficos estar\u00E1n contenidos en el reglamento correspondiente.\nP\u00E1rrafo : La Universidad contratar\u00E1 para el nivel de posgrado el personal especializado necesario, seg\u00FAn se establezca en los reglamentos para estos fines.",
+      "PaginaInicio": 60,
+      "PaginaFin": 60
+    },
+    {
+      "Id": "art-82",
+      "NumeroArticulo": 82,
+      "Etiqueta": "Art\u00EDculo 82",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Para el ingreso, promoci\u00F3n, premiaci\u00F3n y otorgamiento de incentivos dentro de la Carrera Acad\u00E9mica se tomar\u00E1n en cuenta los criterios siguientes:\na) grados acad\u00E9micos alcanzados;\nb) producci\u00F3n intelectual;\nc) conducta moral y disciplinaria;\nd) compromiso, dedicaci\u00F3n y cumplimiento de sus deberes con la Instituci\u00F3n; y\ne) en igualdad de condiciones, se tomar\u00E1 en cuenta el tiempo en servicio.",
+      "PaginaInicio": 60,
+      "PaginaFin": 61
+    },
+    {
+      "Id": "art-83",
+      "NumeroArticulo": 83,
+      "Etiqueta": "Art\u00EDculo 83",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Las promociones de categor\u00EDas acad\u00E9micas ser\u00E1n ejecutadas de forma autom\u00E1tica al t\u00E9rmino del cumplimiento de los requisitos de tiempo de permanencia en el servicio activo y los resultados favorables de la Evaluaci\u00F3n Anual del Desempe\u00F1o del Personal Acad\u00E9mico, estableci\u00E9ndose un sistema de reconocimiento de m\u00E9ritos alcanzados, con la consecuente aplicaci\u00F3n de un programa de incentivos acad\u00E9micos y econ\u00F3micos diferenciados.",
+      "PaginaInicio": 61,
+      "PaginaFin": 61
+    },
+    {
+      "Id": "art-84",
+      "NumeroArticulo": 84,
+      "Etiqueta": "Art\u00EDculo 84",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Se instituye la Comisi\u00F3n de Apelaci\u00F3n del Personal Acad\u00E9mico, la cual deber\u00E1 ser integrada y reglamentada por el Consejo Universitario para que, de manera expl\u00EDcita, quede establecida la facultad de los profesores de ejercer el derecho a la leg\u00EDtima defensa en caso de que, durante el curso de una evaluaci\u00F3n, \u00E9stos se consideren injustamente afectados por informaciones, opiniones o acusaciones que carezcan de fundamento.",
+      "PaginaInicio": 61,
+      "PaginaFin": 61
+    },
+    {
+      "Id": "art-85",
+      "NumeroArticulo": 85,
+      "Etiqueta": "Art\u00EDculo 85",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Adem\u00E1s de los profesores de la Carrera Acad\u00E9mica podr\u00E1 haber tres (3) clases de profesores:\na) Profesor Interino;\nb) Profesor Especial; y\nc) Profesor Invitado.",
+      "PaginaInicio": 61,
+      "PaginaFin": 61
+    },
+    {
+      "Id": "art-86",
+      "NumeroArticulo": 86,
+      "Etiqueta": "Art\u00EDculo 86",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Interino es aquel que a\u00FAn habiendo ingresado por concurso de oposici\u00F3n, debe agotar un per\u00EDodo de prueba no inferior a dos (2) a\u00F1os, tras el cual podr\u00E1 ser promovido a la Carrera Acad\u00E9mica, sujeto a los resultados de la evaluaci\u00F3n de su desempe\u00F1o.\nP\u00E1rrafo.- La contrataci\u00F3n de los Profesores Interinos se har\u00E1 con la finalidad de cubrir vacantes del cuerpo docente cuando no se hayan podido llenar con el personal activo de la Universidad.",
+      "PaginaInicio": 62,
+      "PaginaFin": 62
+    },
+    {
+      "Id": "art-87",
+      "NumeroArticulo": 87,
+      "Etiqueta": "Art\u00EDculo 87",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Especial es aquel profesor/a o investigador/a extranjero/a de una universidad o instituci\u00F3n reconocida contratado por la Universidad Aut\u00F3noma de Santo Domingo por un per\u00EDodo m\u00E1ximo de un a\u00F1o. El contrato del Profesor Especial s\u00F3lo podr\u00E1 ser renovado cuando, despu\u00E9s de haber sometido la asignatura a un concurso de oposici\u00F3n, ning\u00FAn candidato la hubiese obtenido.\nP\u00E1rrafo.- El Profesor Especial no podr\u00E1 desempe\u00F1ar puestos electivos en la Universidad. Sin embargo, podr\u00E1 ser invitado a las sesiones de los organismos de gobierno solo con voz.",
+      "PaginaInicio": 62,
+      "PaginaFin": 62
+    },
+    {
+      "Id": "art-88",
+      "NumeroArticulo": 88,
+      "Etiqueta": "Art\u00EDculo 88",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "El Profesor Invitado es aquel nacional o extranjero/a que, por su relevante labor, sea contratado para dictar conferencias, cursillos o cursos en la Universidad. Los Profesores Invitados no tendr\u00E1n participaci\u00F3n en los organismos de gobierno de la Universidad.",
+      "PaginaInicio": 62,
+      "PaginaFin": 62
+    },
+    {
+      "Id": "art-89",
+      "NumeroArticulo": 89,
+      "Etiqueta": "Art\u00EDculo 89",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Habr\u00E1, adem\u00E1s, los t\u00EDtulos de Profesor Jubilado y de Profesor Honorario. Los Jubilados son aquellos profesores de carrera que por su edad, tiempo de docencia o por incapacidad f\u00EDsica permanente, sean declarados en retiro con una pensi\u00F3n vitalicia. Los Honorarios ser\u00E1n las personalidades que, por los m\u00E9ritos reconocidos, puedan honrar el cuerpo profesoral de la Universidad, con el otorgamiento de ese t\u00EDtulo.",
+      "PaginaInicio": 62,
+      "PaginaFin": 63
+    },
+    {
+      "Id": "art-90",
+      "NumeroArticulo": 90,
+      "Etiqueta": "Art\u00EDculo 90",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Salvo los Invitados, Jubilados y Honorarios, los dem\u00E1s profesores tendr\u00E1n la obligaci\u00F3n de rendir servicio docente durante el n\u00FAmero de horas que correspondan a la asignatura que ense\u00F1an, y un tiempo equivalente a la mitad de esas horas para entrevistas con sus alumnos, consultas especiales, presenciales o virtuales, seminarios, trabajos de biblioteca, correcci\u00F3n de pruebas y cualquier otra actividad que les encomiende el Consejo Directivo de su Facultad, validadas y remuneradas de acuerdo con el reglamento correspondiente.\nP\u00E1rrafo: En ning\u00FAn caso se podr\u00E1 encomendar a un/a profesor/a la ense\u00F1anza oral por m\u00E1s de quince cr\u00E9ditos a la semana o su equivalente cuando se trate de ense\u00F1anza pr\u00E1ctica.\nTransitorio: La disposici\u00F3n anterior no afectar\u00E1 los ingresos producto de los contratos actuales, los cuales se adaptar\u00E1n al nuevo sistema de contrataci\u00F3n previsto en el art\u00EDculo 81.",
+      "PaginaInicio": 63,
+      "PaginaFin": 63
+    },
+    {
+      "Id": "art-91",
+      "NumeroArticulo": 91,
+      "Etiqueta": "Art\u00EDculo 91",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Todas las asignaturas vacantes y las de nueva creaci\u00F3n se cubrir\u00E1n mediante concurso de oposici\u00F3n, de acuerdo con el reglamento dictado por el Consejo Universitario. Ese reglamento estar\u00E1 sujeto a las condiciones siguientes:\na) se exigir\u00E1 a quienes deseen participar en concursos de oposici\u00F3n para cualquier categor\u00EDa docente, t\u00EDtulo universitario m\u00EDnimo de maestr\u00EDa o su equivalente en el \u00E1rea o en un \u00E1rea af\u00EDn;\nb) todos los que deseen participar en concursos de oposici\u00F3n tendr\u00E1n que someter a la consideraci\u00F3n del jurado los t\u00EDtulos, obras, casos, art\u00EDculos, honores y dem\u00E1s evidencias que comprueben su idoneidad;\nc) el concursante deber\u00E1 someterse a pruebas de exposici\u00F3n escrita y oral en uno o m\u00E1s temas del programa vigente de la asignatura, escogido por el jurado;\nd) el concursante deber\u00E1 dar una demostraci\u00F3n pr\u00E1ctica de eficiencia docente ante un grupo que curse la asignatura, exponiendo un tema que ser\u00E1 sorteado dos horas antes de iniciarse esta prueba;\ne) si la asignatura requiere demostraciones pr\u00E1cticas, el concursante deber\u00E1, ante un grupo que la curse, probar su capacidad para llevar a cabo las mismas;\nf) las convocatorias para los concursos de oposici\u00F3n ser\u00E1n publicadas en un diario de circulaci\u00F3n nacional dos meses antes de la fecha en que deber\u00E1n presentarse los concursantes ante el jurado calificador. Una semana antes de las pruebas orales se invitar\u00E1 al p\u00FAblico para que concurra a escuchar a los candidatos en la sustentaci\u00F3n de su derecho a c\u00E1tedra y en el desarrollo de los temas y preguntas que el jurado determine;\ng) dos semanas antes del d\u00EDa en que deba iniciarse las pruebas para una asignatura, se expondr\u00E1, en sitio p\u00FAblico de los Institutos y Escuelas de la Facultad concerniente, los datos biogr\u00E1ficos y acad\u00E9micos de los concursantes y los programas que piensen desarrollar;\nh) terminadas las pruebas del concurso de oposici\u00F3n, el jurado deber\u00E1 decidir, en una sesi\u00F3n ininterrumpida, acerca de la designaci\u00F3n de la persona a quien ha de otorgarse la asignatura; acerca de qui\u00E9nes mostraron suficiente aptitud para la docencia y por qu\u00E9, aunque no obtuvieron la asignatura; acerca de qui\u00E9nes no mostraron suficiente aptitud para la docencia universitaria y por qu\u00E9; acerca de, en el caso que as\u00ED fuese, por qu\u00E9 a su juicio, la asignatura debe declararse desierta e invitar a la Universidad a que contrate un profesor especial;\ni) los jurados deben estar formados por especialistas, y su decisi\u00F3n ser\u00E1 categ\u00F3rica; y\nj) las personas que no hayan sido aprobadas en el concurso de oposici\u00F3n, no podr\u00E1n pretender su ingreso a la docencia universitaria, en la asignatura, sino dos a\u00F1os despu\u00E9s de su rechazo.",
+      "PaginaInicio": 63,
+      "PaginaFin": 65
+    },
+    {
+      "Id": "art-92",
+      "NumeroArticulo": 92,
+      "Etiqueta": "Art\u00EDculo 92",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Los concursos de oposici\u00F3n ser\u00E1n regidos por un reglamento \u00FAnico para toda la Universidad, especificando las particularidades propias que requieran determinadas \u00E1reas de evaluaci\u00F3n de las Facultades. El dep\u00F3sito de solicitudes de participaci\u00F3n y de credenciales se realizar\u00E1 en la Oficina de Personal Acad\u00E9mico, la cual tiene la responsabilidad de velar por el cumplimiento de los requisitos de presentaci\u00F3n de documentos y tramitar los mismos a las Facultades correspondientes, para la realizaci\u00F3n del concurso.\nP\u00E1rrafo.- A quienes deseen participar en un concurso de oposici\u00F3n, para cualquier categor\u00EDa docente, no auxiliar, les ser\u00E1 exigido t\u00EDtulo universitario m\u00EDnimo de maestr\u00EDa o su equivalente en el \u00E1rea o en un \u00E1rea af\u00EDn.",
+      "PaginaInicio": 65,
+      "PaginaFin": 65
+    },
+    {
+      "Id": "art-93",
+      "NumeroArticulo": 93,
+      "Etiqueta": "Art\u00EDculo 93",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Los profesores en servicio activo perder\u00E1n su docencia cuando incurran en m\u00E1s de un 10% de ausencias en una de las asignaturas de un curso del a\u00F1o lectivo, sin tomar en cuenta las licencias y excusas reglamentarias.",
+      "PaginaInicio": 65,
+      "PaginaFin": 65
+    },
+    {
+      "Id": "art-94",
+      "NumeroArticulo": 94,
+      "Etiqueta": "Art\u00EDculo 94",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Los profesores en servicio activo perder\u00E1n su derecho en la asignatura cuando no entreguen las calificaciones en los primeros 30 d\u00EDas despu\u00E9s de haber finalizado el semestre. En ning\u00FAn caso, un/a profesor/a que no haya entregado las calificaciones del semestre inmediatamente anterior, podr\u00E1 iniciar nuevas labores docentes en el semestre siguiente. Un reglamento normar\u00E1 los casos de los acad\u00E9micos que no cumplan con sus compromisos.",
+      "PaginaInicio": 65,
+      "PaginaFin": 65
+    },
+    {
+      "Id": "art-95",
+      "NumeroArticulo": 95,
+      "Etiqueta": "Art\u00EDculo 95",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Los permisos a los profesores para dejar de impartir docencia a c\u00E1tedras se regir\u00E1n por las siguientes normas:\na) cuando el profesor lo solicite para desempe\u00F1ar otro cargo en las labores universitarias, podr\u00E1n concederse por todo el tiempo que duren dichas labores;\nb) cuando sean solicitados en raz\u00F3n de tener que ocupar un cargo en cualquiera de los poderes del Estado, o de sus instituciones aut\u00F3nomas, podr\u00E1n concederse hasta por cinco a\u00F1os;\nc) cuando vaya a realizar estudios de postgrado becado o avalado por la Universidad, por el tiempo que duren los referidos estudios, de acuerdo a las condiciones de estos permisos que establezcan los reglamentos; y\nd) cuando sean solicitados por otro motivo podr\u00E1n concederse hasta por dos a\u00F1os.",
+      "PaginaInicio": 66,
+      "PaginaFin": 66
+    },
+    {
+      "Id": "art-96",
+      "NumeroArticulo": 96,
+      "Etiqueta": "Art\u00EDculo 96",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XII: Del Personal Docente y de Investigaci\u00F3n",
+      "Seccion": "",
+      "Texto": "Al profesor que sin excusa justificada falte a las sesiones del Claustro Mayor, Claustro Menor, las Asambleas de Facultades, los Consejos Directivos de Facultades o a los actos acad\u00E9micos solemnes, se le descontar\u00E1 el 5% del sueldo correspondiente a un mes por cada ausencia. C Dlud",
+      "PaginaInicio": 66,
+      "PaginaFin": 67
+    },
+    {
+      "Id": "art-97",
+      "NumeroArticulo": 97,
+      "Etiqueta": "Art\u00EDculo 97",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+      "Seccion": "",
+      "Texto": "Para inscribirse en la Universidad se requiere estar investido con el t\u00EDtulo de bachiller u otro equivalente, expedido o convalidado por el Consejo Nacional de Educaci\u00F3n, y llenar los dem\u00E1s requisitos que exijan los reglamentos universitarios.\nP\u00E1rrafo I.- Para la inscripci\u00F3n en ciertas escuelas o secciones que, por la especialidad de sus ense\u00F1anzas as\u00ED lo requieran, el Consejo Universitario podr\u00E1 fijar, previo informe del Consejo Directivo de la Facultad correspondiente, normas de admisi\u00F3n diferentes a las se\u00F1aladas.\nP\u00E1rrafo II.- En el caso de personas que quieran ingresar a la Universidad y posean t\u00EDtulos extranjeros o sus equivalentes, el Consejo Nacional de Educaci\u00F3n har\u00E1 la convalidaci\u00F3n en cada caso separadamente y rendir\u00E1 un informe a la Universidad. Esta se reserva el derecho de aceptar o no la convalidaci\u00F3n.",
+      "PaginaInicio": 67,
+      "PaginaFin": 67
+    },
+    {
+      "Id": "art-98",
+      "NumeroArticulo": 98,
+      "Etiqueta": "Art\u00EDculo 98",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+      "Seccion": "",
+      "Texto": "Para inscribirse en las distintas escuelas, el interesado deber\u00E1 acogerse a los requisitos de ingreso establecidos por el Consejo Universitario, en atenci\u00F3n a las recomendaciones de las Asambleas y Consejos Directivos de Facultad, Direcci\u00F3n de Orientaci\u00F3n Profesional y Direcci\u00F3n de Admisiones.",
+      "PaginaInicio": 67,
+      "PaginaFin": 67
+    },
+    {
+      "Id": "art-99",
+      "NumeroArticulo": 99,
+      "Etiqueta": "Art\u00EDculo 99",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+      "Seccion": "",
+      "Texto": "La matr\u00EDcula en la Universidad ser\u00E1 ordinaria o por asignaturas. La matr\u00EDcula ordinaria se conceder\u00E1 a los alumnos que sigan cursos universitarios acordados en los planes generales vigentes de cada Facultad. La matr\u00EDcula por asignatura se conceder\u00E1 a los alumnos que sigan una carrera o cursos interdisciplinarios o no quieran acogerse a la matr\u00EDcula ordinaria.\nP\u00E1rrafo.- Los Consejos Directivos de Facultad y la Direcci\u00F3n de Coordinaci\u00F3n Acad\u00E9mica reglamentar\u00E1n lo referente a este tipo de matr\u00EDcula, y establecer\u00E1n los m\u00EDnimos y m\u00E1ximos de asignaturas en que un estudiante se puede matricular.",
+      "PaginaInicio": 68,
+      "PaginaFin": 68
+    },
+    {
+      "Id": "art-100",
+      "NumeroArticulo": 100,
+      "Etiqueta": "Art\u00EDculo 100",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+      "Seccion": "",
+      "Texto": "En adici\u00F3n a otros derechos fundamentales consagrados en la Constituci\u00F3n de la Rep\u00FAblica, los estudiantes disfrutan de los siguientes derechos:\na) derecho de asociaci\u00F3n;\nb) elegir y ser elegidos;\nc)derecho a su integridad f\u00EDsica y moral;\nd) estar representados en los organismos de Gobierno de la Universidad;\ne) presentar acusaciones y defensas ante los organismos de cogobierno; y\nf) Otros contenidos en los reglamentos.",
+      "PaginaInicio": 68,
+      "PaginaFin": 68
+    },
+    {
+      "Id": "art-101",
+      "NumeroArticulo": 101,
+      "Etiqueta": "Art\u00EDculo 101",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+      "Seccion": "",
+      "Texto": "Son deberes de los estudiantes:\na) asistir puntualmente a las clases, pr\u00E1cticas, pruebas o ex\u00E1menes que les correspondan y a todas las actividades universitarias establecidas como obligatorias;\nb) acatar y cumplir las leyes, estatutos, reglamentos, disposiciones y acuerdos de las autoridades y organismos universitarios;\nc) observar una conducta digna, dentro y fuera de la Universidad, de acuerdo con su condici\u00F3n de estudiantes universitarios y ciudadanos representativos de la m\u00E1s alta casa de cultura nacional;\nd) cooperar con las actividades culturales, sociales, patri\u00F3ticas, deportivas, recreativas y de otra naturaleza, organizadas o apoyadas por la Universidad;\ne) contribuir a la conservaci\u00F3n de los edificios, mobiliario, equipos, material de trabajo, jardines y otras pertenencias de la Universidad, as\u00ED como a la de su patrimonio espiritual;\nf) votar en las elecciones de los delegados estudiantiles, en los organismos universitarios y en las del m\u00E1ximo organismo estudiantil;\ng) abstenerse de realizar, dentro del recinto universitario, actividades de propaganda o proselitismo partidista; y\nh) otros deberes que establezca el C\u00F3digo de \u00C9tica y los reglamentos.",
+      "PaginaInicio": 68,
+      "PaginaFin": 69
+    },
+    {
+      "Id": "art-102",
+      "NumeroArticulo": 102,
+      "Etiqueta": "Art\u00EDculo 102",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+      "Seccion": "",
+      "Texto": "El incumplimiento de estos deberes ser\u00E1 sancionado de las maneras siguientes:\na) amonestaci\u00F3n privada;\nb) reenv\u00EDo de examen;\nc) p\u00E9rdida de derecho a examen;\nd) suspensi\u00F3n temporal de su inscripci\u00F3n; y\ne) expulsi\u00F3n de la Universidad.",
+      "PaginaInicio": 69,
+      "PaginaFin": 69
+    },
+    {
+      "Id": "art-103",
+      "NumeroArticulo": 103,
+      "Etiqueta": "Art\u00EDculo 103",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIII: De los Estudiantes, Derechos, Deberes y Bienestar",
+      "Seccion": "",
+      "Texto": "Las sanciones a los estudiantes por incumplimiento de sus deberes, al tenor de lo dispuesto en el literal (n) del art\u00EDculo 56, ser\u00E1n impuestas por los Consejos Directivos de Facultad, en primera instancia, y por el Consejo Universitario, en instancia de apelaci\u00F3n, de acuerdo con los reglamentos vigentes. C Dlei\u00F3d",
+      "PaginaInicio": 69,
+      "PaginaFin": 71
+    },
+    {
+      "Id": "art-104",
+      "NumeroArticulo": 104,
+      "Etiqueta": "Art\u00EDculo 104",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIV: De la Representaci\u00F3n Estudiantil",
+      "Seccion": "",
+      "Texto": "Los estudiantes mediante sus representantes elegidos cada dos a\u00F1os, tendr\u00E1n derecho a voz y voto en el Claustro Mayor, el Claustro Menor, el Consejo Universitario, las Asambleas de Facultad, los Consejos Directivos de Facultad, y en cualquier otro organismo de cogobierno.",
+      "PaginaInicio": 71,
+      "PaginaFin": 71
+    },
+    {
+      "Id": "art-105",
+      "NumeroArticulo": 105,
+      "Etiqueta": "Art\u00EDculo 105",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIV: De la Representaci\u00F3n Estudiantil",
+      "Seccion": "",
+      "Texto": "La representaci\u00F3n estudiantil ser\u00E1 igual a un 33.33% del total de los miembros del Claustro Mayor, del Claustro Menor, del Consejo Universitario, las Asambleas y Consejos Directivos de Facultad y cualquier otro organismo de cogobierno.\nP\u00E1rrafo: Cuando los organismos de cogobierno sean convocados con la finalidad de elegir autoridades, la representaci\u00F3n estudiantil ser\u00E1 igual al 5% del total de los profesores.",
+      "PaginaInicio": 71,
+      "PaginaFin": 71
+    },
+    {
+      "Id": "art-106",
+      "NumeroArticulo": 106,
+      "Etiqueta": "Art\u00EDculo 106",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIV: De la Representaci\u00F3n Estudiantil",
+      "Seccion": "",
+      "Texto": "Los representantes estudiantiles que participen en los organismos de cogobierno deber\u00E1n reunir las siguentes condiciones: 1. Estar oficialmente inscritos en la universidad. 2. No ser alumnos repitientes. 3. Tener aprobado por lo menos el 30% de los cr\u00E9ditos de sus respectivas carreras. 4. Tener un \u00EDndice acad\u00E9mico acumulado de 80 puntos o m\u00E1s.",
+      "PaginaInicio": 71,
+      "PaginaFin": 71
+    },
+    {
+      "Id": "art-107",
+      "NumeroArticulo": 107,
+      "Etiqueta": "Art\u00EDculo 107",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIV: De la Representaci\u00F3n Estudiantil",
+      "Seccion": "",
+      "Texto": "La elecci\u00F3n de los representantes de los estudiantes ante el Claustro Mayor, Claustro Menor, el Consejo Universitario, las Asambleas de Facultad, los Consejos Directivos de Facultad y cualquier otro organismo de cogobierno, deber\u00E1 efectuarse cada dos a\u00F1os durante los tres meses despu\u00E9s de iniciado el semestre dentro del cual llega a t\u00E9rmino el mandato.\nP\u00E1rrafo.- Todo estudiante miembro de un organismo de cogobierno concluye el per\u00EDodo para el cual fue electo al graduarse o cuando reciba una remuneraci\u00F3n por un cargo administrativo en la Universidad, exceptuando la labor de monitor y estudiantes con becas. En estos casos el representante ser\u00E1 reemplazado por la agrupaci\u00F3n que lo postul\u00F3 en un plazo no mayor de tres meses.\nTransitorio.- Los requisitos del p\u00E1rrafo anterior tendr\u00E1n vigencia a partir de las elecciones estudiantiles siguientes a las celebradas el 30 de septiembre de 2011.",
+      "PaginaInicio": 72,
+      "PaginaFin": 72
+    },
+    {
+      "Id": "art-108",
+      "NumeroArticulo": 108,
+      "Etiqueta": "Art\u00EDculo 108",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XIV: De la Representaci\u00F3n Estudiantil",
+      "Seccion": "",
+      "Texto": "Un reglamento dictado por el Consejo Universitario dispondr\u00E1 lo que este Estatuto no contemple en relaci\u00F3n con la representaci\u00F3n de los estudiantes y forma de elecci\u00F3n de los delegados. C Der",
+      "PaginaInicio": 72,
+      "PaginaFin": 73
+    },
+    {
+      "Id": "art-109",
+      "NumeroArticulo": 109,
+      "Etiqueta": "Art\u00EDculo 109",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XV: Del Personal Administrativo",
+      "Seccion": "",
+      "Texto": "La Universidad tendr\u00E1 los servidores administrativos que requiera la buena marcha de sus actividades. Para tal fin, un reglamento regir\u00E1 la selecci\u00F3n de un personal eficiente y honesto.",
+      "PaginaInicio": 73,
+      "PaginaFin": 73
+    },
+    {
+      "Id": "art-110",
+      "NumeroArticulo": 110,
+      "Etiqueta": "Art\u00EDculo 110",
+      "Titulo": "Comunidad Universitaria",
+      "Capitulo": "Cap\u00EDtulo XV: Del Personal Administrativo",
+      "Seccion": "",
+      "Texto": "El Reglamento de la Carrera Administrativa en la Universidad, garantiza al servidor su estabilidad y promoci\u00F3n gradual dentro de un escalaf\u00F3n que tiene en cuenta la capacidad, la buena conducta y los a\u00F1os de servicio. La Carrera Administrativa culmina en el cargo de Vicesecretario/a General. C DllUrs",
+      "PaginaInicio": 73,
+      "PaginaFin": 75
+    },
+    {
+      "Id": "art-111",
+      "NumeroArticulo": 111,
+      "Etiqueta": "Art\u00EDculo 111",
+      "Titulo": "Patrimonio y Recursos",
+      "Capitulo": "Cap\u00EDtulo XVI: Del Patrimonio Universitario",
+      "Seccion": "",
+      "Texto": "Son propiedad de la Universidad todos los bienes de cualquier naturaleza que figuren en la actualidad dentro de su patrimonio o que formen parte de \u00E9ste en el futuro.",
+      "PaginaInicio": 75,
+      "PaginaFin": 75
+    },
+    {
+      "Id": "art-112",
+      "NumeroArticulo": 112,
+      "Etiqueta": "Art\u00EDculo 112",
+      "Titulo": "Patrimonio y Recursos",
+      "Capitulo": "Cap\u00EDtulo XVI: Del Patrimonio Universitario",
+      "Seccion": "",
+      "Texto": "Las fuentes de ingreso de la Universidad son las siguientes:\na) los provenientes del 5% del presupuesto p\u00FAblico aprobado en las Leyes 5778 y 139-01, y cualquier fondo que a otro t\u00EDtulo reciba del Estado y sus instituciones, de los particulares o de organismos extranjeros y nacionales;\nb) el producto de los derechos de autor y de patentes;\nc) del aporte de los estudiantes y egresados por servicios y derechos acad\u00E9micos;\nd) de los frutos civiles o naturales de los bienes muebles, corporales o incorporales o bienes inmuebles que formen parte de su patrimonio;\ne) de las utilidades que generen las empresas que formen parte de su patrimonio;\nf) la venta de bienes y servicios que realice la Universidad;\ng) de los beneficios del Fondo Patrimonial creado con donaciones y aportaciones; y\nh) cualesquiera otros ingresos de origen l\u00EDcito que reciba la Universidad.",
+      "PaginaInicio": 75,
+      "PaginaFin": 76
+    },
+    {
+      "Id": "art-113",
+      "NumeroArticulo": 113,
+      "Etiqueta": "Art\u00EDculo 113",
+      "Titulo": "Patrimonio y Recursos",
+      "Capitulo": "Cap\u00EDtulo XVI: Del Patrimonio Universitario",
+      "Seccion": "",
+      "Texto": "La Universidad constituir\u00E1 empresas de acuerdo a la ley, con administraci\u00F3n separada de su estructura administrativa, con la finalidad de generar recursos financieros adicionales a los que reciba del Estado para cumplir su misi\u00F3n.\nP\u00E1rrafo.- El personal de estas empresas se regir\u00E1 por el Derecho laboral dominicano y no pertenecer\u00E1 a la Carrera Administrativa de la Universidad.\nTransitorio.- El personal de Carrera Administrativa que trabaja actualmente en las empresas universitarias y que no permanezca en ellas se les reconocer\u00E1n sus derechos.",
+      "PaginaInicio": 76,
+      "PaginaFin": 76
+    },
+    {
+      "Id": "art-114",
+      "NumeroArticulo": 114,
+      "Etiqueta": "Art\u00EDculo 114",
+      "Titulo": "Patrimonio y Recursos",
+      "Capitulo": "Cap\u00EDtulo XVI: Del Patrimonio Universitario",
+      "Seccion": "",
+      "Texto": "Los bienes de la Universidad, cual que sea su naturaleza, no podr\u00E1n ser enajenados, ni su propiedad desmembrada, ni gravados con ninguna suerte de derechos reales, ni arrendados ni alquilados por m\u00E1s de dos a\u00F1os, sin autorizaci\u00F3n previa del Claustro Mayor. Estos bienes ser\u00E1n identificados, ubicados f\u00EDsicamente y se har\u00E1n de conocimiento p\u00FAblico.",
+      "PaginaInicio": 76,
+      "PaginaFin": 76
+    },
+    {
+      "Id": "art-115",
+      "NumeroArticulo": 115,
+      "Etiqueta": "Art\u00EDculo 115",
+      "Titulo": "Patrimonio y Recursos",
+      "Capitulo": "Cap\u00EDtulo XVI: Del Patrimonio Universitario",
+      "Seccion": "",
+      "Texto": "Un Plan Maestro aprobado por el Consejo Universitario, regula el uso urbano y de edificaciones del campo universitario, por constituir la Ciudad Universitaria un Patrimonio Monumental de Arquitectura Moderna, con vocaci\u00F3n de Patrimonio de la Humanidad.\nP\u00E1rrafo.- El uso urbano y de las edificaciones de cada Recinto, Centro y Subcentro ser\u00E1 regulado por sus respectivos Planes Maestros. C DRTIO",
+      "PaginaInicio": 76,
+      "PaginaFin": 77
+    },
+    {
+      "Id": "art-116",
+      "NumeroArticulo": 116,
+      "Etiqueta": "Art\u00EDculo 116",
+      "Titulo": "Autonom\u00EDa y Fuero Universitario",
+      "Capitulo": "Cap\u00EDtulo XVII: De la Inviolabilidad de los Recintos",
+      "Seccion": "",
+      "Texto": "Los recintos y muebles de la Universidad, a cualquier t\u00EDtulo que sea y cualesquiera que sean los fines a que se dediquen, son inviolables. Su vigilancia y el mantenimiento del orden dentro de ellos son de la competencia y responsabilidad de las autoridades universitarias. Ninguna autoridad p\u00FAblica podr\u00E1 penetrar en dichos recintos, ni acceder a dichos muebles, sin la autorizaci\u00F3n del Consejo Universitario o del/la Rector/a.",
+      "PaginaInicio": 77,
+      "PaginaFin": 77
+    },
+    {
+      "Id": "art-117",
+      "NumeroArticulo": 117,
+      "Etiqueta": "Art\u00EDculo 117",
+      "Titulo": "Autonom\u00EDa y Fuero Universitario",
+      "Capitulo": "Cap\u00EDtulo XVII: De la Inviolabilidad de los Recintos",
+      "Seccion": "",
+      "Texto": "Todas las edificaciones, terrenos, fincas, v\u00EDas y, en general, bienes inmuebles, con sus anexidades y dependencias, as\u00ED como los lugares, de su propiedad o no, en los cuales se realicen, de modo permanente u ocasional, actividades docentes, de investigaci\u00F3n, administrativas, culturales, recreativas o de cualquier otro car\u00E1cter, y las residencias de profesores, investigadores, estudiantes y empleados que sean propiedad o est\u00E9n arrendados o usufructuados de cualquier forma destinados por la Universidad a esos fines, son inviolables, no solo por los particulares sino tambi\u00E9n y, de manera principal, por las autoridades p\u00FAblicas nacionales, provinciales, municipales o de otra clase, cualquiera que sea la fuente donde se originen sus poderes, facultades, atribuciones o derechos. Dichas autoridades no podr\u00E1n penetrar en ellos, ni realizar su allanamiento, a menos que sean requeridas por el Consejo Universitario o el/la Rector/a. La conservaci\u00F3n del orden en los lugares antes indicados, cuya enunciaci\u00F3n no es limitativa, corresponde \u00FAnica y exclusivamente a las autoridades universitarias. C Dlill Urs",
+      "PaginaInicio": 77,
+      "PaginaFin": 79
+    },
+    {
+      "Id": "art-118",
+      "NumeroArticulo": 118,
+      "Etiqueta": "Art\u00EDculo 118",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "La imagen que identifica a la Universidad como instituci\u00F3n est\u00E1 constituida por el conjunto de signos y s\u00EDmbolos que comunican su esencia, por los que es reconocida a nivel nacional y mundial y que constituyen parte de su patrimonio cultural.",
+      "PaginaInicio": 79,
+      "PaginaFin": 79
+    },
+    {
+      "Id": "art-119",
+      "NumeroArticulo": 119,
+      "Etiqueta": "Art\u00EDculo 119",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "El emblema de la Universidad Aut\u00F3noma de Santo Domingo est\u00E1 representado por un \u00F3valo dividido en tres partes:\na) la parte superior izquierda contiene una imagen que simboliza el \u00E1guila imperial bic\u00E9fala de la familia Habsburgo;\nb) en la parte superior derecha, se encuentra la C\u00E1tedra de Santo Tom\u00E1s de Aquino, disc\u00EDpulo de Santo Domingo de Guzm\u00E1n, fundador de la Orden de los Dominicos;\nc) en la parte inferior y mitad del \u00F3valo, aparece un galgo que sostiene una tea entre sus fauces e incendia el globo terr\u00E1queo, que simboliza la fogosa oratoria de la Orden de los Predicadores; y\nd) sobre \u00E9stos, se encuentra una estrella que simboliza una marca de nacimiento que ten\u00EDa Santo Domingo en la frente y dos ramas entrecruzadas: una de laurel y la otra de palma, que representan el triunfo de la Orden de los Predicadores.\nP\u00E1rrafo: Se unifica el uso del emblema en todos los Recintos, Centros y Subcentros universitarios, en todas las Facultades y dem\u00E1s dependencias. No puede utilizarse en los asuntos oficiales ning\u00FAn otro que le sea contrario, sea por redise\u00F1o o por distorsi\u00F3n.",
+      "PaginaInicio": 79,
+      "PaginaFin": 80
+    },
+    {
+      "Id": "art-120",
+      "NumeroArticulo": 120,
+      "Etiqueta": "Art\u00EDculo 120",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "Los colores oficiales que representan a la academia son: el azul a\u00F1il (azul reflejo) y el blanco. El color azul a\u00F1il (azul reflejo), significa la estabilidad, la libertad, la dignidad y la ciencia, que corresponden a los conceptos y principios de la academia. El color blanco, color del comienzo, del nacimiento, la pureza y la verdad, como cuna del conocimiento y faro de la verdad cient\u00EDfica que simboliza la Universidad.\nP\u00E1rrafo.- Se mantendr\u00E1n como \u00FAnica identidad institucional y se utilizar\u00E1n como colores oficiales el azul a\u00F1il (azul reflejo) y el blanco. No se usar\u00E1n tonalidades en ninguna de sus variantes, salvo casos consignados en el reglamento que normar\u00E1 el uso de los signos de identidad institucional.",
+      "PaginaInicio": 80,
+      "PaginaFin": 80
+    },
+    {
+      "Id": "art-121",
+      "NumeroArticulo": 121,
+      "Etiqueta": "Art\u00EDculo 121",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "La bandera est\u00E1 conformada por un rect\u00E1ngulo en forma horizontal con las mismas dimensiones de la Bandera Nacional, dividido su espacio en dos franjas tambi\u00E9n horizontales. La franja superior es de color azul a\u00F1il (azul reflejo) y la inferior, es de color blanco. En el centro de la bandera y manteniendo las mismas medidas en las partes superior, inferior y laterales, va colocado el emblema, bordeando la parte superior del \u00F3valo con una l\u00EDnea blanca que lo diferencia del fondo azul reflejo en ese espacio de la bandera.\nP\u00E1rrafo.- Todos los locales universitarios colocar\u00E1n la Bandera Universitaria junto a la Bandera Nacional y otras que el protocolo se\u00F1ale, al frente de las instalaciones y en los actos oficiales.",
+      "PaginaInicio": 80,
+      "PaginaFin": 80
+    },
+    {
+      "Id": "art-122",
+      "NumeroArticulo": 122,
+      "Etiqueta": "Art\u00EDculo 122",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "El lema de la academia es: Primada de Am\u00E9rica y ser\u00E1 el eje a trav\u00E9s del cual girar\u00E1 toda comunicaci\u00F3n institucional y se colocar\u00E1 inmediatamente debajo del nombre de la Universidad; y m\u00E1s abajo, el dato de su registro fundacional: Fundada el 28 de octubre de 1538.",
+      "PaginaInicio": 81,
+      "PaginaFin": 81
+    },
+    {
+      "Id": "art-123",
+      "NumeroArticulo": 123,
+      "Etiqueta": "Art\u00EDculo 123",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "El tipo de letra utilizado ser\u00E1 el g\u00F3tico moderno, preservando la originalidad de la tipograf\u00EDa y el esp\u00EDritu centenario de la Universidad. Deber\u00E1 emplearse como logotipo del membrete en todos los documentos oficiales. Para uso del cuerpo de textos administrativos se utilizar\u00E1 el tipo rom\u00E1nico.\nP\u00E1rrafo.- Un reglamento aprobado por el Consejo Universitario especificar\u00E1 las variantes del tipo de letra que se usar\u00E1 en la publicidad institucional.",
+      "PaginaInicio": 81,
+      "PaginaFin": 81
+    },
+    {
+      "Id": "art-124",
+      "NumeroArticulo": 124,
+      "Etiqueta": "Art\u00EDculo 124",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "El Himno Universitario representa un canto al conocimiento cient\u00EDfico, a la ense\u00F1anza, a la educaci\u00F3n, a la libertad y a la verdad cient\u00EDfica. Debe entonarse en todas las actividades acad\u00E9micas oficiales, como lo se\u00F1ale el protocolo oficial.\nP\u00E1rrafo I.- No podr\u00E1 ser distorsionado, ni transformado, ni hacer adaptaciones desde el punto de vista musical. Todos los coros de los Recintos, Centros y Subcentros Universitarios y todas las grabaciones que se realicen, deber\u00E1n respetar las letras, la partitura y el arreglo musical realizados por sus autores.\nP\u00E1rrafo II.- Las letras del Himno Universitario son las que compuso en 1939, Ram\u00F3n Emilio Jim\u00E9nez, la m\u00FAsica fue aportada por Ram\u00F3n D\u00EDaz, y su texto es el siguiente: Centro de vida intelectual por cuatro siglos consagrado de noble ciencia manantial luz del presente y del pasado. (bis) Eres fanal de nuestra mente, de la conciencia orientaci\u00F3n, del vasto mundo noble simiente y de la patria religi\u00F3n. (bis)",
+      "PaginaInicio": 81,
+      "PaginaFin": 82
+    },
+    {
+      "Id": "art-125",
+      "NumeroArticulo": 125,
+      "Etiqueta": "Art\u00EDculo 125",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "La C\u00E1tedra Universitaria es un s\u00EDmbolo que representa la C\u00E1tedra de Filosof\u00EDa de Santo Tom\u00E1s de Aquino, la cual era utilizada por el Rector en los actos solemnes que se celebraban en el Aula Magna. Es una reliquia de la \u00E9poca colonial que fue tallada en caoba en el siglo XVI. Las patas de ese hist\u00F3rico mueble representan los cuatro evangelistas en la forma siguiente:\na) la que tiene forma de pie de \u00E1ngel representa a SAN MATEO;\nb) la que tiene forma de garra de le\u00F3n, representa a SAN MARCOS;\nc) la que tiene forma de pata de buey representa a SAN LUCAS; y\nd) la que tiene forma de garra de \u00E1guila representa a SAN JUAN.",
+      "PaginaInicio": 82,
+      "PaginaFin": 82
+    },
+    {
+      "Id": "art-126",
+      "NumeroArticulo": 126,
+      "Etiqueta": "Art\u00EDculo 126",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "El Aula Magna es una estructura inspirada en la forma del boh\u00EDo ta\u00EDno, como forma de conservar la cultura aborigen que habitaba la isla al momento de darse el encuentro de las dos culturas el 12 de octubre de 1492. Es un auditorio concebido para realizar actos acad\u00E9micos solemnes, as\u00ED como actividades que eleven el nivel cultural de la familia universitaria y de la sociedad en general.\nP\u00E1rrafo I.- Fue construida en el 1957 por el arquitecto Humberto Ruiz Castillo con base en un dise\u00F1o del arquitecto franc\u00E9s A. Dunoyer de Segonzac.\nP\u00E1rrafo II.- Un reglamento aprobado por el Consejo Universitario regular\u00E1 el uso que se le dar\u00E1 a ese espacio que representa un s\u00EDmbolo de la Instituci\u00F3n.",
+      "PaginaInicio": 82,
+      "PaginaFin": 83
+    },
+    {
+      "Id": "art-127",
+      "NumeroArticulo": 127,
+      "Etiqueta": "Art\u00EDculo 127",
+      "Titulo": "Identidad Institucional",
+      "Capitulo": "Cap\u00EDtulo XVIII: De la Imagen y S\u00EDmbolos Universitarios",
+      "Seccion": "",
+      "Texto": "El Alma M\u00E1ter es una escultura que representa la Madre Nutricia, s\u00EDmbolo de la fuente del saber, donde abrevan las personas para alimentarse del conocimiento cient\u00EDfico que crea, transmite y divulga la Instituci\u00F3n. La autor\u00EDa de la escultura corresponde al escultor espa\u00F1ol Benjam\u00EDn Sa\u00FAl. Cul Dlaeioe ectolsi\u00F3 Ectol",
+      "PaginaInicio": 83,
+      "PaginaFin": 85
+    },
+    {
+      "Id": "art-128",
+      "NumeroArticulo": 128,
+      "Etiqueta": "Art\u00EDculo 128",
+      "Titulo": "R\u00E9gimen Electoral",
+      "Capitulo": "Cap\u00EDtulo XIX: De las Elecciones Universitarias",
+      "Seccion": "",
+      "Texto": "Las elecciones peri\u00F3dicas, reglamentadas, arbitradas con independencia y organizadas por la misma Instituci\u00F3n para elegir sus autoridades, y por los gremios para elegir sus dirigentes, son una de las expresiones fundamentales en que se sustenta la autonom\u00EDa de la Universidad y su car\u00E1cter democr\u00E1tico.",
+      "PaginaInicio": 85,
+      "PaginaFin": 85
+    },
+    {
+      "Id": "art-129",
+      "NumeroArticulo": 129,
+      "Etiqueta": "Art\u00EDculo 129",
+      "Titulo": "R\u00E9gimen Electoral",
+      "Capitulo": "Cap\u00EDtulo XIX: De las Elecciones Universitarias",
+      "Seccion": "",
+      "Texto": "El derecho de elegir y ser elegido/a en las condiciones consignadas en este Estatuto y los reglamentos no podr\u00E1 ser impedido ni obstaculizado por ninguna autoridad administrativa. Tales impedimentos u obst\u00E1culos dar\u00E1n pie a procesos administrativos internos de los afectados en contra de los responsables.",
+      "PaginaInicio": 85,
+      "PaginaFin": 85
+    },
+    {
+      "Id": "art-130",
+      "NumeroArticulo": 130,
+      "Etiqueta": "Art\u00EDculo 130",
+      "Titulo": "R\u00E9gimen Electoral",
+      "Capitulo": "Cap\u00EDtulo XIX: De las Elecciones Universitarias",
+      "Seccion": "",
+      "Texto": "Las elecciones de Rector/a, Vicerrectores/as, Decanos/as, Vicedecanos/ as y Directores/as de Escuelas, Directores/as y Subdirectores/as de Centros y M\u00E1ximos/as Ejecutivos/as de Recintos, se efectuar\u00E1n de forma simult\u00E1nea, el tercer mi\u00E9rcoles del mes de junio, cada cuatro a\u00F1os, con boletas \u00FAnicas para los casos del Rector/a y de los/las Vicerrectores/as, del Decano/a y el Vicedecano/a, y de los dem\u00E1s candidatos/as, en horario de 8:00 a.m. a 8:00 p.m.. En caso de que ning\u00FAn candidato o candidata obtenga la mayor\u00EDa absoluta de los votos depositados, se realizar\u00E1 una nueva elecci\u00F3n una semana despu\u00E9s de ofrecidos los resultados oficiales, en la que participar\u00E1n los dos candidatos/as que obtuvieron m\u00E1s votos, en cuyo caso saldr\u00E1 ganadora la persona que obtenga la mayor\u00EDa simple de los votos v\u00E1lidos emitidos.\nTransitorio: Las autoridades que tomen posesi\u00F3n el 28 de febrero de 2014 estar\u00E1n en sus puestos hasta la toma de posesi\u00F3n de las autoridades electas en la siguiente elecci\u00F3n.",
+      "PaginaInicio": 85,
+      "PaginaFin": 86
+    },
+    {
+      "Id": "art-131",
+      "NumeroArticulo": 131,
+      "Etiqueta": "Art\u00EDculo 131",
+      "Titulo": "R\u00E9gimen Electoral",
+      "Capitulo": "Cap\u00EDtulo XIX: De las Elecciones Universitarias",
+      "Seccion": "",
+      "Texto": "Los/as funcionarios/as elegidos/as tomar\u00E1n posesi\u00F3n el 16 de julio, tras ser confirmada su elecci\u00F3n por la Comisi\u00F3n Central Electoral, y ser juramentados ante funcionario competente. Las autoridades electas permanecer\u00E1n en sus funciones hasta que sus sucesores tomen posesi\u00F3n del cargo.",
+      "PaginaInicio": 86,
+      "PaginaFin": 86
+    },
+    {
+      "Id": "art-132",
+      "NumeroArticulo": 132,
+      "Etiqueta": "Art\u00EDculo 132",
+      "Titulo": "R\u00E9gimen Electoral",
+      "Capitulo": "Cap\u00EDtulo XIX: De las Elecciones Universitarias",
+      "Seccion": "",
+      "Texto": "Las vacantes de los puestos electivos que se produzcan por fallecimiento, renuncia, enfermedad, destituci\u00F3n o por otra causa, ser\u00E1n ocupadas interinamente por un per\u00EDodo no mayor de 45 d\u00EDas laborables, con excepci\u00F3n del/la Rector/a que se regir\u00E1 por lo dispuesto en el art\u00EDculo 37, plazo en que deber\u00E1 convocarse a elecciones, siempre que el tiempo faltante sea mayor de un (1) a\u00F1o; si el tiempo es de un a\u00F1o o menos, el organismo a que pertenece el funcionario har\u00E1 la designaci\u00F3n. La persona que resultare elegida o designada ejercer\u00E1 el cargo hasta que finalice el per\u00EDodo para el que fue elegida la persona titular a quien sustituye.",
+      "PaginaInicio": 86,
+      "PaginaFin": 86
+    },
+    {
+      "Id": "art-133",
+      "NumeroArticulo": 133,
+      "Etiqueta": "Art\u00EDculo 133",
+      "Titulo": "R\u00E9gimen Electoral",
+      "Capitulo": "Cap\u00EDtulo XIX: De las Elecciones Universitarias",
+      "Seccion": "",
+      "Texto": "La direcci\u00F3n, administraci\u00F3n y supervisi\u00F3n de los procesos de elecciones de autoridades y de representantes estudiantiles al cogobierno de la Universidad Aut\u00F3noma de Santo Domingo estar\u00E1n a cargo de una Comisi\u00F3n Central Electoral y de Subcomisiones Electorales de Facultades, Recintos y Centros dependientes de \u00E9sta. La Comisi\u00F3n Central Electoral estar\u00E1 integrada por tres (3) miembros, con sus respectivos suplentes, designados por el Consejo Universitario, entre los profesores de reconocida trayectoria institucional y solvencia moral. El Consejo Universitario nombrar\u00E1 al/la Presidente/a y al/la Secretario/a. CXX DOROLA",
+      "PaginaInicio": 86,
+      "PaginaFin": 89
+    },
+    {
+      "Id": "art-134",
+      "NumeroArticulo": 134,
+      "Etiqueta": "Art\u00EDculo 134",
+      "Titulo": "\u00C9tica y Transparencia",
+      "Capitulo": "Cap\u00EDtulo XX: De la Transparencia Universitaria",
+      "Seccion": "",
+      "Texto": "Todo/a funcionario/a de la Universidad est\u00E1 en la obligaci\u00F3n de realizar su labor con transparencia, de acuerdo a las normas que establecen las leyes, el Estatuto Org\u00E1nico y los reglamentos.",
+      "PaginaInicio": 89,
+      "PaginaFin": 89
+    },
+    {
+      "Id": "art-135",
+      "NumeroArticulo": 135,
+      "Etiqueta": "Art\u00EDculo 135",
+      "Titulo": "\u00C9tica y Transparencia",
+      "Capitulo": "Cap\u00EDtulo XX: De la Transparencia Universitaria",
+      "Seccion": "",
+      "Texto": "Todos/as los/as funcionarios/as, electos/as o designados/as, que administren recursos financieros har\u00E1n una declaraci\u00F3n jurada de bienes, con inventario de sus activos y pasivos, a m\u00E1s tardar a los 30 d\u00EDas de la toma de posesi\u00F3n del cargo y a los 30 d\u00EDas de salir del mismo. El no dep\u00F3sito de esta declaraci\u00F3n conlleva la suspensi\u00F3n autom\u00E1tica del sueldo. Estas declaraciones se depositar\u00E1n en la Consultor\u00EDa Jur\u00EDdica y se publicar\u00E1n en la p\u00E1gina web de la Universidad, y la del Rector o Rectora, en un peri\u00F3dico de circulaci\u00F3n nacional, por cuenta de la Universidad.",
+      "PaginaInicio": 89,
+      "PaginaFin": 89
+    },
+    {
+      "Id": "art-136",
+      "NumeroArticulo": 136,
+      "Etiqueta": "Art\u00EDculo 136",
+      "Titulo": "\u00C9tica y Transparencia",
+      "Capitulo": "Cap\u00EDtulo XX: De la Transparencia Universitaria",
+      "Seccion": "",
+      "Texto": "Todos/as los/as funcionarios/as, electos/as o designados/as, rendir\u00E1n cuentas de su labor, a m\u00E1s tardar cada seis meses, y entregar\u00E1n a los nuevos funcionarios, el d\u00EDa de la toma de posesi\u00F3n, un informe actualizado de los bienes muebles e inmuebles existentes en el organismo, de los programas y proyectos en ejecuci\u00F3n, y de los compromisos, internos y externos, pendientes. CX DsioGes",
+      "PaginaInicio": 89,
+      "PaginaFin": 91
+    },
+    {
+      "Id": "art-137",
+      "NumeroArticulo": 137,
+      "Etiqueta": "Art\u00EDculo 137",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "El Consejo Universitario dictar\u00E1 el reglamento que corresponda a las pol\u00EDticas y al sistema de transversalizaci\u00F3n del estudio y tratamiento de g\u00E9nero en toda la estructura universitaria.",
+      "PaginaInicio": 91,
+      "PaginaFin": 91
+    },
+    {
+      "Id": "art-138",
+      "NumeroArticulo": 138,
+      "Etiqueta": "Art\u00EDculo 138",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "Todos los pagos que se hagan por concepto de derechos de matr\u00EDculas, expediciones de t\u00EDtulos, ex\u00E1menes de rev\u00E1lida y cualquier otro a que haya lugar en virtud de la reglamentaci\u00F3n vigente o futura, deber\u00E1n efectuarse en la Tesorer\u00EDa de la Universidad, mediante autorizaci\u00F3n expedida por las autoridades competentes.",
+      "PaginaInicio": 91,
+      "PaginaFin": 91
+    },
+    {
+      "Id": "art-139",
+      "NumeroArticulo": 139,
+      "Etiqueta": "Art\u00EDculo 139",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "Los cargos electivos de la Universidad son incompatibles con cualquier empleo o funci\u00F3n p\u00FAblica, a excepci\u00F3n del Notariado. La violaci\u00F3n de estas disposiciones implica renuncia de pleno derecho al cargo.",
+      "PaginaInicio": 91,
+      "PaginaFin": 91
+    },
+    {
+      "Id": "art-140",
+      "NumeroArticulo": 140,
+      "Etiqueta": "Art\u00EDculo 140",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "A los miembros de la Familia Universitaria les asiste el derecho de asociarse, con fines institucionales.",
+      "PaginaInicio": 91,
+      "PaginaFin": 91
+    },
+    {
+      "Id": "art-141",
+      "NumeroArticulo": 141,
+      "Etiqueta": "Art\u00EDculo 141",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "Los cargos de Direcci\u00F3n Acad\u00E9mica y de Direcci\u00F3n Administrativa, se clasifican en:\na) Cargos de elecci\u00F3n;\nb) Cargos de concurso; y\nc) Cargos de libre nombramiento.\nP\u00E1rrafo: El reglamento correspondiente, tomando en cuenta la Ley de la Funci\u00F3n P\u00FAblica, establecer\u00E1 los cargos para las dos \u00FAltimas categor\u00EDas.",
+      "PaginaInicio": 91,
+      "PaginaFin": 92
+    },
+    {
+      "Id": "art-142",
+      "NumeroArticulo": 142,
+      "Etiqueta": "Art\u00EDculo 142",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "El Claustro Mayor, mediante Resoluci\u00F3n del 27 de septiembre de 2000, dispuso el reordenamiento ambiental, \u00E9tico, moral y f\u00EDsico de la Universidad.\nP\u00E1rrafo.- S\u00F3lo el Claustro Mayor podr\u00E1 autorizar el establecimiento de negocios propiedad de particulares en el campus de la UASD.",
+      "PaginaInicio": 92,
+      "PaginaFin": 92
+    },
+    {
+      "Id": "art-143",
+      "NumeroArticulo": 143,
+      "Etiqueta": "Art\u00EDculo 143",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "Para inscribirse en los programas de posgrado se requiere, adem\u00E1s de tener el t\u00EDtulo de licenciado/a o su equivalente, cumplir con los dem\u00E1s requisitos que establezcan los reglamentos.",
+      "PaginaInicio": 92,
+      "PaginaFin": 92
+    },
+    {
+      "Id": "art-144",
+      "NumeroArticulo": 144,
+      "Etiqueta": "Art\u00EDculo 144",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "Se establece el procedimiento de la revocaci\u00F3n de los funcionarios designados o elegidos que no cumplan con sus funciones. Un reglamento del Consejo Universitario establecer\u00E1 dicho procedimiento.",
+      "PaginaInicio": 92,
+      "PaginaFin": 92
+    },
+    {
+      "Id": "art-145",
+      "NumeroArticulo": 145,
+      "Etiqueta": "Art\u00EDculo 145",
+      "Titulo": "Disposiciones Especiales",
+      "Capitulo": "Cap\u00EDtulo XXI: Pol\u00EDticas Institucionales y Disposiciones Varias",
+      "Seccion": "",
+      "Texto": "El Consejo Universitario y el/la Rector/a estar\u00E1n en la obligaci\u00F3n de hacer cuanto est\u00E9 a su alcance para que la autonom\u00EDa universitaria, garantizada en el art\u00EDculo 63 de la Constituci\u00F3n de la Rep\u00FAblica del 2012, sea respetada, y de igual modo, la inviolabilidad de los espacios universitarios sea reconocida en la Constituci\u00F3n y en las leyes. CXI Dsiosoas",
+      "PaginaInicio": 92,
+      "PaginaFin": 93
+    },
+    {
+      "Id": "art-146",
+      "NumeroArticulo": 146,
+      "Etiqueta": "Art\u00EDculo 146",
+      "Titulo": "Reforma Estatutaria",
+      "Capitulo": "Cap\u00EDtulo XXII: Disposiciones Finales y Reforma del Estatuto",
+      "Seccion": "",
+      "Texto": "El Claustro Mayor en su sesi\u00F3n del 30 de agosto de 2011 decidi\u00F3: \u201CAprobar la reapertura del proceso de revisi\u00F3n y reformas del Estatuto Org\u00E1nico de la Universidad y que el propio Claustro Mayor lo asuma\u201D.",
+      "PaginaInicio": 93,
+      "PaginaFin": 93
+    },
+    {
+      "Id": "glosario-1",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #1: Acreditaci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Acreditaci\u00F3n",
+      "Texto": "Acreditaci\u00F3n: Reconocimiento formal que hace una instituci\u00F3n facultada para ello, de que un organismo cumple con los requisitos especificados y es competente para desarrollar las funciones inherentes a su naturaleza.",
+      "PaginaInicio": 97,
+      "PaginaFin": 97
+    },
+    {
+      "Id": "glosario-2",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #2: Alumno Repitiente",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Alumno Repitiente",
+      "Texto": "Alumno Repitiente: Es aquel o aquella que no haya aprobado m\u00E1s de la mitad de las asignaturas cursadas en el semestre inmediatamente anterior al de su elecci\u00F3n como representante estudiantil y en los semestres en que ostente dicha calidad.",
+      "PaginaInicio": 97,
+      "PaginaFin": 97
+    },
+    {
+      "Id": "glosario-3",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #3: A\u00F1o Sab\u00E1tico",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "A\u00F1o Sab\u00E1tico",
+      "Texto": "A\u00F1o Sab\u00E1tico: Es un per\u00EDodo en el que un/a acad\u00E9mico/a, con diez (10) o m\u00E1s a\u00F1os en servicio ininterrumpido y contratado/a con una carga docente m\u00EDnima equivalente a medio tiempo, tiene derecho a apartarse de sus labores universitarias ordinarias a fin de realizar, dentro o fuera del pa\u00EDs, una actividad sistem\u00E1tica en beneficio de su propia superaci\u00F3n intelectual o profesional. Se le llama licencia sab\u00E1tica, y cubre un per\u00EDodo de un (1) a\u00F1o acad\u00E9mico o dos (2) semestres acad\u00E9micos consecutivos con el goce pleno de su remuneraci\u00F3n mensual y de sus otros derechos laborales.",
+      "PaginaInicio": 97,
+      "PaginaFin": 97
+    },
+    {
+      "Id": "glosario-4",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #4: Arquitecto",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Arquitecto",
+      "Texto": "Arquitecto: Titulo de grado que requiere una carga acad\u00E9mica superior a la carga acad\u00E9mica requierida para la obtenci\u00F3n del titulo de licenciatura.",
+      "PaginaInicio": 97,
+      "PaginaFin": 97
+    },
+    {
+      "Id": "glosario-5",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #5: Asamblea",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Asamblea",
+      "Texto": "Asamblea: Reuni\u00F3n de personas a quienes agrupa una comunidad de intereses o funciones, que ha sido regularmente convocada para deliberar conforme a las normas establecidas, con el fin de adoptar decisiones.",
+      "PaginaInicio": 98,
+      "PaginaFin": 98
+    },
+    {
+      "Id": "glosario-6",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #6: Asignatura",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Asignatura",
+      "Texto": "Asignatura: Es un segmento de conocimientos de una disciplina que es estudiado en detalles dentro de un plan de estudios de la Universidad.",
+      "PaginaInicio": 98,
+      "PaginaFin": 98
+    },
+    {
+      "Id": "glosario-7",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #7: Autonom\u00EDa universitaria",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Autonom\u00EDa universitaria",
+      "Texto": "Autonom\u00EDa universitaria: La Autonom\u00EDa comprende la facultad de la Universidad de dictar su propio Estatuto Org\u00E1nico, elegir sus autoridades, crear y aprobar planes y programas de estudios, nombrar sus catedr\u00E1ticos y funcionarios, y disponer de los recursos financieros obtenidos.",
+      "PaginaInicio": 98,
+      "PaginaFin": 98
+    },
+    {
+      "Id": "glosario-8",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #8: Bula in Apostolatus Culmine",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Bula in Apostolatus Culmine",
+      "Texto": "Bula in Apostolatus Culmine: Documento emitido por el Papa Paulo III, el 28 de octubre de 1538, en respuesta a la petici\u00F3n que le hicieran el Prior y los frailes del Convento de los Dominicos de la casa de Santo Domingo, que en ese lugar regentaban desde hac\u00EDa algunos a\u00F1os la Universidad de Santo Tom\u00E1s de Aquino, la cual carec\u00EDa de los privilegios e indultos apost\u00F3licos necesarios para promover a los grados que sol\u00EDan concederse en las Universidades de estudios generales de los Reinos de Espa\u00F1a. Acogiendo la petici\u00F3n de los dominicos, el Papa Paulo III, en la Bula In Apostolatus Culmine, dispuso erigir y fundar la Universidad de Santo Domingo, cuyos promovidos a los grados de Bachilleres, de Licenciados, Doctores y Maestros respectivamente, gozar\u00E1n de todos y cada uno de los privilegios, inmunidades y favores, que poseen, usan y gozan, los que son promovidos a los mismos grados, en las Universidades de Alcal\u00E1, de Salamanca o cualquier otra universidad de los Reinos de Espa\u00F1a.",
+      "PaginaInicio": 98,
+      "PaginaFin": 99
+    },
+    {
+      "Id": "glosario-9",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #9: Calificaci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Calificaci\u00F3n",
+      "Texto": "Calificaci\u00F3n: Puntuaci\u00F3n obtenida por concepto de la evaluaci\u00F3n del rendimiento del estudiante en cada asignatura, realizada por el profesor.",
+      "PaginaInicio": 99,
+      "PaginaFin": 99
+    },
+    {
+      "Id": "glosario-10",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #10: Capacitaci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Capacitaci\u00F3n",
+      "Texto": "Capacitaci\u00F3n: Se refiere al mejoramiento y actualizaci\u00F3n profesional del personal acad\u00E9mico y administrativo, con el prop\u00F3sito de elevar la eficiencia y la calidad institucional.",
+      "PaginaInicio": 99,
+      "PaginaFin": 99
+    },
+    {
+      "Id": "glosario-11",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #11: Carrera acad\u00E9mica",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Carrera acad\u00E9mica",
+      "Texto": "Carrera acad\u00E9mica: Es la parte de la carrera profesoral que se inicia con la categor\u00EDa de Profesor Adscrito, en las actividades docentes, de investigaci\u00F3n y extensi\u00F3n, condici\u00F3n indispensable para que un profesor sea considerado en servicio activo. La carrera acad\u00E9mica contin\u00FAa con la categor\u00EDa de Profesor Adjunto y culmina con la categor\u00EDa de Profesor Titular.",
+      "PaginaInicio": 99,
+      "PaginaFin": 99
+    },
+    {
+      "Id": "glosario-12",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #12: Carrera Administrativa",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Carrera Administrativa",
+      "Texto": "Carrera Administrativa: Es el conjunto de principios, derechos, deberes, \u00F3rganos y condiciones que norman las relaciones de trabajo de los servidores administrativos con la Instituci\u00F3n, en un marco de profesionalizaci\u00F3n y dignificaci\u00F3n laboral, para dar unidad, estabilidad y coherencia al Sistema de Administraci\u00F3n universitaria.",
+      "PaginaInicio": 99,
+      "PaginaFin": 99
+    },
+    {
+      "Id": "glosario-13",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #13: Carrera Docente",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Carrera Docente",
+      "Texto": "Carrera Docente: Es la parte de la carrera profesoral que se inicia con las funciones de Monitor de carrera, contin\u00FAa sucesivamente con las funciones de Profesor Ayudante y de Profesor Interino, el cual puede ingresar a la carrera acad\u00E9mica despu\u00E9s de dos a\u00F1os de interinidad y previa evaluaci\u00F3n de su desempe\u00F1o.",
+      "PaginaInicio": 100,
+      "PaginaFin": 100
+    },
+    {
+      "Id": "glosario-14",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #14: Categor\u00EDa profesoral",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Categor\u00EDa profesoral",
+      "Texto": "Categor\u00EDa profesoral: Es la clasificaci\u00F3n del personal acad\u00E9mico en funci\u00F3n del tiempo de trabajo en la instituci\u00F3n y del resultado de la evaluaci\u00F3n de su desempe\u00F1o. Las diferentes categor\u00EDas del profesorado tendr\u00E1n validez individual para cada asignatura. Un/a mismo/a profesor/a podr\u00E1 pertenecer a diversas categor\u00EDas. 15. Categor\u00EDas de la Carrera Acad\u00E9mica El personal de la Carrera Acad\u00E9mica se clasifica en tres categor\u00EDas:\na) Profesor Adscrito: Constituye la categor\u00EDa inicial de la Carrera Acad\u00E9mica, y para ello debe haber ingresado a la Universidad mediante concurso de oposici\u00F3n, interno o externo.\nb) Profesor Adjunto: Constituye la segunda categor\u00EDa de la Carrera Acad\u00E9mica. Se adquiere despu\u00E9s de por los menos cinco a\u00F1os en la categor\u00EDa de Adscrito, por la participaci\u00F3n en un concurso de oposici\u00F3n o por evaluaci\u00F3n del Consejo Directivo de la Facultad, en coordinaci\u00F3n con la Direcci\u00F3n de Personal Acad\u00E9mico.\nc) Profesor Titular: Constituye la m\u00E1s alta categor\u00EDa en la ense\u00F1anza de una disciplina en la Universidad. Se adquiere despu\u00E9s de por lo menos diez a\u00F1os en la categor\u00EDa de Adjunto, por evaluaci\u00F3n del Consejo Directivo de la Facultad o por concurso.",
+      "PaginaInicio": 100,
+      "PaginaFin": 100
+    },
+    {
+      "Id": "glosario-16",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #16: Certificado",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Certificado",
+      "Texto": "Certificado: Documento expedido por la Universidad, firmado por la autoridad competente, como constancia de que su titular asisti\u00F3 a un curso o actividad extracurricular programado por la instituci\u00F3n.",
+      "PaginaInicio": 101,
+      "PaginaFin": 101
+    },
+    {
+      "Id": "glosario-17",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #17: Ciclo B\u00E1sico",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Ciclo B\u00E1sico",
+      "Texto": "Ciclo B\u00E1sico: Conjunto de asignaturas de formaci\u00F3n b\u00E1sica para todas las carreras, incluidas en los planes de estudios vigentes, seleccionadas y aprobadas, de manera total o en un determinado porcentaje, antes de inscribir las asignaturas propias de las carreras.",
+      "PaginaInicio": 101,
+      "PaginaFin": 101
+    },
+    {
+      "Id": "glosario-18",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #18: Cogobierno",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Cogobierno",
+      "Texto": "Cogobierno: Sistema de direcci\u00F3n en el cual, los organismos colegiados de direcci\u00F3n est\u00E1n integrados con representantes de los diferentes sectores que participan en la vida de una instituci\u00F3n. El cogobierno universitario integra a las autoridades, a representantes de profesores y de estudiantes, y en los niveles m\u00E1s altos de toma de decisiones (Claustro y Consejo Universitario) incluye tambi\u00E9n a representantes de los servidores administrativos.",
+      "PaginaInicio": 101,
+      "PaginaFin": 101
+    },
+    {
+      "Id": "glosario-19",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #19: Colaci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Colaci\u00F3n",
+      "Texto": "Colaci\u00F3n: Es la aprobaci\u00F3n mediante examen de una o varias asignaturas de las establecidas en un plan de estudios, no cursadas por razones ajenas a la voluntad del estudiante, para completar o cotejar el plan general de estudios vigente.",
+      "PaginaInicio": 101,
+      "PaginaFin": 101
+    },
+    {
+      "Id": "glosario-20",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #20: Consejo Universitario",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Consejo Universitario",
+      "Texto": "Consejo Universitario: Es el organismo de gobierno permanente de la Universidad, conformado por el/la Rector/a, Vicerrectores/as, Secretario/a General, Decanos/as, representantes de Recintos y Centros Universitarios, con representaci\u00F3n de profesores/as, de estudiantes y del personal administrativo, que tiene la responsabilidad de normar, administrar y dar seguimiento a todas las actividades de la Universidad.",
+      "PaginaInicio": 101,
+      "PaginaFin": 102
+    },
+    {
+      "Id": "glosario-21",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #21: Control Administrativo",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Control Administrativo",
+      "Texto": "Control Administrativo: Es un componente de la Administraci\u00F3n universitaria, llevada a cabo por todos los niveles directivos, para verificar, con indicadores cuantitativos y cualitativos, el cumplimiento de los objetivos y las diferentes aplicaciones financieras, de acuerdo a las reglas institucionales.",
+      "PaginaInicio": 102,
+      "PaginaFin": 102
+    },
+    {
+      "Id": "glosario-22",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #22: Convalidaci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Convalidaci\u00F3n",
+      "Texto": "Convalidaci\u00F3n: Es el proceso mediante el cual una Instituci\u00F3n de Educaci\u00F3n Superior, aplicando sus propias reglamentaciones y las del Ministerio de Educaci\u00F3n Superior, Ciencia y Tecnolog\u00EDa, acepta como v\u00E1lidas las asignaturas cursadas y aprobadas por el estudiante en otra instituci\u00F3n de educaci\u00F3n superior, con base en la correspondencia entre calidad y n\u00FAmero de cr\u00E9ditos y el contenido de las asignaturas a convalidar.",
+      "PaginaInicio": 102,
+      "PaginaFin": 102
+    },
+    {
+      "Id": "glosario-23",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #23: Cr\u00E9dito",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Cr\u00E9dito",
+      "Texto": "Cr\u00E9dito: Unidad de valor asignado a los cursos en funci\u00F3n de su peso acad\u00E9mico dentro de un Plan de Estudio. El cr\u00E9dito representa el trabajo acad\u00E9mico en una de las siguientes opciones: a) Una hora de docencia te\u00F3rica semanal a lo largo de un semestre acad\u00E9mico, b) Una sesi\u00F3n de pr\u00E1ctica semanal a lo largo de un semestre acad\u00E9mico de igual duraci\u00F3n.",
+      "PaginaInicio": 102,
+      "PaginaFin": 102
+    },
+    {
+      "Id": "glosario-24",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #24: Curr\u00EDculo",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Curr\u00EDculo",
+      "Texto": "Curr\u00EDculo: Estrategia general elaborada a partir de la visi\u00F3n, misi\u00F3n y valores de la Universidad, para la aplicaci\u00F3n de planes de estudios de carreras acad\u00E9micas ofertadas por la universidad.",
+      "PaginaInicio": 102,
+      "PaginaFin": 102
+    },
+    {
+      "Id": "glosario-25",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #25: Dedicaci\u00F3n Exclusiva",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Dedicaci\u00F3n Exclusiva",
+      "Texto": "Dedicaci\u00F3n Exclusiva: R\u00E9gimen de contrataci\u00F3n que obliga al contratado a laborar con car\u00E1cter de exclusividad para la instituci\u00F3n contratante. En la Universidad Aut\u00F3noma de Santo Domingo, todos los funcionarios de cargos electivos deben laborar bajo el r\u00E9gimen de contrataci\u00F3n de dedicaci\u00F3n exclusiva a la instituci\u00F3n.",
+      "PaginaInicio": 103,
+      "PaginaFin": 103
+    },
+    {
+      "Id": "glosario-26",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #26: Diploma",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Diploma",
+      "Texto": "Diploma: Documento o credencial que expide la Universidad para acreditar un grado acad\u00E9mico o distinci\u00F3n acad\u00E9mica.",
+      "PaginaInicio": 103,
+      "PaginaFin": 103
+    },
+    {
+      "Id": "glosario-27",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #27: Disciplina",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Disciplina",
+      "Texto": "Disciplina: Es una rama del conocimiento o campo de estudio, investigada y ense\u00F1ada por una escuela, que se ha convenido deslindar de otros campos e incluso dentro de una misma rama del conocimiento, a los fines de facilitar la administraci\u00F3n acad\u00E9mica.",
+      "PaginaInicio": 103,
+      "PaginaFin": 103
+    },
+    {
+      "Id": "glosario-28",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #28: Doctorado",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Doctorado",
+      "Texto": "Doctorado: Es el mayor grado acad\u00E9mico de posgrado o de cuarto nivel que se podr\u00E1 otorgar en la Universidad a partir de la obtenci\u00F3n del grado o del t\u00EDtulo de Maestro, seg\u00FAn los correspondientes programas. Tiene como requisito final la presentaci\u00F3n de una investigaci\u00F3n original.",
+      "PaginaInicio": 103,
+      "PaginaFin": 103
+    },
+    {
+      "Id": "glosario-29",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #29: Electores",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Electores",
+      "Texto": "Electores: Son electores en los organismos de cogobierno de la UASD el personal acad\u00E9mico en servicio activo: docentes, investigadores y extensionistas. Los profesores merit\u00EDsimos, y los representantes de los profesores ayudantes, de los estudiantes y de los servidores administrativos en las condiciones y proporciones que establece el Estatuto Org\u00E1nico.",
+      "PaginaInicio": 103,
+      "PaginaFin": 104
+    },
+    {
+      "Id": "glosario-30",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #30: Elegibles",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Elegibles",
+      "Texto": "Elegibles: Son los profesores en servicio activo que cumplen con los requisitos establecidos en el Estatuto Org\u00E1nico y en el Reglamento para Elecciones de Autoridades Universitarias para el cargo a que aspiran.",
+      "PaginaInicio": 104,
+      "PaginaFin": 104
+    },
+    {
+      "Id": "glosario-31",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #31: Empresas Universitarias",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Empresas Universitarias",
+      "Texto": "Empresas Universitarias: Son unidades econ\u00F3micas que crea la Universidad de acuerdo a la ley, con administraci\u00F3n separada de su estructura administrativa, con la finalidad de generar recursos financieros adicionales a los que recibe del Estado, para cumplir su misi\u00F3n. El personal de dichas unidades no pertenece a la carrera administrativa de la UASD, por tanto, se rigen por el derecho laboral dominicano. En las empresas universitarias, la Instituci\u00F3n no puede comprometer su patrimonio inmobiliario. No caen en esta categor\u00EDa las unidades que aunque ofrezcan alg\u00FAn producto o servicio estan vinculadas indisolublemente a las funciones de docencia, investigaci\u00F3n y extensi\u00F3n.",
+      "PaginaInicio": 104,
+      "PaginaFin": 104
+    },
+    {
+      "Id": "glosario-32",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #32: Equivalencia",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Equivalencia",
+      "Texto": "Equivalencia: Es la aceptaci\u00F3n, como v\u00E1lida, de una o varias asignaturas ya cursadas en la UASD, para los fines de una carrera diferente, siempre que el contenido esencial de los programas sea equivalente.",
+      "PaginaInicio": 104,
+      "PaginaFin": 104
+    },
+    {
+      "Id": "glosario-33",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #33: Evaluaci\u00F3n de aprendizajes",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Evaluaci\u00F3n de aprendizajes",
+      "Texto": "Evaluaci\u00F3n de aprendizajes: Es la valoraci\u00F3n que se realiza de los aprendizajes evidenciados por los alumnos en las asignaturas cursadas en un semestre regular o intensivo.",
+      "PaginaInicio": 104,
+      "PaginaFin": 104
+    },
+    {
+      "Id": "glosario-34",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #34: Evaluaci\u00F3n institucional",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Evaluaci\u00F3n institucional",
+      "Texto": "Evaluaci\u00F3n institucional: Es la valoraci\u00F3n sobre el desempe\u00F1o que se realiza a una instituci\u00F3n educativa.",
+      "PaginaInicio": 105,
+      "PaginaFin": 105
+    },
+    {
+      "Id": "glosario-35",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #35: Extensi\u00F3n Universitaria",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Extensi\u00F3n Universitaria",
+      "Texto": "Extensi\u00F3n Universitaria: La Universidad participa en la preservaci\u00F3n de la herencia social y cultural de la naci\u00F3n, para enriquecerla, aprovecharla y difundirla, contribuyendo a la formaci\u00F3n del esp\u00EDritu p\u00FAblico. Esta Misi\u00F3n de la Universidad se cumple mediante la Extensi\u00F3n Universitaria. Se trata de acompa\u00F1ar al pueblo, las comunidades y organizaciones en sus proyectos de vida y de Naci\u00F3n.",
+      "PaginaInicio": 105,
+      "PaginaFin": 105
+    },
+    {
+      "Id": "glosario-36",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #36: Fondo Patrimonial",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Fondo Patrimonial",
+      "Texto": "Fondo Patrimonial: Es un instrumento para recabar aportes financieros y capitalizarlos de manera perpetua, usando s\u00F3lo los beneficios derivados de las inversiones contempladas en el reglamento correspondiente, con la finalidad de desarrollar actividades acad\u00E9micas preestablecidas y contribuir a la estabilidad financiera de programas espec\u00EDficos y de toda la Instituci\u00F3n.",
+      "PaginaInicio": 105,
+      "PaginaFin": 105
+    },
+    {
+      "Id": "glosario-37",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #37: Funci\u00F3n Acad\u00E9mica de Direcci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Funci\u00F3n Acad\u00E9mica de Direcci\u00F3n",
+      "Texto": "Funci\u00F3n Acad\u00E9mica de Direcci\u00F3n: Es aquella que desempe\u00F1an los siguientes funcionarios:\na) El Director/a General de Posgrado;\nb) El Director/a General de Investigaciones Cient\u00EDficas y Tecnol\u00F3gicas;\nc) El Director/a de una Escuela;\nd) El Director/a de un Instituto de Investigaci\u00F3n;\ne) El Director/a de Investigaci\u00F3n de Facultad;\nf) El Director/a de Posgrado de Facultad;\ng) Los M\u00E1ximos Ejecutivos de Recintos Universitarios;\nh) Los Directores y Subdirectores de Centros Universitarios, y\ni) Cualquier otra funci\u00F3n definida por el Consejo Universitario.",
+      "PaginaInicio": 105,
+      "PaginaFin": 105
+    },
+    {
+      "Id": "glosario-38",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #38: Funci\u00F3n Acad\u00E9mica",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Funci\u00F3n Acad\u00E9mica",
+      "Texto": "Funci\u00F3n Acad\u00E9mica: Es la funci\u00F3n de docencia, investigaci\u00F3n y extensi\u00F3n, que se lleva a cabo, fundamentalmente, a trav\u00E9s de las Vicerrector\u00EDas, Facultades, Recintos, Centros y Subcentros.",
+      "PaginaInicio": 106,
+      "PaginaFin": 106
+    },
+    {
+      "Id": "glosario-39",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #39: Grado",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Grado",
+      "Texto": "Grado: Corresponde a los estudios de tercer nivel con una duraci\u00F3n m\u00EDnima de ocho semestres acad\u00E9micos, con la finalidad de graduar profesionales de s\u00F3lida formaci\u00F3n en un \u00E1rea del conocimiento, que conduce a la obtenci\u00F3n de un t\u00EDtulo de Licenciado, Ingeniero, Arquitecto, M\u00E9dico, Odont\u00F3logo, Veterinario u otros semejantes, que le otorgue el derecho a ejercer o tramitar el ejercicio legal de una profesi\u00F3n.",
+      "PaginaInicio": 106,
+      "PaginaFin": 106
+    },
+    {
+      "Id": "glosario-40",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #40: Ingeniero",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Ingeniero",
+      "Texto": "Ingeniero: Titulo de grado que requiere una carga acad\u00E9mica superior a la carga acad\u00E9mica requierida para la obtenci\u00F3n del titulo de licenciatura.",
+      "PaginaInicio": 106,
+      "PaginaFin": 106
+    },
+    {
+      "Id": "glosario-41",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #41: Libertad de C\u00E1tedra",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Libertad de C\u00E1tedra",
+      "Texto": "Libertad de C\u00E1tedra: Derecho de opini\u00F3n y reflexi\u00F3n cient\u00EDfica ejercido por el profesor o profesora en el cumplimiento del programa acad\u00E9mico aprobado por la Universidad, como consecuencia de la libertad de pensamiento garantizada en la Constituci\u00F3n de la Rep\u00FAblica y en los pactos y tratados internacionales.",
+      "PaginaInicio": 106,
+      "PaginaFin": 107
+    },
+    {
+      "Id": "glosario-42",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #42: Licenciatura",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Licenciatura",
+      "Texto": "Licenciatura: T\u00EDtulo de grado que confiere la Universidad, por medio de las Facultades, a los estudiantes que concluyen satisfactoriamente el plan de estudios de una carrera profesional.",
+      "PaginaInicio": 107,
+      "PaginaFin": 107
+    },
+    {
+      "Id": "glosario-43",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #43: Maestr\u00EDa",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Maestr\u00EDa",
+      "Texto": "Maestr\u00EDa: Curso de posgrado ofrecido por la Universidad, despu\u00E9s de haberse obtenido la certificaci\u00F3n oficial de que han concluido los estudios de tercer nivel o de grado. Tiene un m\u00EDnimo de treinta (30) cr\u00E9ditos. Al cumplir todos los requisitos se obtiene el t\u00EDtulo de Magister o Maestro/a, en sus diferentes modalidades (M. A. , M. Sc. , MBA).",
+      "PaginaInicio": 107,
+      "PaginaFin": 107
+    },
+    {
+      "Id": "glosario-44",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #44: Matr\u00EDcula",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Matr\u00EDcula",
+      "Texto": "Matr\u00EDcula: Es la inscripci\u00F3n de una persona en una Facultad o Escuela de la Universidad.",
+      "PaginaInicio": 107,
+      "PaginaFin": 107
+    },
+    {
+      "Id": "glosario-45",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #45: Mayor\u00EDa Absoluta",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Mayor\u00EDa Absoluta",
+      "Texto": "Mayor\u00EDa Absoluta: Es la mayor\u00EDa que requiere m\u00E1s de la mitad de los votos depositados o emitidos a favor de un candidato o propuesta para declararlo (a) ganador (a).",
+      "PaginaInicio": 107,
+      "PaginaFin": 107
+    },
+    {
+      "Id": "glosario-46",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #46: Mayor\u00EDa Simple",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Mayor\u00EDa Simple",
+      "Texto": "Mayor\u00EDa Simple: Es la mayor\u00EDa m\u00E1s grande, cuando ning\u00FAn candidato/a o ninguna propuesta alcanza la mayor\u00EDa absoluta. La mayor\u00EDa simple la obtiene el candidato, candidata o propuesta que obtiene m\u00E1s votos.",
+      "PaginaInicio": 107,
+      "PaginaFin": 107
+    },
+    {
+      "Id": "glosario-47",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #47: Memoria",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Memoria",
+      "Texto": "Memoria: Relaci\u00F3n de hechos, datos y proyectos que dan cuenta de las ejecutorias realizadas en un determinado per\u00EDodo, que rinde de manera peri\u00F3dica un incumbente u organismo de la Universidad.",
+      "PaginaInicio": 108,
+      "PaginaFin": 108
+    },
+    {
+      "Id": "glosario-48",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #48: Nivel T\u00E9cnico Superior",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Nivel T\u00E9cnico Superior",
+      "Texto": "Nivel T\u00E9cnico Superior: Estudios universitarios de nivel de pregrado, con una duraci\u00F3n de entre cuatro y seis semestres, como salida lateral dentro de los estudios de grado o independientes de estos.",
+      "PaginaInicio": 108,
+      "PaginaFin": 108
+    },
+    {
+      "Id": "glosario-49",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #49: Organismos",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Organismos",
+      "Texto": "Organismos: Estructuras del Gobierno Universitario que tienen por misi\u00F3n aplicar las funciones de la Universidad, trazar las pol\u00EDticas y adoptar decisiones que convengan para los fines de la instituci\u00F3n. Estos organismos son de 2 categor\u00EDas: Colegiados y Unipersonales, contenidos en el Estatuto Org\u00E1nico y en los Reglamentos aprobados por el Consejo Universitario.",
+      "PaginaInicio": 108,
+      "PaginaFin": 108
+    },
+    {
+      "Id": "glosario-50",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #50: Orientaci\u00F3n Profesional",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Orientaci\u00F3n Profesional",
+      "Texto": "Orientaci\u00F3n Profesional: Es el conjunto de procedimientos y de m\u00E9todos que, en funci\u00F3n de las caracter\u00EDsticas individuales y de las necesidades econ\u00F3micas y sociales, permite determinar las posibilidades del mayor rendimiento en el trabajo del sujeto de la educaci\u00F3n.",
+      "PaginaInicio": 108,
+      "PaginaFin": 108
+    },
+    {
+      "Id": "glosario-51",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #51: Personal Acad\u00E9mico",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Personal Acad\u00E9mico",
+      "Texto": "Personal Acad\u00E9mico: Se refiere al personal docente, de investigaci\u00F3n y de extensi\u00F3n de la Universidad.",
+      "PaginaInicio": 109,
+      "PaginaFin": 109
+    },
+    {
+      "Id": "glosario-52",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #52: Pol\u00EDticas",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Pol\u00EDticas",
+      "Texto": "Pol\u00EDticas: Comprende las directivas generales que han de orientar la acci\u00F3n educativa, los objetivos derivados y el orden de prioridades, en cuanto a los fines que debe cumplir la educaci\u00F3n como instituci\u00F3n social, inspirada en el sistema de valores de la sociedad. Al nivel m\u00E1s general contienen principalmente: a) Una formulaci\u00F3n de los fines y objetivos de la educaci\u00F3n que refleja la filosof\u00EDa y la pol\u00EDtica educativa del Estado; b) Un Plan de Estudio; c) Un conjunto de programas o cursos de estudio; y d) Instrucciones o gu\u00EDas metodol\u00F3gicas generales o espec\u00EDficas para los maestros y maestras.",
+      "PaginaInicio": 109,
+      "PaginaFin": 109
+    },
+    {
+      "Id": "glosario-53",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #53: Posgrado",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Posgrado",
+      "Texto": "Posgrado: Corresponde a los estudios de cuarto nivel, que tienen como requisito haber obtenido un t\u00EDtulo de grado, con el objetivo de preparar recursos humanos para la docencia, la investigaci\u00F3n y el trabajo especializado.",
+      "PaginaInicio": 109,
+      "PaginaFin": 109
+    },
+    {
+      "Id": "glosario-54",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #54: Profesor en Servicio Activo",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Profesor en Servicio Activo",
+      "Texto": "Profesor en Servicio Activo: Es el profesor que pertenece a la Carrera Acad\u00E9mica por haber alcanzado la categor\u00EDa de Adscrito, y realiza una funci\u00F3n acad\u00E9mica. Los profesores en proceso de jubilaci\u00F3n que no imparten docencia, as\u00ED como los profesores jubilados recontratados, no son profesores en servicio activo.",
+      "PaginaInicio": 109,
+      "PaginaFin": 109
+    },
+    {
+      "Id": "glosario-55",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #55: Propiedad Intelectual",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Propiedad Intelectual",
+      "Texto": "Propiedad Intelectual: Derecho particular a favor de la Universidad, de un autor u otros titulares de derechos, sobre las obras originales del intelecto humano, en sus diferentes expresiones y usos.",
+      "PaginaInicio": 109,
+      "PaginaFin": 109
+    },
+    {
+      "Id": "glosario-56",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #56: Reelecci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Reelecci\u00F3n",
+      "Texto": "Reelecci\u00F3n: Una segunda elecci\u00F3n en el mismo cargo, inmediatamente despu\u00E9s de la primera elecci\u00F3n. Entendida de esta manera, la reelecci\u00F3n est\u00E1 prohibida por el Estatuto Org\u00E1nico de la UASD para todos los cargos electivos.",
+      "PaginaInicio": 110,
+      "PaginaFin": 110
+    },
+    {
+      "Id": "glosario-57",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #57: Reglamento",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Reglamento",
+      "Texto": "Reglamento: Declaraci\u00F3n expl\u00EDcita que define la pr\u00E1ctica y el procedimiento que ha de seguirse en la acci\u00F3n individual y colectiva dentro de una organizaci\u00F3n.",
+      "PaginaInicio": 110,
+      "PaginaFin": 110
+    },
+    {
+      "Id": "glosario-58",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #58: Rendici\u00F3n de cuentas",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Rendici\u00F3n de cuentas",
+      "Texto": "Rendici\u00F3n de cuentas: Es la presentaci\u00F3n y publicaci\u00F3n de un informe escrito sobre la gesti\u00F3n realizada por un funcionario, organismo o instituci\u00F3n p\u00FAblica, a partir de los planes, proyectos y compromisos contra\u00EDdos, con la finalidad de facilitar el control de la gesti\u00F3n p\u00FAblica por parte de los ciudadanos y ciudadanas.",
+      "PaginaInicio": 110,
+      "PaginaFin": 110
+    },
+    {
+      "Id": "glosario-59",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #59: Rev\u00E1lida",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Rev\u00E1lida",
+      "Texto": "Rev\u00E1lida: Es la equivalencia de un t\u00EDtulo profesional o grado acad\u00E9mico otorgado por una universidad o instituto de educaci\u00F3n superior extranjero legalmente establecido, con el respectivo t\u00EDtulo profesional concedido por la Universidad, previa aprobaci\u00F3n de los requisitos establecidos.",
+      "PaginaInicio": 110,
+      "PaginaFin": 110
+    },
+    {
+      "Id": "glosario-60",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #60: Revocaci\u00F3n",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Revocaci\u00F3n",
+      "Texto": "Revocaci\u00F3n: Es el derecho de una determinada proporci\u00F3n de electores, a partir de la inconformidad con una gesti\u00F3n, y cumpliendo con las formalidades establecidas, a que se convoque el organismo que eligi\u00F3 a un/a funcionario/a, para que sus integrantes voten por el cese o continuidad del mismo.",
+      "PaginaInicio": 110,
+      "PaginaFin": 110
+    },
+    {
+      "Id": "glosario-61",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #61: Semestre Acad\u00E9mico",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Semestre Acad\u00E9mico",
+      "Texto": "Semestre Acad\u00E9mico: En sentido docente, es el per\u00EDodo de clases en que se ofrecen los cursos universitarios en la Universidad Aut\u00F3noma de Santo Domingo, que tiene una duraci\u00F3n de 16 semanas de docencia y un per\u00EDodo de 2 semanas para ex\u00E1menes finales. En sentido laboral, es el per\u00EDodo por el cual se contrata a los profesores de la Universidad Aut\u00F3noma de Santo Domingo, cuya duraci\u00F3n se extiende desde el inicio formal de un semestre hasta el inicio del siguiente semestre.",
+      "PaginaInicio": 111,
+      "PaginaFin": 111
+    },
+    {
+      "Id": "glosario-62",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #62: Servicio Acad\u00E9mico",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Servicio Acad\u00E9mico",
+      "Texto": "Servicio Acad\u00E9mico: Antig\u00FCedad en el servicio en la Universidad, contados a partir de la fecha de nombramiento aprobado por el Consejo Universitario.",
+      "PaginaInicio": 111,
+      "PaginaFin": 111
+    },
+    {
+      "Id": "glosario-63",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #63: T\u00EDtulo",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "T\u00EDtulo",
+      "Texto": "T\u00EDtulo: T\u00EDtulo profesional Constancia otorgada por la Universidad a sus egresados como prueba de que han cumplido con todos los requisitos establecidos por la Instituci\u00F3n, que les habilita para ejercer una profesi\u00F3n o solicitar autorizaci\u00F3n para ello. T\u00EDtulo honor\u00EDfico Constancia otorgada por la Universidad a nacionales o extranjeros que se han distinguido por sus aportes a las artes, las ciencias, o las humanidades.",
+      "PaginaInicio": 111,
+      "PaginaFin": 111
+    },
+    {
+      "Id": "glosario-64",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #64: Transparencia",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Transparencia",
+      "Texto": "Transparencia: Es un principio de la gesti\u00F3n p\u00FAblica que se expresa en la publicaci\u00F3n permanente de los resultados del trabajo de las diferentes unidades y organismos, y en la creaci\u00F3n de instrumentos que faciliten el acceso de todos los interesados a las informaciones producidas, de acuerdo con las reglamentaciones internas y a la ley sobre la materia.",
+      "PaginaInicio": 112,
+      "PaginaFin": 112
+    },
+    {
+      "Id": "glosario-65",
+      "NumeroArticulo": null,
+      "Etiqueta": "Glosario #65: Unidades",
+      "Titulo": "Glosario Oficial de T\u00E9rminos",
+      "Capitulo": "Glosario (Resoluci\u00F3n No. 2012-083)",
+      "Seccion": "Unidades",
+      "Texto": "Unidades: Son estructuras pertenecientes a un organismo del \u00E1rea acad\u00E9mica, del gobierno y de la administraci\u00F3n de la Universidad, que realiz\u00E1n funciones espec\u00EDficas.",
+      "PaginaInicio": 112,
+      "PaginaFin": 112
+    }
+  ]
+}

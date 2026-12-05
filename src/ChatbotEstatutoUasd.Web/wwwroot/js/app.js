@@ -1,0 +1,373 @@
+import { api } from "./api.js";
+import { createChatView } from "./components/chatView.js";
+import { createSuggestedPanel } from "./components/suggestedPanel.js";
+import { createHistorySidebar } from "./components/historySidebar.js";
+import { createArticleModal } from "./components/articleModal.js";
+
+const STORAGE_KEY = "uasd_chat_conversations_v1";
+
+const state = {
+    conversacionId: null,
+    isSending: false,
+    conversations: [],
+    persistenceMode: "sqlite"
+};
+
+const els = {
+    historySidebar: document.getElementById("historySidebar"),
+    suggestedPanel: document.getElementById("suggestedPanel"),
+    drawerBackdrop: document.getElementById("drawerBackdrop"),
+    toggleLeftDrawerBtn: document.getElementById("toggleLeftDrawerBtn"),
+    closeLeftDrawerBtn: document.getElementById("closeLeftDrawerBtn"),
+    toggleRightDrawerBtn: document.getElementById("toggleRightDrawerBtn"),
+    closeRightDrawerBtn: document.getElementById("closeRightDrawerBtn"),
+    newChatBtn: document.getElementById("newChatBtn"),
+    openExplorerBtn: document.getElementById("openExplorerBtn"),
+    historyList: document.getElementById("historyList"),
+    kbStatsLabel: document.getElementById("kbStatsLabel"),
+    engineBadgeText: document.getElementById("engineBadgeText"),
+    themeToggleBtn: document.getElementById("themeToggleBtn"),
+    errorBanner: document.getElementById("errorBanner"),
+    errorBannerText: document.getElementById("errorBannerText"),
+    dismissErrorBtn: document.getElementById("dismissErrorBtn"),
+    chatContainer: document.getElementById("chatContainer"),
+    welcomeView: document.getElementById("welcomeView"),
+    featuredQuestionsGrid: document.getElementById("featuredQuestionsGrid"),
+    messagesList: document.getElementById("messagesList"),
+    chatForm: document.getElementById("chatForm"),
+    questionInput: document.getElementById("questionInput"),
+    sendBtn: document.getElementById("sendBtn"),
+    suggestedFilterInput: document.getElementById("suggestedFilterInput"),
+    suggestedCountBadge: document.getElementById("suggestedCountBadge"),
+    suggestedCategoriesList: document.getElementById("suggestedCategoriesList"),
+    articleModal: document.getElementById("articleModal"),
+    modalTitle: document.getElementById("modalTitle"),
+    modalSubtitle: document.getElementById("modalSubtitle"),
+    modalExplorerBar: document.getElementById("modalExplorerBar"),
+    explorerSearchInput: document.getElementById("explorerSearchInput"),
+    explorerSearchBtn: document.getElementById("explorerSearchBtn"),
+    modalBody: document.getElementById("modalBody"),
+    modalAskAboutBtn: document.getElementById("modalAskAboutBtn"),
+    closeModalBtn: document.getElementById("closeModalBtn")
+};
+
+function showError(msg) {
+    els.errorBannerText.textContent = msg;
+    els.errorBanner.hidden = false;
+}
+
+function hideError() {
+    els.errorBanner.hidden = true;
+}
+
+function closeDrawers() {
+    els.historySidebar.classList.remove("open");
+    els.suggestedPanel.classList.remove("open");
+    els.drawerBackdrop.hidden = true;
+}
+
+function openDrawer(panel) {
+    closeDrawers();
+    panel.classList.add("open");
+    els.drawerBackdrop.hidden = false;
+}
+
+const articleModal = createArticleModal({
+    modalOverlay: els.articleModal,
+    modalTitle: els.modalTitle,
+    modalSubtitle: els.modalSubtitle,
+    modalExplorerBar: els.modalExplorerBar,
+    explorerInput: els.explorerSearchInput,
+    explorerBtn: els.explorerSearchBtn,
+    modalBody: els.modalBody,
+    askAboutBtn: els.modalAskAboutBtn,
+    closeBtn: els.closeModalBtn,
+    onAskQuestion: (q) => sendQuestion(q)
+});
+
+const chatView = createChatView({
+    chatContainer: els.chatContainer,
+    welcomeView: els.welcomeView,
+    featuredGrid: els.featuredQuestionsGrid,
+    messagesList: els.messagesList,
+    onAskQuestion: (q) => sendQuestion(q),
+    onOpenArticle: (id) => articleModal.openArticle(id)
+});
+
+const suggestedPanel = createSuggestedPanel({
+    container: els.suggestedCategoriesList,
+    filterInput: els.suggestedFilterInput,
+    countBadge: els.suggestedCountBadge,
+    onSelectQuestion: (q) => {
+        closeDrawers();
+        sendQuestion(q);
+    }
+});
+
+const historySidebar = createHistorySidebar({
+    listContainer: els.historyList,
+    onSelectConversation: async (id) => {
+        closeDrawers();
+        await loadConversation(id);
+    },
+    onDeleteConversation: async (id) => {
+        try {
+            if (state.persistenceMode === "cliente") {
+                deleteLocalConversation(id);
+            } else {
+                await api.deleteConversation(id);
+            }
+            if (state.conversacionId === id) {
+                startNewConversation();
+            }
+            await refreshHistory();
+        } catch (err) {
+            showError(err.message);
+        }
+    }
+});
+
+function readLocalConversationsMap() {
+    try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+    } catch {
+        return {};
+    }
+}
+
+function writeLocalConversationsMap(map) {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+    } catch {
+        // Ignorar errores de cuota de almacenamiento
+    }
+}
+
+function saveLocalTurn(conversacionId, pregunta, chatResponse) {
+    const map = readLocalConversationsMap();
+    const now = chatResponse.fechaUtc || new Date().toISOString();
+    const existing = map[conversacionId] || {
+        id: conversacionId,
+        titulo: pregunta.length <= 64 ? pregunta : `${pregunta.slice(0, 61).trimEnd()}...`,
+        fechaCreacionUtc: now,
+        fechaActualizacionUtc: now,
+        mensajes: []
+    };
+
+    existing.fechaActualizacionUtc = now;
+    existing.mensajes.push({
+        id: Date.now(),
+        rol: "user",
+        contenido: pregunta,
+        motorUsado: null,
+        fuentes: [],
+        fechaUtc: now
+    });
+    existing.mensajes.push({
+        id: Date.now() + 1,
+        rol: "assistant",
+        contenido: chatResponse.respuesta,
+        motorUsado: chatResponse.motorUsado,
+        fuentes: chatResponse.fuentes || [],
+        fechaUtc: now
+    });
+
+    map[conversacionId] = existing;
+    writeLocalConversationsMap(map);
+}
+
+function deleteLocalConversation(id) {
+    const map = readLocalConversationsMap();
+    delete map[id];
+    writeLocalConversationsMap(map);
+}
+
+function getRecentLocalTurns(conversacionId) {
+    if (!conversacionId || state.persistenceMode !== "cliente") {
+        return null;
+    }
+
+    const map = readLocalConversationsMap();
+    const conv = map[conversacionId];
+    if (!conv || !Array.isArray(conv.mensajes)) {
+        return null;
+    }
+
+    return conv.mensajes.slice(-6).map((m) => ({
+        rol: m.rol,
+        contenido: m.contenido
+    }));
+}
+
+async function refreshHistory() {
+    try {
+        if (state.persistenceMode === "cliente") {
+            const map = readLocalConversationsMap();
+            state.conversations = Object.values(map)
+                .map((c) => ({
+                    id: c.id,
+                    titulo: c.titulo,
+                    fechaCreacionUtc: c.fechaCreacionUtc,
+                    fechaActualizacionUtc: c.fechaActualizacionUtc,
+                    totalMensajes: (c.mensajes || []).length
+                }))
+                .sort((a, b) => new Date(b.fechaActualizacionUtc) - new Date(a.fechaActualizacionUtc))
+                .slice(0, 30);
+        } else {
+            state.conversations = await api.listConversations();
+        }
+        historySidebar.render(state.conversations, state.conversacionId);
+    } catch {
+        // Silencioso en recarga de barra lateral
+    }
+}
+
+async function loadConversation(id) {
+    hideError();
+    try {
+        const detalle = state.persistenceMode === "cliente"
+            ? readLocalConversationsMap()[id]
+            : await api.getConversation(id);
+        if (!detalle) {
+            throw new Error("Conversación no encontrada.");
+        }
+        state.conversacionId = detalle.id;
+        chatView.loadMessages(detalle.mensajes);
+        historySidebar.render(state.conversations, state.conversacionId);
+    } catch (err) {
+        showError(err.message);
+    }
+}
+
+function startNewConversation() {
+    hideError();
+    state.conversacionId = null;
+    chatView.showWelcome();
+    historySidebar.render(state.conversations, null);
+    els.questionInput.focus();
+}
+
+async function sendQuestion(rawQuestion) {
+    const pregunta = (rawQuestion ?? els.questionInput.value).trim();
+    if (!pregunta || state.isSending) return;
+
+    hideError();
+    state.isSending = true;
+    els.sendBtn.disabled = true;
+
+    if (!rawQuestion) {
+        els.questionInput.value = "";
+        autoResizeTextarea();
+    }
+
+    chatView.appendMessage({ rol: "user", contenido: pregunta });
+    chatView.showTypingIndicator();
+
+    try {
+        const historialReciente = getRecentLocalTurns(state.conversacionId);
+        const res = await api.sendMessage(pregunta, state.conversacionId, historialReciente);
+        chatView.removeTypingIndicator();
+
+        state.conversacionId = res.conversacionId;
+        if (state.persistenceMode === "cliente") {
+            saveLocalTurn(state.conversacionId, pregunta, res);
+        }
+        chatView.appendMessage({
+            rol: "assistant",
+            contenido: res.respuesta,
+            motorUsado: res.motorUsado,
+            esFueraDeAlcance: res.esFueraDeAlcance,
+            fuentes: res.fuentes,
+            preguntasRelacionadas: res.preguntasRelacionadas
+        });
+
+        await refreshHistory();
+    } catch (err) {
+        chatView.removeTypingIndicator();
+        showError(err.message || "No fue posible obtener respuesta. Inténtalo nuevamente.");
+    } finally {
+        state.isSending = false;
+        els.sendBtn.disabled = false;
+        els.questionInput.focus();
+    }
+}
+
+function autoResizeTextarea() {
+    els.questionInput.style.height = "auto";
+    els.questionInput.style.height = `${Math.min(els.questionInput.scrollHeight, 140)}px`;
+}
+
+function initTheme() {
+    const saved = localStorage.getItem("uasd_chat_theme") || "light";
+    document.documentElement.setAttribute("data-theme", saved);
+    els.themeToggleBtn.textContent = saved === "dark" ? "☀️" : "🌙";
+
+    els.themeToggleBtn.addEventListener("click", () => {
+        const current = document.documentElement.getAttribute("data-theme");
+        const next = current === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("uasd_chat_theme", next);
+        els.themeToggleBtn.textContent = next === "dark" ? "☀️" : "🌙";
+    });
+}
+
+function bindEvents() {
+    els.chatForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        sendQuestion();
+    });
+
+    els.questionInput.addEventListener("input", autoResizeTextarea);
+    els.questionInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && !e.shiftKey) {
+            e.preventDefault();
+            sendQuestion();
+        }
+    });
+
+    els.newChatBtn.addEventListener("click", () => {
+        closeDrawers();
+        startNewConversation();
+    });
+
+    els.openExplorerBtn.addEventListener("click", () => {
+        closeDrawers();
+        articleModal.openExplorer();
+    });
+
+    els.dismissErrorBtn.addEventListener("click", hideError);
+
+    els.toggleLeftDrawerBtn.addEventListener("click", () => openDrawer(els.historySidebar));
+    els.closeLeftDrawerBtn.addEventListener("click", closeDrawers);
+    els.toggleRightDrawerBtn.addEventListener("click", () => openDrawer(els.suggestedPanel));
+    els.closeRightDrawerBtn.addEventListener("click", closeDrawers);
+    els.drawerBackdrop.addEventListener("click", closeDrawers);
+}
+
+async function bootstrap() {
+    initTheme();
+    bindEvents();
+
+    try {
+        const [health, suggested] = await Promise.all([
+            api.getHealth(),
+            api.getSuggestedQuestions()
+        ]);
+
+        state.persistenceMode = health.persistencia === "cliente" ? "cliente" : "sqlite";
+        els.engineBadgeText.textContent = health.motorActivo;
+        els.kbStatsLabel.textContent =
+            `${health.totalArticulos} artículos · ${health.totalGlosario} términos · ${health.totalPaginas} págs.`;
+
+        chatView.renderFeaturedQuestions(suggested.destacadas);
+        suggestedPanel.setCatalog(suggested);
+    } catch (err) {
+        els.engineBadgeText.textContent = "Sin conexión";
+        showError(`Error al inicializar la aplicación: ${err.message}`);
+    }
+
+    await refreshHistory();
+}
+
+bootstrap();

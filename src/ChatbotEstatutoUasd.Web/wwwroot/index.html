@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asistente Virtual — Estatuto Orgánico de la UASD</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <!-- Overlay móvil/tablet para drawers laterales -->
+        <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+
+        <!-- Barra lateral izquierda: Historial y recursos oficiales -->
+        <aside id="historySidebar" class="sidebar sidebar-left" aria-label="Historial de conversaciones">
+            <div class="sidebar-header">
+                <div class="brand-lockup">
+                    <div class="uasd-crest" aria-hidden="true">UASD</div>
+                    <div>
+                        <span class="brand-title">Estatuto Orgánico</span>
+                        <span class="brand-sub">Consulta Inteligente IA</span>
+                    </div>
+                </div>
+                <button id="closeLeftDrawerBtn" class="icon-btn mobile-only" type="button" aria-label="Cerrar historial">
+                    ✕
+                </button>
+            </div>
+
+            <div class="sidebar-actions">
+                <button id="newChatBtn" class="btn-primary-full" type="button">
+                    <span>＋</span> Nueva consulta
+                </button>
+                <button id="openExplorerBtn" class="btn-secondary-full" type="button">
+                    <span>📖</span> Explorar Estatuto
+                </button>
+            </div>
+
+            <div class="sidebar-section-title">Historial de conversaciones</div>
+            <div id="historyList" class="history-list" role="list">
+                <p class="empty-hint">Tus consultas aparecerán aquí.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                <a class="official-link"
+                   href="https://postgrado.uasd.edu.do/wp-content/uploads/2024/06/ESTATUTO-ORGANICO-UASD.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>📄</span> Ver PDF Oficial UASD
+                </a>
+                <div id="kbStatsLabel" class="kb-stats">Cargando base normativa...</div>
+            </div>
+        </aside>
+
+        <!-- Área central del chatbot -->
+        <main class="chat-main">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button id="toggleLeftDrawerBtn" class="icon-btn tablet-mobile-only" type="button" aria-label="Abrir historial">
+                        ☰
+                    </button>
+                    <div>
+                        <h1 class="topbar-title">Chatbot del Estatuto Orgánico de la UASD</h1>
+                        <p class="topbar-subtitle">Respuestas fundamentadas en la normativa institucional oficial</p>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <span id="engineBadge" class="engine-badge" title="Motor de Inteligencia Artificial activo">
+                        <span class="status-dot"></span>
+                        <span id="engineBadgeText">Inicializando...</span>
+                    </span>
+                    <button id="toggleRightDrawerBtn" class="btn-pill tablet-mobile-only" type="button" aria-label="Preguntas sugeridas">
+                        💡 Sugeridas
+                    </button>
+                    <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+                        🌙
+                    </button>
+                </div>
+            </header>
+
+            <!-- Banner de error amigable -->
+            <div id="errorBanner" class="error-banner" role="alert" hidden>
+                <span id="errorBannerText"></span>
+                <button id="dismissErrorBtn" type="button" aria-label="Cerrar aviso">✕</button>
+            </div>
+
+            <!-- Área de conversación -->
+            <section id="chatContainer" class="chat-container" aria-live="polite">
+                <!-- Pantalla de bienvenida -->
+                <div id="welcomeView" class="welcome-view">
+                    <div class="welcome-badge">Universidad Autónoma de Santo Domingo · Primada de América</div>
+                    <h2>¿Qué deseas consultar del Estatuto Orgánico?</h2>
+                    <p>
+                        Realiza preguntas en lenguaje natural sobre la misión, autoridades, facultades,
+                        derechos y deberes de docentes y estudiantes, investigación, postgrado o patrimonio.
+                        Cada respuesta cita los artículos oficiales correspondientes.
+                    </p>
+
+                    <div class="featured-heading">Preguntas rápidas para comenzar</div>
+                    <div id="featuredQuestionsGrid" class="featured-grid"></div>
+                </div>
+
+                <!-- Lista dinámica de mensajes -->
+                <div id="messagesList" class="messages-list" hidden></div>
+            </section>
+
+            <!-- Barra de entrada de mensajes -->
+            <footer class="composer-wrapper">
+                <form id="chatForm" class="composer-form" novalidate>
+                    <label for="questionInput" class="sr-only">Escribe tu pregunta sobre el Estatuto Orgánico de la UASD</label>
+                    <textarea id="questionInput"
+                              rows="1"
+                              maxlength="1000"
+                              placeholder="Escribe tu pregunta sobre el Estatuto Orgánico de la UASD... (Ej. ¿Cuáles son las atribuciones del Consejo Universitario?)"
+                              autocomplete="off"></textarea>
+                    <button id="sendBtn" class="send-btn" type="submit" aria-label="Enviar pregunta">
+                        <span>Enviar</span>
+                        <span aria-hidden="true">➤</span>
+                    </button>
+                </form>
+                <div class="composer-hint">
+                    <span>Presiona <kbd>Enter</kbd> para enviar · <kbd>Shift</kbd> + <kbd>Enter</kbd> para salto de línea</span>
+                    <span>Base oficial: Estatuto Orgánico UASD (113 págs.)</span>
+                </div>
+            </footer>
+        </main>
+
+        <!-- Panel derecho: 35 Preguntas Preelaboradas por categoría -->
+        <aside id="suggestedPanel" class="sidebar sidebar-right" aria-label="Preguntas sugeridas">
+            <div class="sidebar-header">
+                <div>
+                    <span class="brand-title">Preguntas Sugeridas</span>
+                    <span id="suggestedCountBadge" class="brand-sub">35 temas del Estatuto</span>
+                </div>
+                <button id="closeRightDrawerBtn" class="icon-btn tablet-mobile-only" type="button" aria-label="Cerrar preguntas sugeridas">
+                    ✕
+                </button>
+            </div>
+
+            <div class="suggested-search-box">
+                <input id="suggestedFilterInput"
+                       type="search"
+                       placeholder="Filtrar preguntas sugeridas..."
+                       aria-label="Filtrar preguntas sugeridas" />
+            </div>
+
+            <div id="suggestedCategoriesList" class="suggested-categories"></div>
+        </aside>
+    </div>
+
+    <!-- Modal visor de Artículo oficial y Buscador del Estatuto -->
+    <div id="articleModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-card">
+            <div class="modal-header">
+                <div>
+                    <div id="modalSubtitle" class="modal-subtitle">Estatuto Orgánico de la UASD</div>
+                    <h3 id="modalTitle" class="modal-title">Detalle del Artículo</h3>
+                </div>
+                <button id="closeModalBtn" class="icon-btn" type="button" aria-label="Cerrar ventana">✕</button>
+            </div>
+
+            <div id="modalExplorerBar" class="modal-explorer-bar" hidden>
+                <input id="explorerSearchInput"
+                       type="search"
+                       placeholder="Buscar artículo o término en el Estatuto (ej. autonomía, Claustro, Art. 32)..."
+                       aria-label="Buscar en el Estatuto" />
+                <button id="explorerSearchBtn" class="btn-pill" type="button">Buscar</button>
+            </div>
+
+            <div id="modalBody" class="modal-body"></div>
+
+            <div class="modal-footer">
+                <a class="official-link-inline"
+                   href="https://postgrado.uasd.edu.do/wp-content/uploads/2024/06/ESTATUTO-ORGANICO-UASD.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Abrir documento PDF oficial ↗
+                </a>
+                <button id="modalAskAboutBtn" class="btn-pill" type="button" hidden>
+                    Preguntar al chatbot sobre este artículo
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/js/app.js"></script>
+</body>
+</html>

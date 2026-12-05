@@ -1,0 +1,21 @@
+# .NET / Visual Studio / IDE
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Variables de entorno y secretos
+.env
+.env.local
+
+# Bases de datos SQLite locales
+*.db
+*.db-shm
+*.db-wal
+Data/chatbot-uasd.db*
+
+# Resultados de pruebas
+TestResults/
+coverage/

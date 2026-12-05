@@ -1,0 +1,203 @@
+import { renderSafeMarkdown } from "../markdown.js";
+
+/**
+ * Componente encargado de renderizar el área de conversación, pantalla de bienvenida,
+ * citas interactivas y preguntas de seguimiento.
+ */
+export function createChatView({
+    chatContainer,
+    welcomeView,
+    featuredGrid,
+    messagesList,
+    onAskQuestion,
+    onOpenArticle
+}) {
+    let loadingRow = null;
+
+    function renderFeaturedQuestions(destacadas) {
+        featuredGrid.innerHTML = "";
+        for (const pregunta of destacadas) {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "featured-card";
+
+            const label = document.createElement("span");
+            label.textContent = pregunta;
+
+            const arrow = document.createElement("span");
+            arrow.className = "featured-card-arrow";
+            arrow.textContent = "→";
+
+            btn.append(label, arrow);
+            btn.addEventListener("click", () => onAskQuestion(pregunta));
+            featuredGrid.appendChild(btn);
+        }
+    }
+
+    function showWelcome() {
+        messagesList.innerHTML = "";
+        messagesList.hidden = true;
+        welcomeView.hidden = false;
+    }
+
+    function appendMessage({
+        rol,
+        contenido,
+        motorUsado = null,
+        esFueraDeAlcance = false,
+        fuentes = [],
+        preguntasRelacionadas = []
+    }) {
+        welcomeView.hidden = true;
+        messagesList.hidden = false;
+
+        const row = document.createElement("article");
+        row.className = `message-row ${rol === "user" ? "user" : "assistant"}`;
+
+        const avatar = document.createElement("div");
+        avatar.className = "msg-avatar";
+        avatar.textContent = rol === "user" ? "TÚ" : "IA";
+
+        const bubble = document.createElement("div");
+        bubble.className = "msg-bubble";
+        if (esFueraDeAlcance) {
+            bubble.classList.add("out-of-scope");
+        }
+
+        const body = document.createElement("div");
+        body.className = "msg-content";
+        if (rol === "user") {
+            const p = document.createElement("p");
+            p.textContent = contenido;
+            body.appendChild(p);
+        } else {
+            body.innerHTML = renderSafeMarkdown(contenido);
+        }
+        bubble.appendChild(body);
+
+        if (rol !== "user") {
+            if (Array.isArray(fuentes) && fuentes.length > 0) {
+                const sourcesStrip = document.createElement("div");
+                sourcesStrip.className = "sources-strip";
+
+                for (const src of fuentes.slice(0, 4)) {
+                    const chip = document.createElement("button");
+                    chip.type = "button";
+                    chip.className = "source-chip";
+                    chip.textContent = `${src.etiqueta} · Pág. ${src.paginaInicio}`;
+                    chip.title = `${src.capitulo} — Clic para leer el texto oficial completo`;
+                    chip.addEventListener("click", () => onOpenArticle(src.id));
+                    sourcesStrip.appendChild(chip);
+                }
+                bubble.appendChild(sourcesStrip);
+            }
+
+            if (Array.isArray(preguntasRelacionadas) && preguntasRelacionadas.length > 0) {
+                const followStrip = document.createElement("div");
+                followStrip.className = "followup-strip";
+
+                for (const rel of preguntasRelacionadas) {
+                    const chip = document.createElement("button");
+                    chip.type = "button";
+                    chip.className = "followup-chip";
+                    chip.textContent = rel;
+                    chip.addEventListener("click", () => onAskQuestion(rel));
+                    followStrip.appendChild(chip);
+                }
+                bubble.appendChild(followStrip);
+            }
+
+            const meta = document.createElement("div");
+            meta.className = "msg-meta";
+
+            const engineLabel = document.createElement("span");
+            engineLabel.textContent = motorUsado || "Estatuto Orgánico UASD";
+
+            const copyBtn = document.createElement("button");
+            copyBtn.type = "button";
+            copyBtn.className = "copy-btn";
+            copyBtn.textContent = "Copiar";
+            copyBtn.addEventListener("click", async () => {
+                try {
+                    await navigator.clipboard.writeText(contenido);
+                    copyBtn.textContent = "¡Copiado!";
+                    setTimeout(() => {
+                        copyBtn.textContent = "Copiar";
+                    }, 1500);
+                } catch {
+                    copyBtn.textContent = "No disponible";
+                }
+            });
+
+            meta.append(engineLabel, copyBtn);
+            bubble.appendChild(meta);
+        }
+
+        row.append(avatar, bubble);
+        messagesList.appendChild(row);
+        scrollToBottom();
+    }
+
+    function showTypingIndicator() {
+        removeTypingIndicator();
+        welcomeView.hidden = true;
+        messagesList.hidden = false;
+
+        loadingRow = document.createElement("div");
+        loadingRow.className = "message-row assistant";
+
+        const avatar = document.createElement("div");
+        avatar.className = "msg-avatar";
+        avatar.textContent = "IA";
+
+        const bubble = document.createElement("div");
+        bubble.className = "msg-bubble";
+        bubble.innerHTML = `
+            <div class="typing-indicator">
+                <span>Consultando el Estatuto Orgánico de la UASD</span>
+                <span class="typing-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            </div>
+        `;
+
+        loadingRow.append(avatar, bubble);
+        messagesList.appendChild(loadingRow);
+        scrollToBottom();
+    }
+
+    function removeTypingIndicator() {
+        if (loadingRow) {
+            loadingRow.remove();
+            loadingRow = null;
+        }
+    }
+
+    function loadMessages(mensajes) {
+        messagesList.innerHTML = "";
+        if (!mensajes || mensajes.length === 0) {
+            showWelcome();
+            return;
+        }
+
+        for (const msg of mensajes) {
+            appendMessage({
+                rol: msg.rol,
+                contenido: msg.contenido,
+                motorUsado: msg.motorUsado,
+                fuentes: msg.fuentes || []
+            });
+        }
+    }
+
+    function scrollToBottom() {
+        chatContainer.scrollTop = chatContainer.scrollHeight;
+    }
+
+    return {
+        renderFeaturedQuestions,
+        showWelcome,
+        appendMessage,
+        showTypingIndicator,
+        removeTypingIndicator,
+        loadMessages
+    };
+}
